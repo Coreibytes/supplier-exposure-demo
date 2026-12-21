@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who are we actually paying? · portfolio demo</title>
+<style>
+:root{--navy:#1b2a4a;--ink:#1d2433;--mute:#667085;--line:#e4e7ec;--bg:#f7f8fa;--blue:#3b6fd4;--amber:#d97b2b;--green:#1d8a5f;--red:#c0392b}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:980px;margin:0 auto;padding:28px 20px 80px}
+.tag{display:inline-block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;background:#e8eefb;color:var(--navy);padding:3px 9px;border-radius:99px}
+h1{font-size:30px;margin:10px 0 4px;color:var(--navy)}h2{font-size:19px;margin:36px 0 10px;color:var(--navy)}
+.sub{color:var(--mute);max-width:720px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.kpi b{display:block;font-size:26px;color:var(--navy)}.kpi span{color:var(--mute);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:16px;border-radius:4px;background:var(--blue)}.bar.g{background:var(--amber)}.track{background:#eef0f4;border-radius:4px}
+.ok{color:var(--green)}.miss{color:var(--amber);font-weight:600}.bad{color:var(--red);font-weight:600}
+.note{font-size:13px;color:var(--mute)}a{color:var(--blue)}
+.row{display:grid;grid-template-columns:150px 1fr 60px;gap:10px;align-items:center;margin:5px 0;font-size:14px}
+code{background:#eef0f4;padding:1px 5px;border-radius:4px;font-size:13px}
+</style></head><body><main>
+<span class="tag">Portfolio demo · fictional buyer · real Nimble API calls</span>
+<h1>Who are we actually paying?</h1>
+<p class="sub">A supplier-concentration review for a fictional company, Harbor &amp; Pine Ltd. Twenty real vendors, invented invoices. Same answer key, three ways of finding each vendor's ultimate parent with Nimble: plain search, a research agent for everything, and search first with the agent only where the evidence is thin.</p>
+<div class="grid" id="kpis"></div>
+
+<h2>What the CFO sees</h2>
+<div class="card"><p class="note" id="exposure-note"></p><div id="exposure"></div></div>
+
+<h2>Three approaches, one answer key</h2>
+<div class="card"><table id="strategies"></table><p class="note" id="strategy-note"></p></div>
+
+<h2>Where the cheap approach went quiet</h2>
+<div class="card"><p id="misses"></p></div>
+
+<h2>Every vendor</h2>
+<div class="card" style="overflow:auto"><table id="payees"></table></div>
+
+<h2>What it costs at scale</h2>
+<div class="card"><table id="scale"></table><p class="note">Projection, not a measurement: cost only, using Nimble's published prices (lite search $1.10 per 1K calls; high-effort agent run $0.50) and five vendors per agent run. Accuracy at scale is not extrapolated; this sample is 20 well-documented companies.</p></div>
+
+<h2>How to read this honestly</h2>
+<div class="card note">
+<p>One run per approach. The 20 vendors are well-known, so this shows how the approaches behave when the facts are public, not how they do on obscure suppliers. I wrote the answer key before the runs; the research agent's primary-source citations then agreed with every entry (log in <code>docs/adjudication.md</code>), which makes the key corroborated, not independent. The first ledger was too easy (basic search got 19 of 20), so I swapped in harder vendors before running the agents; both runs are in the repo.</p>
+<p>Source: <a href="https://github.com/Coreibytes/supplier-exposure-demo">github.com/Coreibytes/supplier-exposure-demo</a>. Built by Habib Ferdous as a portfolio demo. Not affiliated with Nimble.</p></div>
+</main>
+<script src="data.js"></script>
+<script>
+const D=window.DATA,N=k=>D.names[k]||k,pct=x=>(x*100).toFixed(1)+"%",usd=x=>"$"+Math.round(x).toLocaleString(),d=x=>"$"+(+x).toFixed(x<0.1?3:2);
+const S=D.strategies,B=S.B||S.A;
+const topT=Object.entries(D.truth)[0];
+const kp=[[pct(D.top_payee.share),"largest single payee ("+D.top_payee.name+")"],[pct(topT[1].share),"largest parent group ("+N(topT[0])+")"],[Object.keys(D.truth).length,"parent groups behind 20 payees"],[S.A.correct+" / "+S.B.correct+" / "+S.C.correct,"correct of 20: search / agent / selective"]];
+document.getElementById("kpis").innerHTML=kp.map(([a,b])=>`<div class="card kpi"><b>${a}</b><span>${b}</span></div>`).join("");
+// exposure bars: payee view top 6 vs group view top 6
+const pay=[...D.payees].sort((a,b)=>b.spend-a.spend).slice(0,6);
+const grp=Object.entries(D.truth).slice(0,6);
+document.getElementById("exposure-note").textContent="Threshold for review: 15% of annual spend. No single payee crosses it; "+(topT[1].share>=.15?N(topT[0])+" does once its subsidiaries are grouped.":"no group does either.");
+const bar=(l,v,c)=>`<div class="row"><span>${l}</span><div class="track"><div class="bar ${c}" style="width:${Math.min(100,v/.2*100)}%"></div></div><b>${pct(v)}</b></div>`;
+document.getElementById("exposure").innerHTML="<b>As the AP ledger shows it</b>"+pay.map(p=>bar(p.name,p.spend/D.total,"")).join("")+"<br><b>After ownership review</b>"+grp.map(([k,v])=>bar(N(k),v.share,"g")).join("");
+// strategies table
+const rows=[["A","Basic search"],["B","Research agent for everything"],["C","Selective verification"]];
+document.getElementById("strategies").innerHTML="<tr><th>Approach</th><th class=n>Correct</th><th class=n>Wrong</th><th class=n>Missed</th><th class=n>Calls / runs</th><th class=n>Cost</th><th class=n>Time</th><th class=n>$ per correct</th></tr>"+rows.map(([k,l])=>{const s=S[k];if(!s)return"";const u=s.usage;return`<tr><td>${l}</td><td class=n>${s.correct}/20</td><td class=n>${s.incorrect}</td><td class=n>${s.missed}</td><td class=n>${[u.search_calls.lite?u.search_calls.lite+" searches":"",u.agent_runs.high?u.agent_runs.high+" agent runs":""].filter(Boolean).join(" + ")}</td><td class=n>${d(s.cost_usd)}</td><td class=n>${Math.round(s.seconds)}s</td><td class=n>${d(s.cost_per_correct_usd)}</td></tr>`}).join("");
+const esc=(S.C.escalated||[]).length;
+document.getElementById("strategy-note").textContent=`Selective sent ${esc} of 20 vendors to the agent: those where fewer than two independent domains agreed on a parent, or a rival parent had support. "Missed" means the approach found no parent and quietly treated the vendor as independent.`;
+// misses
+const missed=D.payees.filter(p=>p.A&&p.A.verdict!=="correct"),caught=missed.filter(p=>(S.C.escalated||[]).includes(p.id));
+document.getElementById("misses").innerHTML=missed.map(p=>`<b>${p.name}</b> (${usd(p.spend)}): search found no parent and filed it as independent; truth is ${N(p.truth)}.`).join("<br>")+`<br><br>Both were among the vendors the evidence rule escalated (${caught.length} of ${missed.length}). The cost of that safety net: ${esc-caught.length} of ${esc} escalations were vendors search had right but could not prove. Reported spend for ${N("twilio")} was ${usd(S.A.group_spend.twilio)} instead of ${usd(S.B.group_spend.twilio)} before verification.`;
+// payees
+const v=x=>x?`<span class="${x.verdict==="correct"?"ok":x.verdict==="missed"?"miss":"bad"}">${x.verdict==="correct"?"✓ "+N(x.predicted):x.verdict+" ("+N(x.predicted)+")"}</span>`:"";
+document.getElementById("payees").innerHTML="<tr><th>Payee</th><th class=n>Spend</th><th>Truth</th><th>Search</th><th>Agent</th><th>Selective</th><th>Evidence</th></tr>"+D.payees.map(p=>`<tr><td>${p.name}</td><td class=n>${usd(p.spend)}</td><td>${N(p.truth)}${p.since?" ("+p.since+")":""}</td><td>${v(p.A)}</td><td>${v(p.B)}</td><td>${v(p.C)}${(S.C.escalated||[]).includes(p.id)?" ↑":""}</td><td>${(p.B&&p.B.urls[0])?`<a href="${p.B.urls[0]}">source</a>`:""}</td></tr>`).join("");
+// scale
+const per=(n,esc)=>({A:n*1.1/1000,B:Math.ceil(n/5)*.5,C:n*1.1/1000+Math.ceil(n*esc/5)*.5});
+document.getElementById("scale").innerHTML="<tr><th>Vendors</th><th class=n>Search only</th><th class=n>Agent for all</th><th class=n>Selective, 50% escalated</th><th class=n>Selective, 10% escalated</th></tr>"+[1000,10000,50000].map(n=>`<tr><td>${n.toLocaleString()}</td><td class=n>${d(per(n,0).A)}</td><td class=n>${d(per(n,0).B)}</td><td class=n>${d(per(n,.5).C)}</td><td class=n>${d(per(n,.1).C)}</td></tr>`).join("");
+</script></body></html>

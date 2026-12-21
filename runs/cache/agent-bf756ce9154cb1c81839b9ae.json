@@ -1,0 +1,596 @@
+{
+ "_elapsed_s": 92.3,
+ "_run_id": "task_run_645291ca75454895bd36793145f19ef9",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2006,
+    "payee_id": "P01",
+    "payee_name": "Amazon Web Services",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://aws.amazon.com/about-aws/",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2017,
+    "payee_id": "P02",
+    "payee_name": "Whole Foods Market",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2014,
+    "payee_id": "P03",
+    "payee_name": "Twitch Interactive",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2022,
+    "payee_id": "P06",
+    "payee_name": "Nuance Communications",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+    "ultimate_parent": "Microsoft Corporation"
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P09",
+    "payee_name": "Informatica",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+    "ultimate_parent": "Salesforce, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "https://aws.amazon.com/about-aws/",
+    "url": "https://aws.amazon.com/about-aws/"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+   },
+   {
+    "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+    "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+   },
+   {
+    "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+    "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://aws.amazon.com/about-aws/",
+       "url": "https://aws.amazon.com/about-aws/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://aws.amazon.com/about-aws/",
+       "url": "https://aws.amazon.com/about-aws/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026List of Significant Subsidiaries Exhibit 21.1 AMAZON.COM, INC. LIST OF SIGNIFICANT SUBSIDIARIES Legal Name\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* About AWS About AWS Overview Since launching in 2006, Amazon Web Services has been providing\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://aws.amazon.com/about-aws/",
+       "url": "https://aws.amazon.com/about-aws/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u202699.3 2 * * * EXPLANATORY NOTE On August 28, 2017, Amazon.com, Inc. (\u201cAmazon\u201d) filed with the Securities and Exchange\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Inc. (File No. 0-19797), filed on August 4, 2017). 99.3 Unaudited Pro Forma Combined Statements of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262009, Big Baboon, Inc. filed a complaint against Amazon.com, Inc. and Amazon Payments, Inc. for patent infringement\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262014 Acquisition Activity On September 25, 2014, we acquired Twitch Interactive, Inc. (\u201cTwitch\u201d)\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026future of work and care REDMOND, Wash. \u2014 March 4, 2022 \u2014 Microsoft Corp (Nasdaq: MSFT) on Friday\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Your Privacy Choices \u00a9 Copyright 2025 Salesforce, Inc. All rights reserved. Various trademarks held by\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Informatica November 18, 2025 SAN FRANCISCO--(BUSINESS WIRE)-- Salesforce\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://aws.amazon.com/about-aws/",
+     "type": "primary",
+     "url": "https://aws.amazon.com/about-aws/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+     "type": "primary",
+     "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+     "type": "primary",
+     "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:04:13.431225Z",
+  "created_at": "2026-12-21T17:02:44.159362Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_645291ca75454895bd36793145f19ef9",
+  "interaction_id": "task_run_645291ca75454895bd36793145f19ef9",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 89.1,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:02:44.316628Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 6,
+  "page_reads": 6,
+  "scripts_run": 0,
+  "searches": 0
+ }
+}

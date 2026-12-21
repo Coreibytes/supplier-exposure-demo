@@ -1,0 +1,850 @@
+{
+ "truth_groups": {
+  "amazon": {
+   "spend": 1820000,
+   "share": 0.1635
+  },
+  "alphabet": {
+   "spend": 1540000,
+   "share": 0.1384
+  },
+  "microsoft": {
+   "spend": 1490000,
+   "share": 0.1339
+  },
+  "salesforce": {
+   "spend": 1320000,
+   "share": 0.1186
+  },
+  "twilio": {
+   "spend": 1030000,
+   "share": 0.0925
+  },
+  "ibm": {
+   "spend": 930000,
+   "share": 0.0836
+  },
+  "datadog": {
+   "spend": 820000,
+   "share": 0.0737
+  },
+  "broadcom": {
+   "spend": 760000,
+   "share": 0.0683
+  },
+  "cisco": {
+   "spend": 640000,
+   "share": 0.0575
+  },
+  "hpe": {
+   "spend": 480000,
+   "share": 0.0431
+  },
+  "silverlake": {
+   "spend": 300000,
+   "share": 0.027
+  }
+ },
+ "total_spend": 11130000,
+ "A": {
+  "correct": 18,
+  "incorrect": 0,
+  "missed": 2,
+  "n": 20,
+  "accuracy": 0.9,
+  "human_review": 0,
+  "groups": 12,
+  "top_group": "amazon",
+  "top_group_share": 0.1635,
+  "group_spend": {
+   "amazon": 1820000,
+   "alphabet": 1540000,
+   "microsoft": 1490000,
+   "salesforce": 1320000,
+   "ibm": 930000,
+   "datadog": 820000,
+   "broadcom": 760000,
+   "cisco": 640000,
+   "twilio": 580000,
+   "hpe": 480000,
+   "segment": 450000,
+   "qualtrics": 300000
+  },
+  "per_payee": {
+   "P01": {
+    "payee": "Amazon Web Services",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P02": {
+    "payee": "Whole Foods Market",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.whobrands.com/brands/whole-foods"
+    ]
+   },
+   "P03": {
+    "payee": "Twitch Interactive",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.polaris7.io/who-owns/twitch"
+    ]
+   },
+   "P04": {
+    "payee": "LinkedIn Corporation",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/LinkedIn",
+     "https://www.whobrands.com/brands/linkedin"
+    ]
+   },
+   "P05": {
+    "payee": "GitHub",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://whoistheownerof.com/who-owns-github-complete-story-2026/",
+     "https://brandtree.org/brand/github"
+    ]
+   },
+   "P06": {
+    "payee": "Nuance Communications",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.sri.com/press/press-release/sri-international-spinoff-nuance-communications-acquired-by-microsoft-for-19-7-billion/"
+    ]
+   },
+   "P07": {
+    "payee": "Slack Technologies",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Slack_(software)",
+     "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+    ]
+   },
+   "P08": {
+    "payee": "Tableau Software",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/tableau",
+     "https://www.whobrands.com/brands/tableau"
+    ]
+   },
+   "P09": {
+    "payee": "Informatica",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/informatica"
+    ]
+   },
+   "P10": {
+    "payee": "Red Hat",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Red_Hat",
+     "https://www.redhat.com/en/ibm"
+    ]
+   },
+   "P11": {
+    "payee": "HashiCorp",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/HashiCorp",
+     "https://www.polaris7.io/who-owns/hashicorp-inc"
+    ]
+   },
+   "P12": {
+    "payee": "VMware",
+    "predicted": "broadcom",
+    "truth": "broadcom",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/VMware",
+     "https://brandtree.org/brand/vmware"
+    ]
+   },
+   "P13": {
+    "payee": "Splunk",
+    "predicted": "cisco",
+    "truth": "cisco",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Splunk",
+     "https://www.whobrands.com/brands/splunk"
+    ]
+   },
+   "P14": {
+    "payee": "Juniper Networks",
+    "predicted": "hpe",
+    "truth": "hpe",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.whobrands.com/brands/juniper",
+     "https://mergr.com/company/juniper-networks/ownership"
+    ]
+   },
+   "P15": {
+    "payee": "Google Cloud",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/google-cloud",
+     "https://www.whobrands.com/brands/google-cloud"
+    ]
+   },
+   "P16": {
+    "payee": "Mandiant",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Mandiant"
+    ]
+   },
+   "P17": {
+    "payee": "Twilio",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P18": {
+    "payee": "Segment",
+    "predicted": "segment",
+    "truth": "twilio",
+    "verdict": "missed",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P19": {
+    "payee": "Qualtrics",
+    "predicted": "qualtrics",
+    "truth": "silverlake",
+    "verdict": "missed",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P20": {
+    "payee": "Datadog",
+    "predicted": "datadog",
+    "truth": "datadog",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   }
+  },
+  "seconds": 71.9,
+  "usage": {
+   "search_calls": {
+    "lite": 20,
+    "standard": 0
+   },
+   "agent_runs": {},
+   "cache_hits": 20
+  },
+  "cost_usd": 0.022,
+  "cost_per_correct_usd": 0.0012,
+  "label": "Basic search"
+ },
+ "B": {
+  "correct": 20,
+  "incorrect": 0,
+  "missed": 0,
+  "n": 20,
+  "accuracy": 1.0,
+  "human_review": 0,
+  "groups": 11,
+  "top_group": "amazon",
+  "top_group_share": 0.1635,
+  "group_spend": {
+   "amazon": 1820000,
+   "alphabet": 1540000,
+   "microsoft": 1490000,
+   "salesforce": 1320000,
+   "twilio": 1030000,
+   "ibm": 930000,
+   "datadog": 820000,
+   "broadcom": 760000,
+   "cisco": 640000,
+   "hpe": 480000,
+   "silverlake": 300000
+  },
+  "per_payee": {
+   "P01": {
+    "payee": "Amazon Web Services",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+    ]
+   },
+   "P02": {
+    "payee": "Whole Foods Market",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+    ]
+   },
+   "P03": {
+    "payee": "Twitch Interactive",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+    ]
+   },
+   "P04": {
+    "payee": "LinkedIn Corporation",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+    ]
+   },
+   "P05": {
+    "payee": "GitHub",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    ]
+   },
+   "P06": {
+    "payee": "Nuance Communications",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+    ]
+   },
+   "P07": {
+    "payee": "Slack Technologies",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+    ]
+   },
+   "P08": {
+    "payee": "Tableau Software",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+    ]
+   },
+   "P09": {
+    "payee": "Informatica",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+    ]
+   },
+   "P10": {
+    "payee": "Red Hat",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    ]
+   },
+   "P11": {
+    "payee": "HashiCorp",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+    ]
+   },
+   "P12": {
+    "payee": "VMware",
+    "predicted": "broadcom",
+    "truth": "broadcom",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+    ]
+   },
+   "P13": {
+    "payee": "Splunk",
+    "predicted": "cisco",
+    "truth": "cisco",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+    ]
+   },
+   "P14": {
+    "payee": "Juniper Networks",
+    "predicted": "hpe",
+    "truth": "hpe",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+    ]
+   },
+   "P15": {
+    "payee": "Google Cloud",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://abc.xyz/investor/faqs-and-general-information/"
+    ]
+   },
+   "P16": {
+    "payee": "Mandiant",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+    ]
+   },
+   "P17": {
+    "payee": "Twilio",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+    ]
+   },
+   "P18": {
+    "payee": "Segment",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+    ]
+   },
+   "P19": {
+    "payee": "Qualtrics",
+    "predicted": "silverlake",
+    "truth": "silverlake",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+    ]
+   },
+   "P20": {
+    "payee": "Datadog",
+    "predicted": "datadog",
+    "truth": "datadog",
+    "verdict": "correct",
+    "source": "agent:all",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+    ]
+   }
+  },
+  "seconds": 412.1,
+  "usage": {
+   "search_calls": {
+    "lite": 0,
+    "standard": 0
+   },
+   "agent_runs": {
+    "high": 4
+   },
+   "cache_hits": 4
+  },
+  "cost_usd": 2.0,
+  "cost_per_correct_usd": 0.1,
+  "label": "Agent for everything"
+ },
+ "C": {
+  "correct": 20,
+  "incorrect": 0,
+  "missed": 0,
+  "n": 20,
+  "accuracy": 1.0,
+  "human_review": 0,
+  "groups": 11,
+  "top_group": "amazon",
+  "top_group_share": 0.1635,
+  "group_spend": {
+   "amazon": 1820000,
+   "alphabet": 1540000,
+   "microsoft": 1490000,
+   "salesforce": 1320000,
+   "twilio": 1030000,
+   "ibm": 930000,
+   "datadog": 820000,
+   "broadcom": 760000,
+   "cisco": 640000,
+   "hpe": 480000,
+   "silverlake": 300000
+  },
+  "per_payee": {
+   "P01": {
+    "payee": "Amazon Web Services",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://aws.amazon.com/about-aws/"
+    ]
+   },
+   "P02": {
+    "payee": "Whole Foods Market",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+    ]
+   },
+   "P03": {
+    "payee": "Twitch Interactive",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+    ]
+   },
+   "P04": {
+    "payee": "LinkedIn Corporation",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/LinkedIn",
+     "https://www.whobrands.com/brands/linkedin"
+    ]
+   },
+   "P05": {
+    "payee": "GitHub",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://whoistheownerof.com/who-owns-github-complete-story-2026/",
+     "https://brandtree.org/brand/github"
+    ]
+   },
+   "P06": {
+    "payee": "Nuance Communications",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+    ]
+   },
+   "P07": {
+    "payee": "Slack Technologies",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Slack_(software)",
+     "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+    ]
+   },
+   "P08": {
+    "payee": "Tableau Software",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/tableau",
+     "https://www.whobrands.com/brands/tableau"
+    ]
+   },
+   "P09": {
+    "payee": "Informatica",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+    ]
+   },
+   "P10": {
+    "payee": "Red Hat",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Red_Hat",
+     "https://www.redhat.com/en/ibm"
+    ]
+   },
+   "P11": {
+    "payee": "HashiCorp",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/HashiCorp",
+     "https://www.polaris7.io/who-owns/hashicorp-inc"
+    ]
+   },
+   "P12": {
+    "payee": "VMware",
+    "predicted": "broadcom",
+    "truth": "broadcom",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/VMware",
+     "https://brandtree.org/brand/vmware"
+    ]
+   },
+   "P13": {
+    "payee": "Splunk",
+    "predicted": "cisco",
+    "truth": "cisco",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Splunk",
+     "https://www.whobrands.com/brands/splunk"
+    ]
+   },
+   "P14": {
+    "payee": "Juniper Networks",
+    "predicted": "hpe",
+    "truth": "hpe",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.whobrands.com/brands/juniper",
+     "https://mergr.com/company/juniper-networks/ownership"
+    ]
+   },
+   "P15": {
+    "payee": "Google Cloud",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/google-cloud",
+     "https://www.whobrands.com/brands/google-cloud"
+    ]
+   },
+   "P16": {
+    "payee": "Mandiant",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+    ]
+   },
+   "P17": {
+    "payee": "Twilio",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+    ]
+   },
+   "P18": {
+    "payee": "Segment",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+    ]
+   },
+   "P19": {
+    "payee": "Qualtrics",
+    "predicted": "silverlake",
+    "truth": "silverlake",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+    ]
+   },
+   "P20": {
+    "payee": "Datadog",
+    "predicted": "datadog",
+    "truth": "datadog",
+    "verdict": "correct",
+    "source": "agent:escalated",
+    "needs_review": false,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+    ]
+   }
+  },
+  "seconds": 347.2,
+  "usage": {
+   "search_calls": {
+    "lite": 20,
+    "standard": 0
+   },
+   "agent_runs": {
+    "high": 2
+   },
+   "cache_hits": 22
+  },
+  "cost_usd": 1.022,
+  "cost_per_correct_usd": 0.0511,
+  "label": "Selective verification",
+  "escalated": [
+   "P01",
+   "P02",
+   "P03",
+   "P06",
+   "P09",
+   "P16",
+   "P17",
+   "P18",
+   "P19",
+   "P20"
+  ]
+ }
+}

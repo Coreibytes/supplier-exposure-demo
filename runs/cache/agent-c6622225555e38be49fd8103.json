@@ -1,0 +1,616 @@
+{
+ "_elapsed_s": 412.1,
+ "_run_id": "task_run_31635ba3b9c8401bb45c7d108c556832",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2006,
+    "payee_id": "P01",
+    "payee_name": "Amazon Web Services",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2017,
+    "payee_id": "P02",
+    "payee_name": "Whole Foods Market",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2014,
+    "payee_id": "P03",
+    "payee_name": "Twitch Interactive",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2016,
+    "payee_id": "P04",
+    "payee_name": "LinkedIn Corporation",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+    "ultimate_parent": "Microsoft Corporation"
+   },
+   {
+    "ownership_since_year": 2018,
+    "payee_id": "P05",
+    "payee_name": "GitHub",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/",
+    "ultimate_parent": "Microsoft Corporation"
+   }
+  ],
+  "sources": [
+   {
+    "title": "amzn-20241231 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+   },
+   {
+    "title": "List of Significant Subsidiaries - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+   },
+   {
+    "title": "Document - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+   },
+   {
+    "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+    "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "amzn-20241231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "amzn-20241231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "List of Significant Subsidiaries - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Broadband iTV, Inc. filed a complaint against Amazon.com, Inc., Amazon.com Services LLC, and Amazon Web\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "amzn-20241231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "List of Significant Subsidiaries - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Vice President, Amazon Web Services, from April 2006 until April 2016. Matthew S. Garman. Mr. Garman\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "amzn-20241231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Document - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Document - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u202699.3 2 * * * EXPLANATORY NOTE On August 28, 2017, Amazon.com, Inc. (\u201cAmazon\u201d) filed with the Securities and Exchange\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Document - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Inc. (File No. 0-19797), filed on August 4, 2017). 99.3 Unaudited Pro Forma Combined Statements of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Document - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262009, Big Baboon, Inc. filed a complaint against Amazon.com, Inc. and Amazon Payments, Inc. for patent infringement\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262014 Acquisition Activity On September 25, 2014, we acquired Twitch Interactive, Inc. (\u201cTwitch\u201d)\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of Earliest Event Reported): December 8, 2016 Microsoft Corporation (Exact name of registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026or Disposition of Assets. On December 8, 2016, the Company completed its previously announced\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+       "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+       "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of Earliest Event Reported): December 8, 2016 Microsoft Corporation (Exact name of registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+       "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "Microsoft completes GitHub acquisition Oct 26, 2018\\ Microsoft Corporate Blogs - Share on Facebook\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+       "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 85%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "amzn-20241231 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "List of Significant Subsidiaries - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/d445434dex211.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Document - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+     "type": "secondary",
+     "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:02:26.972203Z",
+  "created_at": "2026-12-21T16:55:37.841085Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_31635ba3b9c8401bb45c7d108c556832",
+  "interaction_id": "task_run_31635ba3b9c8401bb45c7d108c556832",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 409.0,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T16:55:37.973744Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 113,
+  "page_reads": 20,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

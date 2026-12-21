@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 2.34,
+ "request_id": "b7f86094-2491-4ca7-8854-7244ba0b20e2",
+ "results": [
+  {
+   "content": "",
+   "description": "Red Hat, LLC (formerly Red Hat Software, Inc. and then Red Hat, Inc.) is an American software company that provides open source software products to enterprises and is an operating independent subsidiary of IBM. [5]",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Red Hat - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Red_Hat"
+  },
+  {
+   "content": "",
+   "description": "Red Hat and IBM join forces to foster open source innovation and simplify IT through a complete open hybrid cloud.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Red Hat officially acquired by IBM",
+   "url": "https://www.redhat.com/en/ibm"
+  },
+  {
+   "content": "",
+   "description": "Red Hat, Cognos, SoftLayer Technologies, PwC Consulting, and Turbonomic are major companies owned by IBM. Here's what they bring to the multinational technology company.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "5 Companies Owned by IBM - Investopedia",
+   "url": "https://www.investopedia.com/companies-owned-by-ibm-5092453"
+  },
+  {
+   "content": "",
+   "description": "Red Hat is owned by International Business Machines Corporation (NYSE: IBM), a publicly traded American technology company headquartered in Armonk, New York. IBM acquired Red Hat in July 2019 for approximately $34 billion, the largest acquisition in IBM's history. Red Hat operates as a semi-autonomous subsidiary headquartered in Raleigh, North Carolina, maintaining its own brand and open ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Who Owns Red Hat? | International Business Machines Corporation ...",
+   "url": "https://www.whobrands.com/brands/red-hat"
+  },
+  {
+   "content": "",
+   "description": "Information on acquisition, funding, cap tables, investors, and executives for Red Hat. Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Red Hat 2026 Company Profile: Valuation, Investors, Acquisition - PitchBook",
+   "url": "https://pitchbook.com/profiles/company/41182-21"
+  },
+  {
+   "content": "",
+   "description": "Red Hat is an enterprise open source software company. IBM's annual report refers to the Red Hat closing in 2019, and its list of subsidiaries names Red Hat companies in Austria, Denmark, France, Germany, Ireland, New Zealand and Singapore at 100 per cent.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Who owns Red Hat? IBM \u00b7 Brandtree",
+   "url": "https://brandtree.org/brand/red-hat"
+  },
+  {
+   "content": "",
+   "description": "As of 2026, Red Hat is a subsidiary of IBM. Explore documented corporate hierarchy, parent entities, and major shareholders in the Polaris7 Knowledge Graph.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Who Owns Red Hat? Parent Company, Corporate Structure & Investors (2026 ...",
+   "url": "https://www.polaris7.io/who-owns/red-hat-inc"
+  },
+  {
+   "content": "",
+   "description": "Investor Relations Information for investors On July 9, 2019, Red Hat and International Business Machines Corporation (IBM) announced the successful completion of the acquisition of Red Hat by IBM. The transaction was approved by Red Hat's stockholders at a special meeting held on January 16, 2019.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Red Hat Investor Relations",
+   "url": "https://www.redhat.com/en/investors"
+  }
+ ],
+ "total_results": 8
+}

@@ -1,0 +1,21 @@
+payee_id,payee_name,category,annual_spend_usd
+P01,Amazon Web Services,Cloud hosting,1300000
+P02,Whole Foods Market,Office catering,380000
+P03,Twitch Interactive,Developer-event streaming,140000
+P04,LinkedIn Corporation,Recruiting,680000
+P05,GitHub,Developer tools,560000
+P06,Nuance Communications,Speech recognition,250000
+P07,Slack Technologies,Collaboration,420000
+P08,Tableau Software,BI,380000
+P09,Informatica,Data integration,520000
+P10,Red Hat,Linux support,520000
+P11,HashiCorp,Infrastructure tooling,410000
+P12,VMware,Virtualisation,760000
+P13,Splunk,Log analytics,640000
+P14,Juniper Networks,Network hardware,480000
+P15,Google Cloud,Cloud hosting,1150000
+P16,Mandiant,Security services,390000
+P17,Twilio,Messaging,580000
+P18,Segment,Customer data,450000
+P19,Qualtrics,Survey software,300000
+P20,Datadog,Observability,820000

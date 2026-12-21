@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 1.25,
+ "request_id": "0645f390-6c43-42ac-a1b2-c0d77dbff102",
+ "results": [
+  {
+   "content": "",
+   "description": "Mandiant, Inc. is a United States cybersecurity firm and a subsidiary of Google. The company published a report in February 2013 that implicated China in cyber espionage.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Mandiant - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mandiant"
+  },
+  {
+   "content": "",
+   "description": "Mandiant is a Technology company based in Milpitas, United States, founded in 2004. Provider of threat prioritization based cyber incident response.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Mandiant - 2026 Company Profile, Funding & Investors - The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/mandiant/o9pih3jndjlqzav85"
+  },
+  {
+   "content": "",
+   "description": "Information on valuation, funding, cap tables, investors, and executives for Mandiant. Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Mandiant 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+   "url": "https://pitchbook.com/profiles/company/51145-48"
+  },
+  {
+   "content": "",
+   "description": "Mandiant is owned by Mandiant, which acquired it in 2014. Mandiant had 1 previous private equity owner.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Who Owns Mandiant? Mandiant Since 2014 | Mergr",
+   "url": "https://mergr.com/company/mandiant/ownership"
+  },
+  {
+   "content": "",
+   "description": "Explore Mandiant's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Mandiant - 2026 Company Profile - Tracxn",
+   "url": "https://tracxn.com/d/companies/mandiant/__bwGCQdGna1tzk_LgP3e8xTQCB9rKqeMjyvn90YBelJ8"
+  },
+  {
+   "content": "",
+   "description": "Introductory Note On March 7, 2022, Mandiant, Inc. (\"Mandiant\") entered into an Agreement and Plan of Merger (as it may be amended from time to time, the \"Merger Agreement\") with Google LLC (\"Parent\") and Dupin Inc., a wholly owned subsidiary of Parent (\"Merger Sub\").",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "SEC.gov | HOME",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370880/000110465922099178/tm2225581d1_8k.htm"
+  },
+  {
+   "content": "",
+   "description": "Information on acquisition, funding, cap tables, investors, and executives for Mandiant (IT Consulting and Outsourcing). Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Mandiant (IT Consulting and Outsourcing) 2026 Company Profile ...",
+   "url": "https://pitchbook.com/profiles/company/52322-68"
+  },
+  {
+   "content": "",
+   "description": "Mandiant is an Alexandria, Virginia information technology company acquired by Mandiant in 2014. Mergr tracks 1 acquisition by Mandiant.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Mandiant: Acquired by Mandiant in 2014 | Mergr",
+   "url": "https://mergr.com/company/mandiant"
+  }
+ ],
+ "total_results": 8
+}

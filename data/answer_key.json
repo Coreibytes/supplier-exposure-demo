@@ -1,0 +1,146 @@
+{
+  "_about": "Answer key written BEFORE any run, from public record as I know it. 'since' is the year the current parent took ownership. Entries are spot-checked against the primary sources the research agent cites (see docs/adjudication.md); any disagreement is logged there, never silently edited.",
+  "as_of": "2026-12",
+  "payees": {
+    "P01": {
+      "parent": "amazon",
+      "relationship": "division",
+      "since": 2006
+    },
+    "P02": {
+      "parent": "amazon",
+      "relationship": "subsidiary",
+      "since": 2017
+    },
+    "P03": {
+      "parent": "amazon",
+      "relationship": "subsidiary",
+      "since": 2014
+    },
+    "P04": {
+      "parent": "microsoft",
+      "relationship": "subsidiary",
+      "since": 2016
+    },
+    "P05": {
+      "parent": "microsoft",
+      "relationship": "subsidiary",
+      "since": 2018
+    },
+    "P06": {
+      "parent": "microsoft",
+      "relationship": "subsidiary",
+      "since": 2022
+    },
+    "P07": {
+      "parent": "salesforce",
+      "relationship": "subsidiary",
+      "since": 2021
+    },
+    "P08": {
+      "parent": "salesforce",
+      "relationship": "subsidiary",
+      "since": 2019
+    },
+    "P09": {
+      "parent": "salesforce",
+      "relationship": "subsidiary",
+      "since": 2025
+    },
+    "P10": {
+      "parent": "ibm",
+      "relationship": "subsidiary",
+      "since": 2019
+    },
+    "P11": {
+      "parent": "ibm",
+      "relationship": "subsidiary",
+      "since": 2025
+    },
+    "P12": {
+      "parent": "broadcom",
+      "relationship": "subsidiary",
+      "since": 2023
+    },
+    "P13": {
+      "parent": "cisco",
+      "relationship": "subsidiary",
+      "since": 2024
+    },
+    "P14": {
+      "parent": "hpe",
+      "relationship": "subsidiary",
+      "since": 2025
+    },
+    "P15": {
+      "parent": "alphabet",
+      "relationship": "division",
+      "since": 2008
+    },
+    "P16": {
+      "parent": "alphabet",
+      "relationship": "subsidiary",
+      "since": 2022
+    },
+    "P17": {
+      "parent": "twilio",
+      "relationship": "independent",
+      "since": null
+    },
+    "P18": {
+      "parent": "twilio",
+      "relationship": "subsidiary",
+      "since": 2020
+    },
+    "P19": {
+      "parent": "silverlake",
+      "relationship": "subsidiary",
+      "since": 2023
+    },
+    "P20": {
+      "parent": "datadog",
+      "relationship": "independent",
+      "since": null
+    }
+  },
+  "aliases": {
+    "amazon": [
+      "amazon",
+      "amazon.com, inc"
+    ],
+    "microsoft": [
+      "microsoft"
+    ],
+    "salesforce": [
+      "salesforce"
+    ],
+    "ibm": [
+      "ibm",
+      "international business machines"
+    ],
+    "broadcom": [
+      "broadcom"
+    ],
+    "cisco": [
+      "cisco"
+    ],
+    "hpe": [
+      "hewlett packard enterprise",
+      "hpe"
+    ],
+    "alphabet": [
+      "alphabet",
+      "google"
+    ],
+    "twilio": [
+      "twilio"
+    ],
+    "silverlake": [
+      "silver lake"
+    ],
+    "datadog": [
+      "datadog"
+    ]
+  },
+  "_changes": "v2 (Dec 21): the first 20-payee ledger was too easy (basic search scored 19/20, see runs/v1_easy_ledger). Swapped in harder cases before running anything else: recent closes (Informatica, Juniper, HashiCorp), a private-equity owner (Qualtrics), and lesser-known subsidiaries (Twitch, Nuance, Segment)."
+}

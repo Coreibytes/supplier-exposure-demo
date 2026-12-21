@@ -1,0 +1,590 @@
+{
+ "_elapsed_s": 260.5,
+ "_run_id": "task_run_06a15b921d654a798829934b3eea088f",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P11",
+    "payee_name": "HashiCorp",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform",
+    "ultimate_parent": "IBM"
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P12",
+    "payee_name": "VMware",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware",
+    "ultimate_parent": "Broadcom Inc."
+   },
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "P13",
+    "payee_name": "Splunk",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+    "ultimate_parent": "Cisco Systems, Inc."
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P14",
+    "payee_name": "Juniper Networks",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html",
+    "ultimate_parent": "Hewlett Packard Enterprise Company"
+   },
+   {
+    "ownership_since_year": 2015,
+    "payee_id": "P15",
+    "payee_name": "Google Cloud",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://abc.xyz/investor/faqs-and-general-information/",
+    "ultimate_parent": "Alphabet Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+    "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+   },
+   {
+    "title": "Investor Center | Broadcom Inc.",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+   },
+   {
+    "title": "Cisco Completes Acquisition of Splunk",
+    "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+   },
+   {
+    "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+    "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+   },
+   {
+    "title": "Investors - FAQs - Alphabet Investor Relations",
+    "url": "https://abc.xyz/investor/faqs-and-general-information/"
+   },
+   {
+    "title": "Alphabet Inc.",
+    "url": "https://abc.xyz/"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+       "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+       "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+       "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262025\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+       "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Investor Center | Broadcom Inc.",
+       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Investor Center | Broadcom Inc.",
+       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026SOURCE Broadcom Inc. Shareholder Tools * Print * Email Alerts * RSS\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Investor Center | Broadcom Inc.",
+       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of VMware PDF Version SAN JOSE, Calif., Nov. 22, 2023 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Investor Center | Broadcom Inc.",
+       "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Cisco Completes Acquisition of Splunk",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Cisco Completes Acquisition of Splunk",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Cisco Completes Acquisition of Splunk",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026search Explore Cisco Search Press Release Mar 18, 2024 Cisco Completes Acquisition of Splunk ``` It\u2019s a\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Cisco Completes Acquisition of Splunk",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+       "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+       "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+       "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026https://www.hpe.com/us/en/newsroom/press-release/2025\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+       "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Investors - FAQs - Alphabet Investor Relations",
+       "url": "https://abc.xyz/investor/faqs-and-general-information/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Investors - FAQs - Alphabet Investor Relations",
+       "url": "https://abc.xyz/investor/faqs-and-general-information/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Alphabet Inc.",
+       "url": "https://abc.xyz/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and Capital, as part of this new structure. Alphabet Inc. will replace Google Inc. as the publicly-traded\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Alphabet Inc.",
+       "url": "https://abc.xyz/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Alphabet Inc.",
+       "url": "https://abc.xyz/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official)"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 80%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "IBM Completes Acquisition of HashiCorp, Creates Comprehensive, End-to ...",
+     "type": "primary",
+     "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Investor Center | Broadcom Inc.",
+     "type": "secondary",
+     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Cisco Completes Acquisition of Splunk",
+     "type": "primary",
+     "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to ...",
+     "type": "primary",
+     "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Investors - FAQs - Alphabet Investor Relations",
+     "type": "primary",
+     "url": "https://abc.xyz/investor/faqs-and-general-information/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Alphabet Inc.",
+     "type": "primary",
+     "url": "https://abc.xyz/"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T16:59:49.890588Z",
+  "created_at": "2026-12-21T16:55:38.122703Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_06a15b921d654a798829934b3eea088f",
+  "interaction_id": "task_run_06a15b921d654a798829934b3eea088f",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 251.6,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T16:55:38.243593Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 112,
+  "page_reads": 7,
+  "scripts_run": 0,
+  "searches": 6
+ }
+}

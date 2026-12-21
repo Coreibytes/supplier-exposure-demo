@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 9.09,
+ "request_id": "1805aa44-e698-4234-adb0-22a73d7fff6e",
+ "results": [
+  {
+   "content": "",
+   "description": "VMware LLC is an American cloud computing and virtualization technology company headquartered in Palo Alto, California. [2] On November 22, 2023, Broadcom acquired VMware in a cash-and-stock transaction valued at $69 billion, [3] with the end-user computing division of VMware then sold to KKR and rebranded to Omnissa.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "VMware - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/VMware"
+  },
+  {
+   "content": "",
+   "description": "Broadcom Inc. is an American multinational designer, developer, manufacturer, and global supplier of a wide range of semiconductor and infrastructure software products. Broadcom's product offerings serve the data center, networking, software, broadband, wireless, storage, and industrial markets. As of 2026, Broadcom is one of the largest companies globally. [5] In December 2024, Broadcom ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Broadcom - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Broadcom"
+  },
+  {
+   "content": "",
+   "description": "VMware is owned by Broadcom (United States). The technology brand originated in the United States. See the ownership tree, deals and sources.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Who owns VMware? Broadcom (since 2023) \u00b7 Brandtree",
+   "url": "https://brandtree.org/brand/vmware"
+  },
+  {
+   "content": "",
+   "description": "As previously announced, on May 26, 2022, VMware LLC, a Delaware limited liability company (formerly known as VMware, Inc., the \"Company\" or \"VMware\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with Broadcom Inc., a Delaware corporation (\"Broadcom\"), Verona Holdco, Inc., a Delaware corporation and a ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "8-K - SEC.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312523282097/d559518d8k.htm"
+  },
+  {
+   "content": "",
+   "description": "VMware is the enterprise virtualization and private cloud software brand owned by Broadcom Inc. (NASDAQ: AVGO), headquartered in Palo Alto, California. Founded in 1998 in Palo Alto by Diane Greene and colleagues, it was acquired by Broadcom in November 2023 for approximately $61 billion. VMware's products now center on VMware Cloud Foundation and vSphere under a subscription-only model that ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Who Owns VMware? | Broadcom Inc. Ownership | Who Brands",
+   "url": "https://www.whobrands.com/brands/vmware"
+  },
+  {
+   "content": "",
+   "description": "Broadcom Completes Acquisition of VMware",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Broadcom Completes Acquisition of VMware",
+   "url": "https://www.broadcom.com/company/news/financial-releases/61541"
+  },
+  {
+   "content": "",
+   "description": "Information on acquisition, funding, cap tables, investors, and executives for VMware. Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "VMware 2026 Company Profile: Valuation, Investors, Acquisition - PitchBook",
+   "url": "https://pitchbook.com/profiles/company/42018-58"
+  },
+  {
+   "content": "",
+   "description": "Who owns Broadcom? \u2014 from Vanguard and BlackRock to CEO Hock Tan. A full breakdown of shareholders, the $69 billion VMware deal, AI chip growth, and how Broadcom became a tech infrastructure giant.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Who Owns Broadcom? Current Ownership Explained (2026)",
+   "url": "https://whoistheownerof.com/who-owns-broadcom/"
+  }
+ ],
+ "total_results": 8
+}

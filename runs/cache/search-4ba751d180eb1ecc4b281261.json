@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 1.88,
+ "request_id": "4342bae3-97f8-4090-960b-2118ad9bf5cc",
+ "results": [
+  {
+   "content": "",
+   "description": "Okta, Inc, today (May 3, 2021) announced the successful completion of its acquisition of Auth0. Together, Okta and Auth0 address a broad set of digital identity use cases, providing secure access and enabling everyone to safely use any technology. Auth0 will operate as an independent business unit within Okta, led by Auth0 Chief Executive Officer and Co-Founder Eugenio Pace, reporting directly ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Okta Completes Acquisition of Auth0",
+   "url": "https://auth0.com/blog/okta-acquisition-announcement/"
+  },
+  {
+   "content": "",
+   "description": "Okta, Inc. (formerly SaaSure Inc.) is an American identity and access management company based in San Francisco. [3] It provides cloud software that helps companies manage and secure user authentication into applications, and for developers to build identity controls into applications, websites, web services, and devices. [4] It was founded in 2009 and had its initial public offering in 2017 ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Okta, Inc. - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Okta,_Inc."
+  },
+  {
+   "content": "",
+   "description": "Explore Auth0's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Auth0 - 2026 Company Profile & Team - Tracxn",
+   "url": "https://tracxn.com/d/companies/auth0/__FH694bejbKDlBJXBj8VClfdytuMIiY3e_iH5spepNt8"
+  },
+  {
+   "content": "",
+   "description": "Okta, Inc. (NASDAQ:Okta) announced on 3/3/2021 that it has entered into a definitive agreement to acquire Auth0 in a stock transaction valued at approximately $6.5 billion. Together, Okta and Auth0 address a broad set of identity use cases, and the acquisition will accelerate the companies' shared vision of enabling everyone to safely use any technology, shaping the future of identity on the ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Okta Signs Definitive Agreement to Acquire Auth0",
+   "url": "https://auth0.com/blog/okta-auth0-announcement/"
+  },
+  {
+   "content": "",
+   "description": "Source 1 February 2024 \u00b7 Layoffs Parent company Okta announced it would cut about 400 jobs, about 7% of its workforce. Source 1 November 2023 \u00b7 Price B2C Essentials starting price changed from $23/mo for 1,000 MAU to $35/mo for 500 MAU for new sign-ups and subscription changes.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Who owns Auth0? Acquired by Okta in 2021 | SoftClub",
+   "url": "https://www.gosoftclub.com/acquisitions/auth0"
+  },
+  {
+   "content": "",
+   "description": "The company's platform provides login and authentication for a bevy of device types in a variety of formats, including single-sign-on, multi-factor authentication, and passwordless logins, enabling third-party websites to securely verify the users who access their websites.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Auth0 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+   "url": "https://pitchbook.com/profiles/company/64648-00"
+  },
+  {
+   "content": "",
+   "description": "Auth0 is a Technology company based in Bellevue, United States, founded in 2013. Identity and access management solutions are provided for developers.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Auth0 \u2014 Company Profile | The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/auth0/bl8ife1o56fxzcr7z"
+  },
+  {
+   "content": "",
+   "description": "Okta and Auth0 are now one team. With combined developer and enterprise expertise, Okta and Auth0 will shape the future of identity on the internet.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Okta and Auth0",
+   "url": "https://www.okta.com/okta-and-auth0/"
+  }
+ ],
+ "total_results": 8
+}

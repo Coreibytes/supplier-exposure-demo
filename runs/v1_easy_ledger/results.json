@@ -1,0 +1,305 @@
+{
+ "truth_groups": {
+  "amazon": {
+   "spend": 1910000,
+   "share": 0.18
+  },
+  "alphabet": {
+   "spend": 1540000,
+   "share": 0.1451
+  },
+  "microsoft": {
+   "spend": 1240000,
+   "share": 0.1169
+  },
+  "salesforce": {
+   "spend": 1140000,
+   "share": 0.1074
+  },
+  "twilio": {
+   "spend": 1030000,
+   "share": 0.0971
+  },
+  "ibm": {
+   "spend": 930000,
+   "share": 0.0877
+  },
+  "datadog": {
+   "spend": 820000,
+   "share": 0.0773
+  },
+  "broadcom": {
+   "spend": 760000,
+   "share": 0.0716
+  },
+  "cisco": {
+   "spend": 640000,
+   "share": 0.0603
+  },
+  "okta": {
+   "spend": 600000,
+   "share": 0.0566
+  }
+ },
+ "total_spend": 10610000,
+ "A": {
+  "correct": 19,
+  "incorrect": 0,
+  "missed": 1,
+  "n": 20,
+  "accuracy": 0.95,
+  "human_review": 0,
+  "groups": 11,
+  "top_group": "amazon",
+  "top_group_share": 0.18,
+  "group_spend": {
+   "amazon": 1910000,
+   "alphabet": 1540000,
+   "microsoft": 1240000,
+   "salesforce": 1140000,
+   "ibm": 930000,
+   "datadog": 820000,
+   "broadcom": 760000,
+   "cisco": 640000,
+   "okta": 600000,
+   "twilio": 580000,
+   "segment": 450000
+  },
+  "per_payee": {
+   "P01": {
+    "payee": "Amazon Web Services",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P02": {
+    "payee": "Whole Foods Market",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.whobrands.com/brands/whole-foods"
+    ]
+   },
+   "P03": {
+    "payee": "Zappos.com",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/zappos",
+     "https://fourweekmba.com/who-owns-zappos/"
+    ]
+   },
+   "P04": {
+    "payee": "Audible",
+    "predicted": "amazon",
+    "truth": "amazon",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://www.whobrands.com/brands/audible",
+     "https://www.whobrands.com/brands/audible"
+    ]
+   },
+   "P05": {
+    "payee": "LinkedIn Corporation",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/LinkedIn",
+     "https://www.whobrands.com/brands/linkedin"
+    ]
+   },
+   "P06": {
+    "payee": "GitHub",
+    "predicted": "microsoft",
+    "truth": "microsoft",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://whoistheownerof.com/who-owns-github-complete-story-2026/",
+     "https://brandtree.org/brand/github"
+    ]
+   },
+   "P07": {
+    "payee": "Slack Technologies",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Slack_(software)",
+     "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+    ]
+   },
+   "P08": {
+    "payee": "Tableau Software",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/tableau",
+     "https://www.whobrands.com/brands/tableau"
+    ]
+   },
+   "P09": {
+    "payee": "MuleSoft",
+    "predicted": "salesforce",
+    "truth": "salesforce",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/mulesoft",
+     "https://www.whobrands.com/brands/mulesoft"
+    ]
+   },
+   "P10": {
+    "payee": "Red Hat",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Red_Hat",
+     "https://www.redhat.com/en/ibm"
+    ]
+   },
+   "P11": {
+    "payee": "HashiCorp",
+    "predicted": "ibm",
+    "truth": "ibm",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/HashiCorp",
+     "https://www.polaris7.io/who-owns/hashicorp-inc"
+    ]
+   },
+   "P12": {
+    "payee": "VMware",
+    "predicted": "broadcom",
+    "truth": "broadcom",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/VMware",
+     "https://brandtree.org/brand/vmware"
+    ]
+   },
+   "P13": {
+    "payee": "Splunk",
+    "predicted": "cisco",
+    "truth": "cisco",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Splunk",
+     "https://www.whobrands.com/brands/splunk"
+    ]
+   },
+   "P14": {
+    "payee": "Google Cloud",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://brandtree.org/brand/google-cloud",
+     "https://www.whobrands.com/brands/google-cloud"
+    ]
+   },
+   "P15": {
+    "payee": "Mandiant",
+    "predicted": "alphabet",
+    "truth": "alphabet",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Mandiant"
+    ]
+   },
+   "P16": {
+    "payee": "Okta",
+    "predicted": "okta",
+    "truth": "okta",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P17": {
+    "payee": "Auth0",
+    "predicted": "okta",
+    "truth": "okta",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": [
+     "https://auth0.com/blog/okta-acquisition-announcement/"
+    ]
+   },
+   "P18": {
+    "payee": "Twilio",
+    "predicted": "twilio",
+    "truth": "twilio",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P19": {
+    "payee": "Segment",
+    "predicted": "segment",
+    "truth": "twilio",
+    "verdict": "missed",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   },
+   "P20": {
+    "payee": "Datadog",
+    "predicted": "datadog",
+    "truth": "datadog",
+    "verdict": "correct",
+    "source": "search",
+    "needs_review": false,
+    "urls": []
+   }
+  },
+  "seconds": 57.3,
+  "usage": {
+   "search_calls": {
+    "lite": 20,
+    "standard": 0
+   },
+   "agent_runs": {},
+   "cache_hits": 0
+  },
+  "cost_usd": 0.022,
+  "cost_per_correct_usd": 0.0012,
+  "label": "Basic search"
+ }
+}

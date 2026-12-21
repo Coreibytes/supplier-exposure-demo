@@ -1,0 +1,564 @@
+{
+ "_elapsed_s": 275.3,
+ "_run_id": "task_run_9111a6cfa54e42ec895e8a5d051069f8",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2022,
+    "payee_id": "P16",
+    "payee_name": "Mandiant",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P17",
+    "payee_name": "Twilio",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm",
+    "ultimate_parent": "Twilio Inc."
+   },
+   {
+    "ownership_since_year": 2020,
+    "payee_id": "P18",
+    "payee_name": "Segment",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform",
+    "ultimate_parent": "Twilio Inc."
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P19",
+    "payee_name": "Qualtrics",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/",
+    "ultimate_parent": "Silver Lake"
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P20",
+    "payee_name": "Datadog",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+    "ultimate_parent": "Datadog, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Google Completes Acquisition of Mandiant",
+    "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+   },
+   {
+    "title": "Google completes acquisition of Mandiant | Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-mandiant"
+   },
+   {
+    "title": "twlo-20251231",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+   },
+   {
+    "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+    "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+   },
+   {
+    "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+    "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+   },
+   {
+    "title": "ddog-20251231",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Completes Acquisition of Mandiant",
+       "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a secondary source (aggregator)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Completes Acquisition of Mandiant",
+       "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a secondary source (aggregator)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026companies in the world. Google is a subsidiary of Alphabet Inc. About Google Cloud Google Cloud accelerates every\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Completes Acquisition of Mandiant",
+       "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Google completes acquisition of Mandiant | Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-mandiant"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Mandiant September 12, 2022 * Twitter Share * Linkedin Share * Facebook Share\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Completes Acquisition of Mandiant",
+       "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a secondary source (aggregator). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "twlo-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "twlo-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_ TWILIO INC. (Exact name of registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "twlo-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+       "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+       "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026on LinkedIn * Twilio on Youtube Copyright \u00a9 2026 Twilio Inc. All rights reserved. Considering Twilio? * About\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+       "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Contact sales Start for free Company November 02, 2020 \u2013 San Francisco Twilio Completes Acquisition of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+       "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+       "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+       "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Chief Communications Officer press@qualtrics.com Silver Lake Matt Benson Managing Director and Head of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+       "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026share in cash PROVO, Utah & SEATTLE \u2013 June 28, 2023 \u2013 Qualtrics, the leader and creator of the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+       "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "ddog-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "ddog-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026OF 1934 For the transition period from __ to __ Datadog, Inc. (Exact Name of Registrant as Specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "ddog-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "medium",
+   "reasoning": "Medium confidence - trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "aggregator",
+     "source_intent": null,
+     "title": "Google Completes Acquisition of Mandiant",
+     "type": "secondary",
+     "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Google completes acquisition of Mandiant | Google Cloud Blog",
+     "type": "primary",
+     "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-mandiant"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "twlo-20251231",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Twilio Completes Acquisition of Segment, the Market-leading Customer ...",
+     "type": "primary",
+     "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+     "type": "primary",
+     "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "ddog-20251231",
+     "type": "secondary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:00:02.795327Z",
+  "created_at": "2026-12-21T16:55:38.252851Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_9111a6cfa54e42ec895e8a5d051069f8",
+  "interaction_id": "task_run_9111a6cfa54e42ec895e8a5d051069f8",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {
+     "ownership_since_year": 2
+    },
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 264.4,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T16:55:38.375146Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 99,
+  "page_reads": 7,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

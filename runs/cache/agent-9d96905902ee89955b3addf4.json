@@ -1,0 +1,615 @@
+{
+ "_elapsed_s": 229.2,
+ "_run_id": "task_run_2adbc53c4c5e412a9656eef7606bf85b",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2022,
+    "payee_id": "P06",
+    "payee_name": "Nuance Communications",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+    "ultimate_parent": "Microsoft Corporation"
+   },
+   {
+    "ownership_since_year": 2021,
+    "payee_id": "P07",
+    "payee_name": "Slack Technologies",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/",
+    "ultimate_parent": "Salesforce, Inc."
+   },
+   {
+    "ownership_since_year": 2019,
+    "payee_id": "P08",
+    "payee_name": "Tableau Software",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx",
+    "ultimate_parent": "Salesforce, Inc."
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P09",
+    "payee_name": "Informatica",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+    "ultimate_parent": "Salesforce, Inc."
+   },
+   {
+    "ownership_since_year": 2019,
+    "payee_id": "P10",
+    "payee_name": "Red Hat",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future",
+    "ultimate_parent": "International Business Machines Corporation (IBM)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+    "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+   },
+   {
+    "title": "Salesforce Completes Acquisition of Slack",
+    "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+   },
+   {
+    "title": "Salesforce completes acquisition of Slack",
+    "url": "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+   },
+   {
+    "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+    "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+   },
+   {
+    "title": "Salesforce Completes Acquisition of Informatica",
+    "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+   },
+   {
+    "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+    "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+   },
+   {
+    "title": "IBM Completes Acquisition of Red Hat",
+    "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026future of work and care REDMOND, Wash. \u2014 March 4, 2022 \u2014 Microsoft Corp (Nasdaq: MSFT) on Friday\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+       "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce Completes Acquisition of Slack",
+       "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to Preferred Sources Worldwide \u00a9 Copyright 2026 Salesforce, inc. All rights reserved. Various trademarks held by\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce Completes Acquisition of Slack",
+       "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce completes acquisition of Slack",
+       "url": "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026for success from anywhere SAN FRANCISCO, July 21, 2021\u2014Salesforce (NYSE: CRM), the global leader in CRM,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce Completes Acquisition of Slack",
+       "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce Completes Acquisition of Slack",
+       "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+       "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Your Privacy Choices \u00a9 Copyright 2025 Salesforce, Inc. All rights reserved. Various trademarks held by\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+       "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026see and understand data SAN FRANCISCO, Aug. 1, 2019 /PRNewswire/ -- Salesforce (NYSE: CRM), the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+       "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+       "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "news",
+       "source_type": "secondary",
+       "title": "Salesforce Completes Acquisition of Informatica",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Your Privacy Choices \u00a9 Copyright 2025 Salesforce, Inc. All rights reserved. Various trademarks held by\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "news",
+       "source_type": "secondary",
+       "title": "Salesforce Completes Acquisition of Informatica",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Informatica November 18, 2025 SAN FRANCISCO--(BUSINESS WIRE)-- Salesforce\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "news",
+       "source_type": "secondary",
+       "title": "Salesforce Completes Acquisition of Informatica",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "news",
+       "source_type": "secondary",
+       "title": "Salesforce Completes Acquisition of Informatica",
+       "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+       "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Red Hat",
+       "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+       "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026over a five-year period. Red Hat\u2019s fiscal year 2019 revenue was $3.4 billion, up 15 percent\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+       "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+       "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    }
+   ],
+   "confidence": "medium",
+   "reasoning": "Medium confidence - trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Microsoft completes acquisition of Nuance, ushering in new era of ...",
+     "type": "primary",
+     "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Salesforce Completes Acquisition of Slack",
+     "type": "primary",
+     "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Salesforce completes acquisition of Slack",
+     "type": "primary",
+     "url": "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Salesforce.com, Inc. - Salesforce Completes Acquisition of Tableau",
+     "type": "secondary",
+     "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Salesforce Completes Acquisition of Informatica",
+     "type": "secondary",
+     "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines ...",
+     "type": "primary",
+     "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "IBM Completes Acquisition of Red Hat",
+     "type": "primary",
+     "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T16:59:21.692603Z",
+  "created_at": "2026-12-21T16:55:38.047461Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_2adbc53c4c5e412a9656eef7606bf85b",
+  "interaction_id": "task_run_2adbc53c4c5e412a9656eef7606bf85b",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 223.5,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T16:55:38.176157Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 101,
+  "page_reads": 8,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}
