@@ -24,7 +24,19 @@ def registry_view(rec):
     return {"kind": "silent", "why": rec.get("exception") or "no relationship record"}
 
 
-def route(payee_name, reg, web):
+# Added after the blind holdout (see docs/adjudication.md): a vendor name made of an ordinary word plus a
+# generic business descriptor ("Pinnacle Solutions LLC") matches many unrelated companies. Without a tax ID,
+# domain or address on the payee record, only a registry parent record can settle which one is meant.
+DESCRIPTORS = {"solutions", "technology", "technologies", "group", "services", "analytics", "software",
+               "partners", "systems", "consulting", "enterprises", "holdings"}
+
+
+def identity_ambiguous(payee_name, reg):
+    toks = [t for t in extract.re.findall(r"[a-z0-9]+", payee_name.lower()) if t not in {"inc", "llc", "ltd", "corp", "co", "the"}]
+    return len(toks) <= 3 and any(t in DESCRIPTORS for t in toks) and reg.get("kind") != "parent"
+
+
+def route(payee_name, reg, web, evidence_policy="standard"):
     """Decide whether cheap evidence is enough or the agent is needed.
     Returns (accept: bool, path: str, parent_key: str|None)."""
     pk = extract.key(payee_name)
@@ -40,8 +52,10 @@ def route(payee_name, reg, web):
         # owned companies report exactly that. Independence has to be shown by something positive.
         return False, ("conflict:registry_says_independent_web_names_parent" if web_ok else "registry_exception_not_proof"), None
     # registry silent
-    if web_ok:
+    if web_ok and evidence_policy == "standard":
         return True, "web_two_domains", wk
+    if web_ok:  # primary_required: two secondary web sources are not enough
+        return False, "secondary_evidence_only", None
     return False, "thin_evidence", None
 
 
@@ -91,9 +105,13 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
                               "says": reg.get("parent") or f"no parent ({reg.get('reason')})"})
     if web and web.get("urls"):
         d["evidence"].append({"type": "web_search", "urls": web["urls"][:2], "independent_domains": web.get("top_domains")})
+    if identity_ambiguous(payee["payee_name"], reg) and d.get("parent"):
+        d.update(grade="unproven", ambiguous_identity=True, parent_claimed=d["parent"], parent=None)
     # who needs to look
     reason = None
-    if d["grade"] in ("cited", "unproven"):
+    if d.get("ambiguous_identity"):
+        reason = "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match"
+    elif d["grade"] in ("cited", "unproven"):
         reason = f"grade {d['grade']}: evidence does not prove the relationship"
     elif "registry_disagrees" in d.get("flags", []):
         reason = "registry and a verified source name different parents"

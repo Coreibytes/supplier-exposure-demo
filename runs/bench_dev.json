@@ -1,0 +1,1356 @@
+{
+ "schema_version": 2,
+ "split": "dev",
+ "n": 36,
+ "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
+ "code_sha": "25c3dc7",
+ "date": "2026-12-21",
+ "billed": {
+  "agent_runs": 0,
+  "api_calls": 1
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 72,
+   "standard": 0
+  },
+  "extract_calls": 24,
+  "agent_runs": {},
+  "cache_hits": 95
+ },
+ "policies": {
+  "A": {
+   "correct": 23,
+   "missed": 10,
+   "false_assignment": 3,
+   "n": 36,
+   "per": {
+    "P21": {
+     "vendor": "Duo Security",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P22": {
+     "vendor": "AppDynamics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P23": {
+     "vendor": "ThousandEyes",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P24": {
+     "vendor": "NetSuite",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "oracle"
+     },
+     "grade": null
+    },
+    "P25": {
+     "vendor": "Marketo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P26": {
+     "vendor": "Workfront",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P27": {
+     "vendor": "Concur Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "sap"
+     },
+     "grade": null
+    },
+    "P28": {
+     "vendor": "Heroku",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P29": {
+     "vendor": "Trello",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "atlassian"
+     },
+     "grade": null
+    },
+    "P32": {
+     "vendor": "Venmo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paypal"
+     },
+     "grade": null
+    },
+    "P37": {
+     "vendor": "Carbon Black",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "vmware"
+     },
+     "grade": null
+    },
+    "P38": {
+     "vendor": "Pivotal Software",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "vmware"
+     },
+     "grade": null
+    },
+    "P39": {
+     "vendor": "SecureWorks",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "dell"
+     },
+     "grade": null
+    },
+    "P40": {
+     "vendor": "Moveworks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "servicenow"
+     },
+     "grade": null
+    },
+    "P41": {
+     "vendor": "Wiz",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "P42": {
+     "vendor": "CyberArk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "palo"
+     },
+     "grade": null
+    },
+    "P43": {
+     "vendor": "Confluent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P55": {
+     "vendor": "Paycor",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paychex"
+     },
+     "grade": null
+    },
+    "P56": {
+     "vendor": "Ansys",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P30": {
+     "vendor": "Apptio",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P44": {
+     "vendor": "Alteryx",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "clearlake"
+     },
+     "grade": null
+    },
+    "P45": {
+     "vendor": "Anaplan",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P46": {
+     "vendor": "Zendesk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "permira"
+     },
+     "grade": null
+    },
+    "P47": {
+     "vendor": "Smartsheet",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P48": {
+     "vendor": "SolarWinds",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "turn"
+     },
+     "grade": null
+    },
+    "P49": {
+     "vendor": "Medallia",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P50": {
+     "vendor": "Cvent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P51": {
+     "vendor": "Sumo Logic",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "francisco"
+     },
+     "grade": null
+    },
+    "P52": {
+     "vendor": "Everbridge",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P53": {
+     "vendor": "Dayforce",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P59": {
+     "vendor": "Stripe",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P60": {
+     "vendor": "Figma",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P61": {
+     "vendor": "DocuSign",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P62": {
+     "vendor": "Adobe",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P63": {
+     "vendor": "Plaid",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P64": {
+     "vendor": "Atlassian",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 4100000.0
+  },
+  "B": {
+   "correct": 36,
+   "n": 36,
+   "per": {
+    "P21": {
+     "vendor": "Duo Security",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P22": {
+     "vendor": "AppDynamics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P23": {
+     "vendor": "ThousandEyes",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P24": {
+     "vendor": "NetSuite",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "oracle"
+     },
+     "grade": null
+    },
+    "P25": {
+     "vendor": "Marketo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P26": {
+     "vendor": "Workfront",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P27": {
+     "vendor": "Concur Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "sap"
+     },
+     "grade": null
+    },
+    "P28": {
+     "vendor": "Heroku",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P29": {
+     "vendor": "Trello",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "atlassian"
+     },
+     "grade": null
+    },
+    "P32": {
+     "vendor": "Venmo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paypal"
+     },
+     "grade": null
+    },
+    "P37": {
+     "vendor": "Carbon Black",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P38": {
+     "vendor": "Pivotal Software",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P39": {
+     "vendor": "SecureWorks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P40": {
+     "vendor": "Moveworks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "servicenow"
+     },
+     "grade": null
+    },
+    "P41": {
+     "vendor": "Wiz",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P42": {
+     "vendor": "CyberArk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "palo"
+     },
+     "grade": null
+    },
+    "P43": {
+     "vendor": "Confluent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "international"
+     },
+     "grade": null
+    },
+    "P55": {
+     "vendor": "Paycor",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paychex"
+     },
+     "grade": null
+    },
+    "P56": {
+     "vendor": "Ansys",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "synopsys"
+     },
+     "grade": null
+    },
+    "P30": {
+     "vendor": "Apptio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P44": {
+     "vendor": "Alteryx",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "clearlake"
+     },
+     "grade": null
+    },
+    "P45": {
+     "vendor": "Anaplan",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P46": {
+     "vendor": "Zendesk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hellman"
+     },
+     "grade": null
+    },
+    "P47": {
+     "vendor": "Smartsheet",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P48": {
+     "vendor": "SolarWinds",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "turn"
+     },
+     "grade": null
+    },
+    "P49": {
+     "vendor": "Medallia",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P50": {
+     "vendor": "Cvent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P51": {
+     "vendor": "Sumo Logic",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "francisco"
+     },
+     "grade": null
+    },
+    "P52": {
+     "vendor": "Everbridge",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P53": {
+     "vendor": "Dayforce",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P59": {
+     "vendor": "Stripe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "stripe"
+     },
+     "grade": null
+    },
+    "P60": {
+     "vendor": "Figma",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "figma"
+     },
+     "grade": null
+    },
+    "P61": {
+     "vendor": "DocuSign",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "docusign"
+     },
+     "grade": null
+    },
+    "P62": {
+     "vendor": "Adobe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P63": {
+     "vendor": "Plaid",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "plaid"
+     },
+     "grade": null
+    },
+    "P64": {
+     "vendor": "Atlassian",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "atlassian"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 870000.0
+  },
+  "C": {
+   "correct": 34,
+   "false_assignment": 2,
+   "n": 36,
+   "per": {
+    "P21": {
+     "vendor": "Duo Security",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P22": {
+     "vendor": "AppDynamics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P23": {
+     "vendor": "ThousandEyes",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P24": {
+     "vendor": "NetSuite",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "oracle"
+     },
+     "grade": null
+    },
+    "P25": {
+     "vendor": "Marketo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P26": {
+     "vendor": "Workfront",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P27": {
+     "vendor": "Concur Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "sap"
+     },
+     "grade": null
+    },
+    "P28": {
+     "vendor": "Heroku",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P29": {
+     "vendor": "Trello",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "atlassian"
+     },
+     "grade": null
+    },
+    "P32": {
+     "vendor": "Venmo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paypal"
+     },
+     "grade": null
+    },
+    "P37": {
+     "vendor": "Carbon Black",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P38": {
+     "vendor": "Pivotal Software",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "vmware"
+     },
+     "grade": null
+    },
+    "P39": {
+     "vendor": "SecureWorks",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "dell"
+     },
+     "grade": null
+    },
+    "P40": {
+     "vendor": "Moveworks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "servicenow"
+     },
+     "grade": null
+    },
+    "P41": {
+     "vendor": "Wiz",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P42": {
+     "vendor": "CyberArk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "palo"
+     },
+     "grade": null
+    },
+    "P43": {
+     "vendor": "Confluent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "international"
+     },
+     "grade": null
+    },
+    "P55": {
+     "vendor": "Paycor",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paychex"
+     },
+     "grade": null
+    },
+    "P56": {
+     "vendor": "Ansys",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "synopsys"
+     },
+     "grade": null
+    },
+    "P30": {
+     "vendor": "Apptio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P44": {
+     "vendor": "Alteryx",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "clearlake"
+     },
+     "grade": null
+    },
+    "P45": {
+     "vendor": "Anaplan",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P46": {
+     "vendor": "Zendesk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hellman"
+     },
+     "grade": null
+    },
+    "P47": {
+     "vendor": "Smartsheet",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P48": {
+     "vendor": "SolarWinds",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "turn"
+     },
+     "grade": null
+    },
+    "P49": {
+     "vendor": "Medallia",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P50": {
+     "vendor": "Cvent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": null
+    },
+    "P51": {
+     "vendor": "Sumo Logic",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "francisco"
+     },
+     "grade": null
+    },
+    "P52": {
+     "vendor": "Everbridge",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P53": {
+     "vendor": "Dayforce",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": null
+    },
+    "P59": {
+     "vendor": "Stripe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "stripe"
+     },
+     "grade": null
+    },
+    "P60": {
+     "vendor": "Figma",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "figma"
+     },
+     "grade": null
+    },
+    "P61": {
+     "vendor": "DocuSign",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "docusign"
+     },
+     "grade": null
+    },
+    "P62": {
+     "vendor": "Adobe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "adobe"
+     },
+     "grade": null
+    },
+    "P63": {
+     "vendor": "Plaid",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "plaid"
+     },
+     "grade": null
+    },
+    "P64": {
+     "vendor": "Atlassian",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "atlassian"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 1640000.0
+  },
+  "D": {
+   "correct": 33,
+   "missed": 2,
+   "false_assignment": 1,
+   "n": 36,
+   "per": {
+    "P21": {
+     "vendor": "Duo Security",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": "corroborated"
+    },
+    "P22": {
+     "vendor": "AppDynamics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": "corroborated"
+    },
+    "P23": {
+     "vendor": "ThousandEyes",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": "corroborated"
+    },
+    "P24": {
+     "vendor": "NetSuite",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "oracle"
+     },
+     "grade": "corroborated"
+    },
+    "P25": {
+     "vendor": "Marketo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": "verified"
+    },
+    "P26": {
+     "vendor": "Workfront",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "adobe"
+     },
+     "grade": "verified"
+    },
+    "P27": {
+     "vendor": "Concur Technologies",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": "unproven"
+    },
+    "P28": {
+     "vendor": "Heroku",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": "verified"
+    },
+    "P29": {
+     "vendor": "Trello",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "atlassian"
+     },
+     "grade": "verified"
+    },
+    "P32": {
+     "vendor": "Venmo",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paypal"
+     },
+     "grade": "cited"
+    },
+    "P37": {
+     "vendor": "Carbon Black",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": "cited"
+    },
+    "P38": {
+     "vendor": "Pivotal Software",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": "unproven"
+    },
+    "P39": {
+     "vendor": "SecureWorks",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "dell"
+     },
+     "grade": "corroborated"
+    },
+    "P40": {
+     "vendor": "Moveworks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "servicenow"
+     },
+     "grade": "verified"
+    },
+    "P41": {
+     "vendor": "Wiz",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "registry"
+    },
+    "P42": {
+     "vendor": "CyberArk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paloalto"
+     },
+     "grade": "corroborated"
+    },
+    "P43": {
+     "vendor": "Confluent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": "registry"
+    },
+    "P55": {
+     "vendor": "Paycor",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "paychex"
+     },
+     "grade": "verified"
+    },
+    "P56": {
+     "vendor": "Ansys",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "synopsys"
+     },
+     "grade": "verified"
+    },
+    "P30": {
+     "vendor": "Apptio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": "verified"
+    },
+    "P44": {
+     "vendor": "Alteryx",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "clearlake"
+     },
+     "grade": "corroborated"
+    },
+    "P45": {
+     "vendor": "Anaplan",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": "verified"
+    },
+    "P46": {
+     "vendor": "Zendesk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hellman"
+     },
+     "grade": "verified"
+    },
+    "P47": {
+     "vendor": "Smartsheet",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": "verified"
+    },
+    "P48": {
+     "vendor": "SolarWinds",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "turn"
+     },
+     "grade": "verified"
+    },
+    "P49": {
+     "vendor": "Medallia",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": "verified"
+    },
+    "P50": {
+     "vendor": "Cvent",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "blackstone"
+     },
+     "grade": "verified"
+    },
+    "P51": {
+     "vendor": "Sumo Logic",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "francisco"
+     },
+     "grade": "verified"
+    },
+    "P52": {
+     "vendor": "Everbridge",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": "verified"
+    },
+    "P53": {
+     "vendor": "Dayforce",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "thoma"
+     },
+     "grade": "verified"
+    },
+    "P59": {
+     "vendor": "Stripe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "stripe"
+     },
+     "grade": "registry"
+    },
+    "P60": {
+     "vendor": "Figma",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "figma"
+     },
+     "grade": "independent_listed"
+    },
+    "P61": {
+     "vendor": "DocuSign",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "docusign"
+     },
+     "grade": "independent_as_reported"
+    },
+    "P62": {
+     "vendor": "Adobe",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "adobe"
+     },
+     "grade": "independent_as_reported"
+    },
+    "P63": {
+     "vendor": "Plaid",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "plaid"
+     },
+     "grade": "independent_as_reported"
+    },
+    "P64": {
+     "vendor": "Atlassian",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "atlassian"
+     },
+     "grade": "independent_as_reported"
+    }
+   },
+   "primary_spend_share": 0.5749,
+   "exposure_error_usd": 1890000.0
+  }
+ }
+}

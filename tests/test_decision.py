@@ -65,3 +65,12 @@ def test_registry_exception_without_corroboration_is_not_proof_of_independence()
     reg = {"kind": "silent", "why": "NON_PUBLIC"}
     assert decision.registry_view({"entity": "Q", "parent": None, "exception": "NON_PUBLIC"})["kind"] == "silent"
     assert reg["kind"] == "silent"
+
+
+def test_generic_name_without_registry_is_not_assigned():
+    from supplier_exposure import decision
+    reg = {"kind": "silent", "why": "no LEI found"}
+    d = decision.finalize({"payee_name": "Pinnacle Solutions LLC"}, {}, reg, {"top": None, "urls": []}, "agent",
+                          None, agent_row={"relationship": "subsidiary_or_division", "ultimate_parent": "Akima"},
+                          verification={"status": "verified"})
+    assert d["parent"] is None and d["grade"] == "unproven" and d["needs_review"]

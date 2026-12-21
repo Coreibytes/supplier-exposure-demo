@@ -44,7 +44,7 @@ def agent_rows(client, payees, agent_log=None):
     return out
 
 
-def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry=False):
+def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry=False, evidence_policy="standard"):
     t0 = time.time()
     results, escalate = {}, []
     # stage 1: registry + web for everyone (cheap), recorded step by step so a crash resumes
@@ -58,7 +58,7 @@ def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry
         if web is None:
             web = web_view(client, p)
             ledger.record(pid, "web", web)
-        accept, path, pk = decision.route(p["payee_name"], reg, web)
+        accept, path, pk = decision.route(p["payee_name"], reg, web, evidence_policy)
         if accept:
             results[pid] = decision.finalize(p, aliases, reg, web, path, pk)
         else:
