@@ -4,7 +4,7 @@
  "evidence_policy": "primary_required",
  "n": 24,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "c4ac7f0",
+ "code_sha": "59e782e",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -16,15 +16,13 @@
    "standard": 0
   },
   "extract_calls": 23,
-  "agent_runs": {
-   "high": 5
-  },
-  "cache_hits": 76
+  "agent_runs": {},
+  "cache_hits": 71
  },
  "policies": {
   "A": {
-   "missed": 6,
-   "false_assignment": 2,
+   "missed": 7,
+   "false_assignment": 1,
    "unsupported_claim": 5,
    "correct": 9,
    "correct_abstention": 2,
@@ -50,10 +48,10 @@
     },
     "H03": {
      "vendor": "Square, Inc.",
-     "verdict": "false_assignment",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "block"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": null
     },
@@ -248,7 +246,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 3990000.0
+   "exposure_error_usd": 3660000.0
   },
   "B": {
    "correct": 17,
@@ -703,10 +701,9 @@
    "exposure_error_usd": 3430000.0
   },
   "D": {
-   "missed": 1,
-   "correct": 16,
-   "unsupported_claim": 1,
-   "correct_abstention": 6,
+   "missed": 9,
+   "correct": 8,
+   "correct_abstention": 7,
    "n": 24,
    "per": {
     "H01": {
@@ -720,10 +717,10 @@
     },
     "H02": {
      "vendor": "Zoom Video Communications",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "zoom"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -732,9 +729,9 @@
      "verdict": "correct",
      "claim": {
       "claim": "independent",
-      "parent": "block"
+      "parent": "square"
      },
-     "grade": "cited"
+     "grade": "corroborated"
     },
     "H04": {
      "vendor": "Facebook, Inc.",
@@ -747,28 +744,28 @@
     },
     "H05": {
      "vendor": "FireEye, Inc.",
-     "verdict": "unsupported_claim",
+     "verdict": "correct_abstention",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "H06": {
      "vendor": "Apollo.io",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "apollo"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "H07": {
      "vendor": "Apollo Global Management",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "apollo"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -801,37 +798,37 @@
     },
     "H11": {
      "vendor": "Looker",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "H12": {
      "vendor": "Fitbit",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "H13": {
      "vendor": "YouTube",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "H14": {
      "vendor": "Waze",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -846,10 +843,10 @@
     },
     "H16": {
      "vendor": "WhatsApp",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "meta"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -887,7 +884,7 @@
       "claim": "abstain",
       "parent": null
      },
-     "grade": "unproven"
+     "grade": "cited"
     },
     "H21": {
      "vendor": "Keystone Data Services",
@@ -927,7 +924,7 @@
     }
    },
    "primary_spend_share": 0.1687,
-   "exposure_error_usd": 480000.0
+   "exposure_error_usd": 2470000.0
   }
  },
  "decisions": {
@@ -936,7 +933,7 @@
    "grade": "unproven",
    "path": "registry_exception_not_proof",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "ZoomInfo Technologies",
     "contracting_entity": "ZOOMINFO TECHNOLOGIES INC.",
@@ -968,27 +965,27 @@
    "flags": null
   },
   "H03": {
-   "parent": "block",
-   "grade": "cited",
-   "path": "secondary_evidence_only",
-   "needs_review": true,
-   "review_reason": "grade cited: evidence does not prove the relationship",
+   "parent": "square",
+   "grade": "corroborated",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
    "roles": {
     "commercial_name": "Square, Inc.",
     "contracting_entity": null,
     "contracting_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "block",
+    "ultimate_accounting_parent": "square",
     "sponsor": null,
-    "status": "resolved",
-    "independence_note": null
+    "status": "independent",
+    "independence_note": "renamed: now block"
    },
    "flags": null
   },
   "H04": {
    "parent": "meta",
    "grade": "independent_as_reported",
-   "path": "conflict:registry_says_independent_web_names_parent",
+   "path": "registry_exception_not_proof",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1060,7 +1057,7 @@
   "H08": {
    "parent": "masco",
    "grade": "verified",
-   "path": "secondary_evidence_only",
+   "path": "thin_evidence",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1224,7 +1221,7 @@
   "H17": {
    "parent": "amazon",
    "grade": "verified",
-   "path": "secondary_evidence_only",
+   "path": "thin_evidence",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1260,9 +1257,9 @@
   "H19": {
    "parent": null,
    "grade": "unproven",
-   "path": "secondary_evidence_only",
+   "path": "ambiguous_identity_needs_second_channel",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Pinnacle Solutions LLC",
     "contracting_entity": "PINNACLE OZONE SOLUTIONS, LLC",
@@ -1276,19 +1273,19 @@
    "flags": null
   },
   "H20": {
-   "parent": null,
-   "grade": "unproven",
+   "parent": "enlightenment",
+   "grade": "cited",
    "path": "conflict:registry_says_independent_web_names_parent",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Summit Technology Group",
     "contracting_entity": "Summit Technology Consulting Group, LLC",
     "contracting_lei": "254900EQYEPY9KVVWJ83",
     "direct_parent": null,
-    "ultimate_accounting_parent": null,
+    "ultimate_accounting_parent": "enlightenment",
     "sponsor": null,
-    "status": "unresolved",
+    "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
@@ -1300,7 +1297,7 @@
    "grade": "unproven",
    "path": "thin_evidence",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Keystone Data Services",
     "contracting_entity": null,
@@ -1336,7 +1333,7 @@
    "grade": "unproven",
    "path": "thin_evidence",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Apex Software Partners",
     "contracting_entity": null,
@@ -1354,7 +1351,7 @@
    "grade": "unproven",
    "path": "thin_evidence",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Northstar Systems LLC",
     "contracting_entity": null,

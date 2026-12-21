@@ -1,0 +1,515 @@
+{
+ "_elapsed_s": 274.9,
+ "_run_id": "task_run_b63b706ae2ad4fd69c53a64fca336600",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": null,
+    "payee_id": "H06",
+    "payee_name": "Apollo.io",
+    "relationship": "independent",
+    "source_url": "https://www.apollo.io/about",
+    "ultimate_parent": "Apollo.io"
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "H07",
+    "payee_name": "Apollo Global Management",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681",
+    "ultimate_parent": "Apollo Global Management, Inc."
+   },
+   {
+    "ownership_since_year": 1954,
+    "payee_id": "H08",
+    "payee_name": "Delta Faucet Company",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://jobs.masco.com/deltafaucet/us/en/our-brands",
+    "ultimate_parent": "Masco Corporation"
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "H09",
+    "payee_name": "Delta Air Lines",
+    "relationship": "independent",
+    "source_url": "https://data.sec.gov/submissions/CIK0000027904.json",
+    "ultimate_parent": "Delta Air Lines, Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "H10",
+    "payee_name": "Box, Inc.",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm",
+    "ultimate_parent": "Box, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "About Us - Apollo",
+    "url": "https://www.apollo.io/about"
+   },
+   {
+    "title": "Apollo Global Management, Inc. - SEC.gov",
+    "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681"
+   },
+   {
+    "title": "Our Brands | Delta Faucet - Masco",
+    "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+   },
+   {
+    "title": "Plumbing Products - Masco",
+    "url": "https://masco.com/our-products/plumbing/"
+   },
+   {
+    "title": "https://data.sec.gov/submissions/CIK0000027904.json",
+    "url": "https://data.sec.gov/submissions/CIK0000027904.json"
+   },
+   {
+    "title": "10-K - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "About Us - Apollo",
+       "url": "https://www.apollo.io/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "About Us - Apollo",
+       "url": "https://www.apollo.io/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "About Us - Apollo",
+       "url": "https://www.apollo.io/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Apollo Global Management, Inc. - SEC.gov",
+       "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Apollo Global Management, Inc. - SEC.gov",
+       "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Feedback * Classic version Home \u00bb Company Search Apollo Global Management, Inc. APO, APOS on NYSE This company's Exchange Act\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Apollo Global Management, Inc. - SEC.gov",
+       "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Our Brands | Delta Faucet - Masco",
+       "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Our Brands | Delta Faucet - Masco",
+       "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026more Delta Faucet Company is a subsidiary of Masco Corporation, a global leader in the design, manufacture and\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Our Brands | Delta Faucet - Masco",
+       "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Faucet Company Founded by Masco Corporation in 1954, Delta Faucet Company is a worldwide leader in\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Plumbing Products - Masco",
+       "url": "https://masco.com/our-products/plumbing/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://data.sec.gov/submissions/CIK0000027904.json",
+       "url": "https://data.sec.gov/submissions/CIK0000027904.json"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://data.sec.gov/submissions/CIK0000027904.json",
+       "url": "https://data.sec.gov/submissions/CIK0000027904.json"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026DELTA AIR LINES, INC.\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://data.sec.gov/submissions/CIK0000027904.json",
+       "url": "https://data.sec.gov/submissions/CIK0000027904.json"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "10-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "10-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "10-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 87% and trust per claim ratio is 81%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "About Us - Apollo",
+     "type": "primary",
+     "url": "https://www.apollo.io/about"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Apollo Global Management, Inc. - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Our Brands | Delta Faucet - Masco",
+     "type": "secondary",
+     "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Plumbing Products - Masco",
+     "type": "primary",
+     "url": "https://masco.com/our-products/plumbing/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://data.sec.gov/submissions/CIK0000027904.json",
+     "type": "primary",
+     "url": "https://data.sec.gov/submissions/CIK0000027904.json"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "10-K - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T18:37:47.400273Z",
+  "created_at": "2026-12-21T18:33:26.841037Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_b63b706ae2ad4fd69c53a64fca336600",
+  "interaction_id": "task_run_b63b706ae2ad4fd69c53a64fca336600",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {
+     "ownership_since_year": 4
+    },
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 260.4,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T18:33:26.977634Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 100,
+  "page_reads": 17,
+  "scripts_run": 4,
+  "searches": 5
+ }
+}

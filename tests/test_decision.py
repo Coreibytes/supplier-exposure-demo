@@ -74,3 +74,15 @@ def test_generic_name_without_registry_is_not_assigned():
                           None, agent_row={"relationship": "subsidiary_or_division", "ultimate_parent": "Akima"},
                           verification={"status": "verified"})
     assert d["parent"] is None and d["grade"] == "unproven" and d["needs_review"]
+
+
+def test_generic_name_accepted_only_when_web_and_agent_agree():
+    from supplier_exposure import decision
+    reg = {"kind": "silent", "why": "no LEI found"}
+    row = {"relationship": "subsidiary_or_division", "ultimate_parent": "Salesforce"}
+    ok = decision.finalize({"payee_name": "Slack Technologies"}, {}, reg, {"top": "salesforce", "urls": []}, "agent", None,
+                           agent_row=row, verification={"status": "verified"})
+    assert ok["parent"] == "salesforce"
+    bad = decision.finalize({"payee_name": "Slack Technologies"}, {}, reg, {"top": None, "urls": []}, "agent", None,
+                            agent_row=row, verification={"status": "verified"})
+    assert bad["parent"] is None and bad["needs_review"]

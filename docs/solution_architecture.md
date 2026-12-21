@@ -14,7 +14,7 @@ Following Nimble's own routing guidance: one closed fact goes to Search; a known
 
 ## Evidence rule (the part to challenge)
 
-Accept a search answer only when at least two independent domains name the same parent and no rival parent has two. Everything else escalates. It is deliberately conservative: on this sample it escalated 10 of 20 vendors and caught both search misses, but 8 of those escalations were unnecessary. A customer can trade review cost for risk by changing `min_domains` in `extract.sufficient`.
+Accept a search answer only when at least two independent domains name the same parent and no rival parent has two. Everything else escalates. It is deliberately conservative: on the 20-vendor pilot it escalated 10 vendors. Under the strict scorer, plain search misses 5 vendors (Amazon Web Services, Segment, Qualtrics, Twilio, Datadog), all inside those 10, so 5 of the escalations were unnecessary. A customer can trade review cost for risk by changing `min_domains` in `extract.sufficient`.
 
 ## API behaviour the client handles (`src/supplier_exposure/client.py`)
 

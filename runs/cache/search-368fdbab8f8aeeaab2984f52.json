@@ -1,0 +1,137 @@
+{
+ "_elapsed_s": 4.35,
+ "request_id": "b2757150-0c69-4a41-8f77-bc75e518da2d",
+ "results": [
+  {
+   "content": "",
+   "description": "Trellix (Musarubra US LLC, [2] formerly FireEye and McAfee Enterprise) is an American privately held cybersecurity company founded in 2022. It provides hardware, software, and services to investigate cybersecurity attacks, protect against malicious software, and analyze IT security risks.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Trellix - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trellix"
+  },
+  {
+   "content": "",
+   "description": "The combination of McAfee Enterprise and FireEye is now complete, forming a unified cybersecurity leader dedicated to protecting global organizations.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Combination of McAfee Enterprise and FireEye Complete - Trellix",
+   "url": "https://www.trellix.com/news/press-releases/combination-of-mcafee-enterprise-and-fireeye-complete/"
+  },
+  {
+   "content": "",
+   "description": "Mandiant, Inc. is a United States cybersecurity firm and a subsidiary of Google. The company published a report in February 2013 that implicated China in cyber espionage. In December 2013, FireEye acquired Mandiant for $1 billion. FireEye later sold its product line, name, and employees to Symphony Technology Group for $1.2 billion in June 2021.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Mandiant - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mandiant"
+  },
+  {
+   "content": "",
+   "description": "FireEye, Inc. Computer and Network Security Milpitas, California 405,458 followers FireEye is now Trellix! Follow us at Trellix for more as we bring security to life.",
+   "entities": [
+    {
+     "collected_at": "2026-11-04",
+     "company_type": "privately held",
+     "founded_year": 2004,
+     "headquarters": {
+      "city": "Milpitas",
+      "country": "United States",
+      "state": "California"
+     },
+     "industry": "computer and network security",
+     "linkedin_followers": 405682,
+     "linkedin_url": "https://www.linkedin.com/company/fireeye",
+     "name": "FireEye, Inc.",
+     "specialties": [
+      "next generation threat protection",
+      "#infosec",
+      "zero-day exploits/malware",
+      "targeted attacks",
+      "network security",
+      "incident response",
+      "adaptive defense",
+      "#DFIR",
+      "#cybersecurity",
+      "#EndpointSecurity"
+     ],
+     "type": "company",
+     "workforce_range": {
+      "label": "1001-5000 employees",
+      "max": 5000,
+      "min": 1001
+     }
+    }
+   ],
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "FireEye, Inc. - LinkedIn",
+   "url": "https://www.linkedin.com/company/fireeye"
+  },
+  {
+   "content": "",
+   "description": "FireEye is a Technology company based in Milpitas, United States, founded in 2004. Provider of a platform offering a suite of cyber security solutions.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "FireEye - 2026 Company Profile, Funding & Investors - The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/fireeye/t8jb2vj4nu83n41cl"
+  },
+  {
+   "content": "",
+   "description": "FireEye (Products Business) General Information Description Developer of enterprise security products designed to defend organizations across the different threat vectors. The company offers a range of cybersecurity products including SaaS security operations platform, cloud security platform, endpoint security, email security and network security and forensics, enabling organizations to ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "FireEye (Products Business) 2026 Company Profile: Valuation ... - PitchBook",
+   "url": "https://pitchbook.com/profiles/company/467153-20"
+  },
+  {
+   "content": "",
+   "description": "FireEye is a Technology company based in Reston, United States, founded in 2019. API listing platform is provided by FireEye for developer use.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "FireEye - 2026 Company Profile, Funding & Investors - The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/fireeye/4go5i2fc0k1roz0mw"
+  },
+  {
+   "content": "",
+   "description": "McAfee Enterprise and FireEye have relaunched as a new company called Trellix, its parent firm Symphony Technology Group (STG) has announced. McAfee Enterprise and FireEye merged in October 2021 following STG's acquisition of McAfee Enterprise earlier in the year.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "McAfee Enterprise and FireEye Relaunches as Trellix",
+   "url": "https://www.infosecurity-magazine.com/news/mcafee-fireeye-relaunches-trellix/"
+  }
+ ],
+ "total_results": 8
+}

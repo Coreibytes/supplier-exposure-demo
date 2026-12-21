@@ -1,0 +1,5 @@
+A {'correct': 23, 'false_assignment': 3, 'missed': 10, 'correct_abstention': None, 'unsupported_claim': None} exp_err 4100000.0 primary 0.0
+B {'correct': 36, 'false_assignment': None, 'missed': None, 'correct_abstention': None, 'unsupported_claim': None} exp_err 870000.0 primary 0.0
+C {'correct': 34, 'false_assignment': 2, 'missed': None, 'correct_abstention': None, 'unsupported_claim': None} exp_err 1640000.0 primary 0.0
+D {'correct': 33, 'false_assignment': 1, 'missed': 2, 'correct_abstention': None, 'unsupported_claim': None} exp_err 1890000.0 primary 0.5749
+esc C 25 esc D 24 billed {'agent_runs': 0, 'api_calls': 1}

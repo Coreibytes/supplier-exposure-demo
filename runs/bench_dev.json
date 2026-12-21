@@ -4,7 +4,7 @@
  "evidence_policy": "standard",
  "n": 36,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "c4ac7f0",
+ "code_sha": "59e782e",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -15,9 +15,9 @@
    "lite": 72,
    "standard": 0
   },
-  "extract_calls": 24,
+  "extract_calls": 27,
   "agent_runs": {},
-  "cache_hits": 95
+  "cache_hits": 98
  },
  "policies": {
   "A": {
@@ -687,8 +687,8 @@
    "exposure_error_usd": 0.0
   },
   "C": {
-   "correct": 34,
-   "false_assignment": 2,
+   "correct": 35,
+   "false_assignment": 1,
    "n": 36,
    "per": {
     "P21": {
@@ -801,10 +801,10 @@
     },
     "P39": {
      "vendor": "SecureWorks",
-     "verdict": "false_assignment",
+     "verdict": "correct",
      "claim": {
       "claim": "parent",
-      "parent": "dell"
+      "parent": "thoma"
      },
      "grade": null
     },
@@ -1017,12 +1017,11 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 770000.0
+   "exposure_error_usd": 650000.0
   },
   "D": {
-   "correct": 33,
-   "missed": 2,
-   "false_assignment": 1,
+   "correct": 32,
+   "missed": 4,
    "n": 36,
    "per": {
     "P21": {
@@ -1081,12 +1080,12 @@
     },
     "P27": {
      "vendor": "Concur Technologies",
-     "verdict": "missed",
+     "verdict": "correct",
      "claim": {
-      "claim": "abstain",
-      "parent": null
+      "claim": "parent",
+      "parent": "sap"
      },
-     "grade": "unproven"
+     "grade": "verified"
     },
     "P28": {
      "vendor": "Heroku",
@@ -1108,19 +1107,19 @@
     },
     "P32": {
      "vendor": "Venmo",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "paypal"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "P37": {
      "vendor": "Carbon Black",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "broadcom"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -1135,12 +1134,12 @@
     },
     "P39": {
      "vendor": "SecureWorks",
-     "verdict": "false_assignment",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "dell"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "corroborated"
+     "grade": "cited"
     },
     "P40": {
      "vendor": "Moveworks",
@@ -1165,7 +1164,7 @@
      "verdict": "correct",
      "claim": {
       "claim": "parent",
-      "parent": "paloalto"
+      "parent": "palo"
      },
      "grade": "corroborated"
     },
@@ -1350,8 +1349,8 @@
      "grade": "independent_as_reported"
     }
    },
-   "primary_spend_share": 0.5749,
-   "exposure_error_usd": 1440000.0
+   "primary_spend_share": 0.6157,
+   "exposure_error_usd": 1590000.0
   }
  },
  "decisions": {
@@ -1427,60 +1426,6 @@
    },
    "flags": null
   },
-  "P27": {
-   "parent": null,
-   "grade": "unproven",
-   "path": "web_two_domains",
-   "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
-   "roles": {
-    "commercial_name": "Concur Technologies",
-    "contracting_entity": "Concur Technologies, Inc.",
-    "contracting_lei": "OO5F1NP112HF423F0445",
-    "direct_parent": null,
-    "ultimate_accounting_parent": null,
-    "sponsor": null,
-    "status": "unresolved",
-    "independence_note": null
-   },
-   "flags": null
-  },
-  "P38": {
-   "parent": null,
-   "grade": "unproven",
-   "path": "web_two_domains",
-   "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
-   "roles": {
-    "commercial_name": "Pivotal Software",
-    "contracting_entity": null,
-    "contracting_lei": null,
-    "direct_parent": null,
-    "ultimate_accounting_parent": null,
-    "sponsor": null,
-    "status": "unresolved",
-    "independence_note": null
-   },
-   "flags": null
-  },
-  "P39": {
-   "parent": "dell",
-   "grade": "corroborated",
-   "path": "web_two_domains",
-   "needs_review": false,
-   "review_reason": null,
-   "roles": {
-    "commercial_name": "SecureWorks",
-    "contracting_entity": null,
-    "contracting_lei": null,
-    "direct_parent": null,
-    "ultimate_accounting_parent": "dell",
-    "sponsor": null,
-    "status": "resolved",
-    "independence_note": null
-   },
-   "flags": null
-  },
   "P41": {
    "parent": "alphabet",
    "grade": "registry",
@@ -1500,7 +1445,7 @@
    "flags": null
   },
   "P42": {
-   "parent": "paloalto",
+   "parent": "palo",
    "grade": "corroborated",
    "path": "registry+web",
    "needs_review": false,
@@ -1510,7 +1455,7 @@
     "contracting_entity": "CyberArk Software, Inc.",
     "contracting_lei": "2549006DYHAFRZEQD459",
     "direct_parent": "PALO ALTO NETWORKS LTD",
-    "ultimate_accounting_parent": "paloalto",
+    "ultimate_accounting_parent": "palo",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
@@ -1574,7 +1519,7 @@
   "P25": {
    "parent": "adobe",
    "grade": "verified",
-   "path": "conflict:registry_says_independent_web_names_parent",
+   "path": "registry_exception_not_proof",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1603,6 +1548,24 @@
     "contracting_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": "adobe",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P27": {
+   "parent": "sap",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Concur Technologies",
+    "contracting_entity": "Concur Technologies, Inc.",
+    "contracting_lei": "OO5F1NP112HF423F0445",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "sap",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
@@ -1676,6 +1639,42 @@
     "direct_parent": null,
     "ultimate_accounting_parent": "broadcom",
     "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P38": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "ambiguous_identity_needs_second_channel",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
+   "roles": {
+    "commercial_name": "Pivotal Software",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P39": {
+   "parent": "thoma",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "SecureWorks",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "thoma",
+    "sponsor": "thoma",
     "status": "resolved",
     "independence_note": null
    },
@@ -2025,11 +2024,14 @@
   }
  },
  "esc_c": [
+  "P25",
   "P26",
+  "P27",
   "P28",
   "P29",
   "P32",
   "P37",
+  "P39",
   "P40",
   "P41",
   "P43",
@@ -2054,10 +2056,13 @@
  "esc_d": [
   "P25",
   "P26",
+  "P27",
   "P28",
   "P29",
   "P32",
   "P37",
+  "P38",
+  "P39",
   "P40",
   "P55",
   "P56",

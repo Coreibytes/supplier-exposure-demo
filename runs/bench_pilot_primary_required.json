@@ -4,7 +4,7 @@
  "evidence_policy": "primary_required",
  "n": 20,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "c4ac7f0",
+ "code_sha": "59e782e",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -15,9 +15,9 @@
    "lite": 40,
    "standard": 0
   },
-  "extract_calls": 14,
+  "extract_calls": 13,
   "agent_runs": {},
-  "cache_hits": 54
+  "cache_hits": 53
  },
  "policies": {
   "A": {
@@ -646,21 +646,21 @@
     },
     "P07": {
      "vendor": "Slack Technologies",
-     "verdict": "missed",
+     "verdict": "correct",
      "claim": {
-      "claim": "abstain",
-      "parent": null
+      "claim": "parent",
+      "parent": "salesforce"
      },
-     "grade": "unproven"
+     "grade": "verified"
     },
     "P08": {
      "vendor": "Tableau Software",
-     "verdict": "missed",
+     "verdict": "correct",
      "claim": {
-      "claim": "abstain",
-      "parent": null
+      "claim": "parent",
+      "parent": "salesforce"
      },
-     "grade": "unproven"
+     "grade": "verified"
     },
     "P09": {
      "vendor": "Informatica",
@@ -678,7 +678,7 @@
       "claim": "parent",
       "parent": "ibm"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P11": {
      "vendor": "HashiCorp",
@@ -718,19 +718,19 @@
     },
     "P15": {
      "vendor": "Google Cloud",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "P16": {
      "vendor": "Mandiant",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "alphabet"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -771,8 +771,8 @@
      "grade": "independent_as_reported"
     }
    },
-   "primary_spend_share": 0.4196,
-   "exposure_error_usd": 800000.0
+   "primary_spend_share": 0.5382,
+   "exposure_error_usd": 1540000.0
   }
  },
  "decisions": {
@@ -842,6 +842,24 @@
     "contracting_lei": "6354003LMZZAKOPXLX69",
     "direct_parent": "MICROSOFT CORPORATION",
     "ultimate_accounting_parent": "microsoft",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P10": {
+   "parent": "ibm",
+   "grade": "registry",
+   "path": "registry",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Red Hat",
+    "contracting_entity": "RED HAT, LLC",
+    "contracting_lei": "08C2IQ0VM1B2PBTVHC56",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "ibm",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
@@ -921,19 +939,19 @@
    "flags": null
   },
   "P07": {
-   "parent": null,
-   "grade": "unproven",
-   "path": "conflict:registry_says_independent_web_names_parent",
-   "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "parent": "salesforce",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
    "roles": {
     "commercial_name": "Slack Technologies",
     "contracting_entity": "SLACK TECHNOLOGIES, INC.",
     "contracting_lei": "549300VIZRB02KN4IJ45",
     "direct_parent": null,
-    "ultimate_accounting_parent": null,
+    "ultimate_accounting_parent": "salesforce",
     "sponsor": null,
-    "status": "unresolved",
+    "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
@@ -941,19 +959,19 @@
    ]
   },
   "P08": {
-   "parent": null,
-   "grade": "unproven",
+   "parent": "salesforce",
+   "grade": "verified",
    "path": "conflict:registry_says_independent_web_names_parent",
-   "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "needs_review": false,
+   "review_reason": null,
    "roles": {
     "commercial_name": "Tableau Software",
     "contracting_entity": "TABLEAU SOFTWARE, LLC",
     "contracting_lei": "549300UGJZN4EZQWSE86",
     "direct_parent": null,
-    "ultimate_accounting_parent": null,
+    "ultimate_accounting_parent": "salesforce",
     "sponsor": null,
-    "status": "unresolved",
+    "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
@@ -978,28 +996,10 @@
    },
    "flags": null
   },
-  "P10": {
-   "parent": "ibm",
-   "grade": "corroborated",
-   "path": "conflict:registry_vs_web",
-   "needs_review": false,
-   "review_reason": null,
-   "roles": {
-    "commercial_name": "Red Hat",
-    "contracting_entity": "RED HAT, LLC",
-    "contracting_lei": "08C2IQ0VM1B2PBTVHC56",
-    "direct_parent": null,
-    "ultimate_accounting_parent": "ibm",
-    "sponsor": null,
-    "status": "resolved",
-    "independence_note": null
-   },
-   "flags": null
-  },
   "P11": {
    "parent": "ibm",
    "grade": "verified",
-   "path": "conflict:registry_says_independent_web_names_parent",
+   "path": "registry_exception_not_proof",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1019,7 +1019,7 @@
   "P14": {
    "parent": "hpe",
    "grade": "verified",
-   "path": "conflict:registry_says_independent_web_names_parent",
+   "path": "registry_exception_not_proof",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1175,7 +1175,6 @@
   "P07",
   "P08",
   "P09",
-  "P10",
   "P11",
   "P14",
   "P15",

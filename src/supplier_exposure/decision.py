@@ -40,7 +40,7 @@ def roles(payee, d, reg):
         "sponsor": parent if parent in SPONSORS else None,
         "status": "unresolved" if not parent else ("independent" if parent == extract.key(payee["payee_name"]) else "resolved"),
         "independence_note": ("registry reports no parent; that is not proof of independence"
-                              if reg.get("kind") == "no_parent" else None),
+                              if reg.get("kind") == "no_parent" else (f"renamed: now {d['renamed_to']}" if d.get("renamed_to") else None)),
     }
 
 
@@ -72,6 +72,8 @@ def route(payee_name, reg, web, evidence_policy="standard"):
         # owned companies report exactly that. Independence has to be shown by something positive.
         return False, ("conflict:registry_says_independent_web_names_parent" if web_ok else "registry_exception_not_proof"), None
     # registry silent
+    if web_ok and identity_ambiguous(payee_name, reg):
+        return False, "ambiguous_identity_needs_second_channel", None
     if web_ok and evidence_policy == "standard":
         return True, "web_two_domains", wk
     if web_ok:  # primary_required: two secondary web sources are not enough
@@ -125,12 +127,16 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
                               "says": reg.get("parent") or f"no parent ({reg.get('reason')})"})
     if web and web.get("urls"):
         d["evidence"].append({"type": "web_search", "urls": web["urls"][:2], "independent_domains": web.get("top_domains")})
-    if identity_ambiguous(payee["payee_name"], reg) and d.get("parent"):
+    renamed = (web or {}).get("renamed_to") or []
+    if d.get("parent") in renamed:  # the "parent" is the vendor's own new name
+        d.update(parent=extract.key(payee["payee_name"]), renamed_to=d["parent"], grade=d["grade"] if d["grade"] != "cited" else "corroborated")
+    # a generic name matches many companies; accept an answer only when two channels (web search and agent) agree
+    if identity_ambiguous(payee["payee_name"], reg) and d.get("parent") and d.get("parent") != (web or {}).get("top"):
         d.update(grade="unproven", ambiguous_identity=True, parent_claimed=d["parent"], parent=None)
     # who needs to look
     reason = None
     if d.get("ambiguous_identity"):
-        reason = "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match"
+        reason = "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree"
     elif d["grade"] in ("cited", "unproven"):
         reason = f"grade {d['grade']}: evidence does not prove the relationship"
     elif "registry_disagrees" in d.get("flags", []):

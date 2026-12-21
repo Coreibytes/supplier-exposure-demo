@@ -22,23 +22,36 @@ for v in vs:
     row = {"id": pid, "name": v["payee_name"], "spend": v["annual_spend_usd"], "truth": truth, "g": {}, "verdict": {}}
     for tag, res in (("std", std), ("pr", pr)):
         for p in "ABCD":
-            if tag == "pr" and p != "D": continue
+            if tag == "pr" and p not in ("C", "D"): continue
             per = res["policies"][p]["per"][pid]
-            row["g"][p if tag == "std" else "D_pr"] = truth if per["verdict"] == "correct" else group_of(per["claim"], v["payee_name"])
-            row["verdict"][p if tag == "std" else "D_pr"] = per["verdict"]
+            row["g"][p if tag == "std" else p + "_pr"] = truth if per["verdict"] == "correct" else group_of(per["claim"], v["payee_name"])
+            row["verdict"][p if tag == "std" else p + "_pr"] = per["verdict"]
     d = std["decisions"][pid]; dp = pr["decisions"][pid]
     row.update(grade=d["grade"], grade_pr=dp["grade"], path=d["path"], roles=d.get("roles"), review=d["needs_review"], review_pr=dp["needs_review"])
     pilot.append(row)
 
 def summ(res):
-    return {p: {k: v for k, v in res["policies"][p].items() if k != "per"} for p in "ABCD"}
+    out = {}
+    for p in "ABCD":
+        x = {k: v for k, v in res["policies"][p].items() if k != "per"}
+        if p == "D":
+            x["correct_with_primary"] = sum(1 for e in res["policies"][p]["per"].values() if e["verdict"] == "correct" and e["grade"] in bench.PRIMARY_GRADES)
+        out[p] = x
+    return out
+
+
+def baselines(vendors, key):
+    ab = {v["payee_id"]: {"claim": "abstain", "parent": None} for v in vendors}
+    ind = {v["payee_id"]: {"claim": "independent", "parent": None} for v in vendors}
+    f = lambda c: {k: v for k, v in bench.score(vendors, key, c).items() if k not in ("per", "primary_spend_share")}
+    return {"always_abstain": f(ab), "always_independent": f(ind)}
 def per(res): return {p: {pid: x["verdict"] for pid, x in res["policies"][p]["per"].items()} for p in "ABCD"}
 
 splits = {}
 for s in ("dev", "holdout"):
     res = load(f"bench_{s}.json"); prr = load(f"bench_{s}_primary_required.json")
     names = {v["payee_id"]: v for v in bench.load_vendors(".")[0]}
-    splits[s] = {"n": res["n"], "std": summ(res), "pr": summ(prr) if prr else None, "esc_c": len(res["esc_c"]), "esc_d": len(res["esc_d"]),
+    splits[s] = {"n": res["n"], "std": summ(res), "pr": summ(prr) if prr else None, "baselines": baselines([v for v in bench.load_vendors(".")[0] if v["split"] == s], bench.load_vendors(".")[1]), "esc_c": len(res["esc_c"]), "esc_d": len(res["esc_d"]),
                  "esc_d_pr": len(prr["esc_d"]) if prr else None, "key_sha256": res["key_sha256"], "date": res["date"],
                  "vendors": [{"id": pid, "name": names[pid]["payee_name"], "segment": names[pid]["segment"], "spend": names[pid]["annual_spend_usd"],
                               "verdict": per(res)["D"][pid], "verdict_B": per(res)["B"][pid], "grade": res["decisions"][pid]["grade"],

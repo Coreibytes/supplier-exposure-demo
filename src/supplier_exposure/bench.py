@@ -75,7 +75,8 @@ def _tokens(name):
 
 
 def claim_from_decision(d):
-    if d.get("grade") in ("unproven",) or not d.get("parent"):
+    # "cited" means the agent named a source we could not confirm: the pipeline holds it for review, it does not assert it
+    if d.get("grade") in ("unproven", "cited") or not d.get("parent"):
         return {"claim": "abstain", "parent": None}
     if d.get("parent") == extract.key(d.get("payee", "")) and len(_tokens(d.get("payee", ""))) == 1:
         # a one-word company whose registry "parent" is its own holding entity (Stripe -> Stripe Global Holdings)
@@ -99,9 +100,7 @@ def verdict(c, k):
 
 
 def _accepted(parent, accept):
-    """Exact match, or the predicted key starts with an accepted token ('paloalto' vs 'palo').
-    Added after the key was locked; it never changes the key file."""
-    return any(parent == a or (len(a) >= 4 and parent.startswith(a)) for a in accept)
+    return parent in set(accept)
 
 
 def group_of(vendor, c, k):
@@ -155,7 +154,7 @@ def flagged_sweep(vendors, key, claims, limits):
     _, t, p = exposure_error(vendors, key, claims)
     rows = []
     for lim in limits:
-        ft = {k for k, s in t.items() if s / total >= lim and not k.startswith("own:") or (k.startswith("own:") and s / total >= lim)}
+        ft = {k for k, s in t.items() if s / total >= lim}
         fp = {k for k, s in p.items() if s / total >= lim}
         rows.append({"limit": lim, "missed_flags": sorted(ft - fp), "false_flags": sorted(fp - ft)})
     return rows

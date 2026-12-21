@@ -1,0 +1,629 @@
+{
+ "_elapsed_s": 336.3,
+ "_run_id": "task_run_ae1218883f3c4685bb347291dccb5f35",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2014,
+    "payee_id": "H16",
+    "payee_name": "WhatsApp",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm",
+    "ultimate_parent": "Meta Platforms, Inc."
+   },
+   {
+    "ownership_since_year": 2018,
+    "payee_id": "H17",
+    "payee_name": "Ring",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2009,
+    "payee_id": "H18",
+    "payee_name": "Zappos.com",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com",
+    "ultimate_parent": "Amazon.com, Inc."
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "H19",
+    "payee_name": "Pinnacle Solutions LLC",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/",
+    "ultimate_parent": "NANA Regional Corporation"
+   },
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "H20",
+    "payee_name": "Summit Technology Group",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/",
+    "ultimate_parent": "Enlightenment Capital"
+   }
+  ],
+  "sources": [
+   {
+    "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+   },
+   {
+    "title": "Meta - Facebook to Acquire WhatsApp - investor.atmeta.com",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+   },
+   {
+    "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+    "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+   },
+   {
+    "title": "Amazon.com Acquires Zappos.com - US Press Center",
+    "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+   },
+   {
+    "title": "Akima Completes Acquisition of Pinnacle Solutions",
+    "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+   },
+   {
+    "title": "https://www.nana.com/about/",
+    "url": "https://www.nana.com/about/"
+   },
+   {
+    "title": "Press Release: Summit Technology Group (STG) is now Allocore",
+    "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/"
+   },
+   {
+    "title": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount",
+    "url": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Meta - Facebook to Acquire WhatsApp - investor.atmeta.com",
+       "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Arrangements of Certain Officers. On October 4, 2014, Jan Koum, WhatsApp's co-founder and CEO, was\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+       "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+       "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Source: Amazon Amazon.com, Inc. Media Hotline Amazon-pr@amazon.com\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+       "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Investor Relations * Contact Us April 11, 2018 Amazon and Ring Close Acquisition\u2014Now Working\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+       "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon.com Acquires Zappos.com - US Press Center",
+       "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon.com Acquires Zappos.com - US Press Center",
+       "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026About Amazon.com Amazon.com, Inc. (NASDAQ:AMZN), a Fortune 500 company based in\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon.com Acquires Zappos.com - US Press Center",
+       "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026an agreement to acquire Zappos.com on July 22, 2009. The Zappos management team will remain intact,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Amazon.com Acquires Zappos.com - US Press Center",
+       "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Akima Completes Acquisition of Pinnacle Solutions",
+       "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Akima Completes Acquisition of Pinnacle Solutions",
+       "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Akima Completes Acquisition of Pinnacle Solutions",
+       "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+      },
+      {
+       "excerpts": [
+        "\u2026Search... * Business * Shareholders * NANAtkut NANA Regional Corporation Menu * About UsSubmenu * Featured * Media *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.nana.com/about/",
+       "url": "https://www.nana.com/about/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Acquisition of Pinnacle Solutions Jul 03, 2023 3 min News Newest Akima subsidiary, Pinnacle will\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Akima Completes Acquisition of Pinnacle Solutions",
+       "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Press Release: Summit Technology Group (STG) is now Allocore",
+       "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Press Release: Summit Technology Group (STG) is now Allocore",
+       "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to Allocore. Allocore is a portfolio company of Enlightenment Capital. The rebranded company and product strategy mark\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Press Release: Summit Technology Group (STG) is now Allocore",
+       "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026for Undisclosed Amount by Aidan Daly April 5, 2024, 11:47 am Enlightenment Capital Logo Company\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount",
+       "url": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (news). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "FB_8-K_Closing_of_WhatsApp_Acquisition - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Meta - Facebook to Acquire WhatsApp - investor.atmeta.com",
+     "type": "primary",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Amazon-and-Ring-Close-AcquisitionNow-Working-Together-to-Empower ...",
+     "type": "primary",
+     "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Amazon.com Acquires Zappos.com - US Press Center",
+     "type": "primary",
+     "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Akima Completes Acquisition of Pinnacle Solutions",
+     "type": "primary",
+     "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.nana.com/about/",
+     "type": "primary",
+     "url": "https://www.nana.com/about/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Press Release: Summit Technology Group (STG) is now Allocore",
+     "type": "primary",
+     "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "news",
+     "source_intent": null,
+     "title": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount",
+     "type": "primary",
+     "url": "https://www.executivebiz.com/articles/enlightenment-capital-invests-in-summit-technology-group-for-undisclosed-amount"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T18:38:59.655901Z",
+  "created_at": "2026-12-21T18:33:27.054002Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_ae1218883f3c4685bb347291dccb5f35",
+  "interaction_id": "task_run_ae1218883f3c4685bb347291dccb5f35",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 332.5,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T18:33:27.175797Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 111,
+  "page_reads": 19,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

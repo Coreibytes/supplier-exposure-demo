@@ -10,7 +10,7 @@ from . import decision, evidence, extract, impact, pipeline, strategies
 from .ledger import Ledger
 
 EXTRA_ALIASES = {"ibm": ["ibm", "international business machines"], "alphabet": ["alphabet", "google"],
-                 "paloalto": ["palo alto networks"], "samsung": ["samsung electronics", "samsung"],
+                 "palo": ["palo alto networks"], "samsung": ["samsung electronics", "samsung"],
                  "dell": ["dell technologies", "dell"], "hpe": ["hewlett packard enterprise", "hpe"]}
 LIMITS = [0.03, 0.05, 0.075, 0.10, 0.15]
 

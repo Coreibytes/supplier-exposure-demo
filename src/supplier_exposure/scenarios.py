@@ -17,13 +17,35 @@ PAYEES = [{"payee_id": f"V{i}", "payee_name": n, "category": "x", "annual_spend_
           for i, n in enumerate(["Acme Cloud", "Borealis Data", "Cobalt Labs"], 1)]
 
 
-def _result(owner):
-    return {"results": [{"url": "https://a.com/x", "title": f"Acme Cloud is a subsidiary of {owner}", "description": ""},
-                        {"url": "https://b.org/y", "title": f"{owner} acquired Acme Cloud", "description": ""}]}
+def _result(owner, name="Acme Cloud"):
+    return {"results": [{"url": "https://a.com/x", "title": f"{name} is a subsidiary of {owner}", "description": ""},
+                        {"url": "https://b.org/y", "title": f"{owner} acquired {name}", "description": ""}]}
 
 
 def _client(tmp, transport, **kw):
     return Nimble(api_key="k", cache_dir=Path(tmp) / "cache", transport=transport, sleep=lambda s: None, **kw)
+
+
+def fake_api(owner="BigCo", agent_rows=None, fail_for=None, counter=None):
+    """Transport that behaves like the Nimble endpoints: search, extract, agent runs."""
+    def t(method, path, body):
+        if counter is not None:
+            counter.append((method, path, (body or {}).get("query")))
+        if path == "/v2/search":
+            q = body["query"]
+            if fail_for and fail_for in q:
+                return 503, {}, "down"
+            if owner is None:
+                return 200, {}, json.dumps({"results": []})
+            return 200, {}, json.dumps(_result(owner, q.split(" ultimate parent")[0]))
+        if path == "/v2/extract":
+            return 200, {}, json.dumps({"data": {"markdown": ""}})
+        if path == "/v2/agents/runs":
+            return 200, {}, json.dumps({"web_search_agent_id": "a", "id": "r", "is_active": False, "status": "completed"})
+        if path.endswith("/result"):
+            return 200, {}, json.dumps({"output": {"content": agent_rows or []}})
+        return 404, {}, "?"
+    return t
 
 
 def rate_limit():
@@ -90,31 +112,48 @@ def duplicate_and_missing_agent_rows():
             {"payee_id": "V2", "payee_name": "Borealis Data", "relationship": "sold_to_someone"},
             {"payee_id": "V9", "payee_name": "Stranger", "relationship": "independent", "ultimate_parent": "x"}]
     clean, bad = recovery.validate_rows(rows, ask)
-    return {"injected": "conflicting duplicate, schema violation, unrequested vendor, one vendor never returned",
-            "behavior": f"{len(clean)} rows used, {len(bad)} quarantined for a person; a vendor with no row at all is sent to review by pipeline.run",
-            "passed": not clean and len(bad) == 4}
+    with tempfile.TemporaryDirectory() as t:
+        led = Ledger(str(Path(t) / "l.db"))
+        good = [{"payee_id": "V1", "payee_name": "Acme Cloud", "relationship": "independent", "ultimate_parent": "Acme Cloud", "source_url": ""},
+                {"payee_id": "V2", "payee_name": "Borealis Data", "relationship": "independent", "ultimate_parent": "Borealis Data", "source_url": ""}]
+        c = _client(t, fake_api(owner=None, agent_rows=good))
+        with mock.patch("supplier_exposure.registry.lookup", return_value=None):
+            r = pipeline.run(c, PAYEES, {}, led, agent_log={})
+    v3 = r["decisions"]["V3"]
+    return {"injected": "conflicting duplicate, schema violation, unrequested vendor (validator); agent run that never returns vendor V3 (full pipeline)",
+            "behavior": f"validator: {len(clean)} rows used, {len(bad)} quarantined; pipeline: V3 needs_review={v3['needs_review']} ('{v3['review_reason']}')",
+            "passed": not clean and len(bad) == 4 and v3["needs_review"] and "did not return" in v3["review_reason"]}
 
 
 def contradictory_evidence():
-    reg = {"kind": "parent", "parent": "Alpha Holdings", "as_of": "2026-01-01", "status": "ISSUED"}
-    web = {"top": "beta", "sufficient": True, "top_domains": 2, "urls": ["https://a.com", "https://b.org"]}
-    accept, path, _ = decision.route("Acme Cloud", reg, web)
-    d = decision.finalize(PAYEES[0], {}, reg, web, path, None,
-                          agent_row={"relationship": "subsidiary_or_division", "ultimate_parent": "Beta Corp"}, verification={"status": "cited"})
+    reg = {"entity": "ACME CLOUD INC", "lei": "L1", "parent": "ALPHA HOLDINGS", "last_update": "2026-01-01", "status": "ISSUED", "direct_parent": None}
+    row = [{"payee_id": "V1", "payee_name": "Acme Cloud", "relationship": "subsidiary_or_division", "ultimate_parent": "BigCo", "source_url": ""}]
+    with tempfile.TemporaryDirectory() as t:
+        led = Ledger(str(Path(t) / "l.db"))
+        with mock.patch("supplier_exposure.registry.lookup", return_value=reg):
+            pipeline.run(_client(t, fake_api(owner="BigCo", agent_rows=row)), PAYEES[:1], {}, led, agent_log={})
+        d = led.decisions()["V1"]
+        queue = led.open_reviews()
     kinds = {e["type"] for e in d["evidence"]}
-    return {"injected": "registry says Alpha, two web sources say Beta", "behavior": f"not auto-accepted ({path}); both kept in the record {sorted(kinds)}; "
-            f"needs_review={d['needs_review']}", "passed": not accept and {"registry", "web_search"} <= kinds and d["needs_review"]}
+    return {"injected": "registry says Alpha Holdings; two web sources and the agent say BigCo (full pipeline)",
+            "behavior": f"not auto-accepted (path {d['path']}); both sides kept in the record {sorted(kinds)}; flags {d.get('flags')}; in review queue: {bool(queue)}",
+            "passed": d["path"].startswith("conflict") and {"registry", "web_search"} <= kinds and bool(queue)}
 
 
 def stale_cache():
     with tempfile.TemporaryDirectory() as t:
         led = Ledger(str(Path(t) / "l.db"))
-        led.record("V1", "web", {"top": "oldco"})
-        fresh = led.done("V1", "web", max_age_s=90 * 86400)
-        stale = led.done("V1", "web", max_age_s=90 * 86400, now=__import__("time").time() + 120 * 86400)
-        return {"injected": "evidence recorded 120 days ago, freshness policy 90 days",
-                "behavior": "within policy it is reused; past policy it is treated as not done and re-verified",
-                "passed": fresh is not None and stale is None}
+        calls = []
+        def run(cache, max_age):
+            c = Nimble(api_key="k", cache_dir=Path(t) / cache, transport=fake_api(counter=calls), sleep=lambda s: None)
+            with mock.patch("supplier_exposure.registry.lookup", return_value=None):
+                pipeline.run(c, PAYEES, {}, led, agent_log={}, max_age_s=max_age)
+            n = len([x for x in calls if x[1] == "/v2/search"]); calls.clear(); return n
+        first = run("c1", None)
+        within = run("c2", 90 * 86400)       # evidence is minutes old, policy is 90 days: reused
+        expired = run("c3", 0)               # policy says everything older than 0 s is stale: re-fetched
+        return {"injected": "freshness policy applied to evidence already on file", "behavior": f"first run {first} searches; within policy {within}; past policy {expired} (re-verified, not reused)",
+                "passed": first == 3 and within == 0 and expired == 3}
 
 
 def bad_override_rolled_back():
@@ -134,18 +173,29 @@ def bad_override_rolled_back():
 def api_unavailable():
     with tempfile.TemporaryDirectory() as t:
         led = Ledger(str(Path(t) / "l.db"))
-        c, r = _fake_run(t, lambda m, p, b: (503, {}, "down"), led)
-        saved = led.db.execute("SELECT COUNT(*) FROM decision").fetchone()[0]
-        return {"injected": "Nimble returns 503 on every call", "behavior": f"run status '{r['status']}', {saved} vendors marked pending for review, nothing lost; "
-                "a later run retries only those", "passed": r["status"] == "partial" and saved == 3}
+        c1 = _client(t, fake_api(fail_for="Borealis"))
+        with mock.patch("supplier_exposure.registry.lookup", return_value=None):
+            r1 = pipeline.run(c1, PAYEES, {}, led, agent_log={p["payee_id"]: {"payee_id": p["payee_id"], "payee_name": p["payee_name"], "relationship": "cannot_verify"} for p in PAYEES})
+            calls = []
+            c2 = Nimble(api_key="k", cache_dir=Path(t) / "c2", transport=fake_api(counter=calls), sleep=lambda s: None)
+            r2 = pipeline.run(c2, PAYEES, {}, led, agent_log={})
+        retried = [x[2] for x in calls if x[1] == "/v2/search"]
+        return {"injected": "Nimble returns 503 for one vendor's searches, then recovers", "behavior": f"first run status '{r1['status']}' (that vendor held for review, other work kept); resume made {len(retried)} search call(s), only for the failed vendor; final status '{r2['status']}'",
+                "passed": r1["status"] == "partial" and len(retried) == 1 and "Borealis" in retried[0] and r2["status"] == "complete"}
 
 
 def data_change_alert():
-    base = {"V1": {"parent": "amazon", "grade": "verified"}, "V2": {"parent": "google", "grade": "verified"}, "V3": {"parent": "x", "grade": "verified"}}
-    cur = {"V1": {"parent": "amazon", "grade": "verified"}, "V2": {"parent": "alphabet", "grade": "verified"}, "V3": {"parent": "x", "grade": "cited"}}
-    a = recovery.compare_runs(base, cur)
-    return {"injected": "same vendors, upstream sources changed between runs", "behavior": f"{len(a)} alerts: {[x['kind'] for x in a]}",
-            "passed": [x["kind"] for x in a] == ["parent_changed", "grade_lowered"]}
+    outs = []
+    for owner in ("BigCo", "OtherCo"):
+        with tempfile.TemporaryDirectory() as t:
+            led = Ledger(str(Path(t) / "l.db"))
+            with mock.patch("supplier_exposure.registry.lookup", return_value=None):
+                pipeline.run(_client(t, fake_api(owner=owner)), PAYEES, {}, led, agent_log={})
+            outs.append(led.decisions())
+    a = recovery.compare_runs(*outs)
+    same = recovery.compare_runs(outs[0], outs[0])
+    return {"injected": "same three vendors, upstream sources now name a different owner (two pipeline runs)", "behavior": f"{len(a)} alerts: {sorted({x['kind'] for x in a})}; comparing a run with itself gives {len(same)} alerts",
+            "passed": len(a) == 3 and all(x["kind"] == "parent_changed" for x in a) and not same}
 
 
 ALL = [rate_limit, budget_exhausted, crash_and_resume, duplicate_and_missing_agent_rows, contradictory_evidence,

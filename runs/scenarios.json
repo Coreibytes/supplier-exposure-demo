@@ -19,20 +19,20 @@
  },
  {
   "scenario": "duplicate_and_missing_agent_rows",
-  "injected": "conflicting duplicate, schema violation, unrequested vendor, one vendor never returned",
-  "behavior": "0 rows used, 4 quarantined for a person; a vendor with no row at all is sent to review by pipeline.run",
+  "injected": "conflicting duplicate, schema violation, unrequested vendor (validator); agent run that never returns vendor V3 (full pipeline)",
+  "behavior": "validator: 0 rows used, 4 quarantined; pipeline: V3 needs_review=True ('agent did not return this vendor')",
   "passed": true
  },
  {
   "scenario": "contradictory_evidence",
-  "injected": "registry says Alpha, two web sources say Beta",
-  "behavior": "not auto-accepted (conflict:registry_vs_web); both kept in the record ['agent_citation', 'registry', 'web_search']; needs_review=True",
+  "injected": "registry says Alpha Holdings; two web sources and the agent say BigCo (full pipeline)",
+  "behavior": "not auto-accepted (path conflict:registry_vs_web); both sides kept in the record ['agent_citation', 'registry', 'web_search']; flags ['registry_disagrees']; in review queue: True",
   "passed": true
  },
  {
   "scenario": "stale_cache",
-  "injected": "evidence recorded 120 days ago, freshness policy 90 days",
-  "behavior": "within policy it is reused; past policy it is treated as not done and re-verified",
+  "injected": "freshness policy applied to evidence already on file",
+  "behavior": "first run 3 searches; within policy 0; past policy 3 (re-verified, not reused)",
   "passed": true
  },
  {
@@ -43,14 +43,14 @@
  },
  {
   "scenario": "api_unavailable",
-  "injected": "Nimble returns 503 on every call",
-  "behavior": "run status 'partial', 3 vendors marked pending for review, nothing lost; a later run retries only those",
+  "injected": "Nimble returns 503 for one vendor's searches, then recovers",
+  "behavior": "first run status 'partial' (that vendor held for review, other work kept); resume made 1 search call(s), only for the failed vendor; final status 'complete'",
   "passed": true
  },
  {
   "scenario": "data_change_alert",
-  "injected": "same vendors, upstream sources changed between runs",
-  "behavior": "2 alerts: ['parent_changed', 'grade_lowered']",
+  "injected": "same three vendors, upstream sources now name a different owner (two pipeline runs)",
+  "behavior": "3 alerts: ['parent_changed']; comparing a run with itself gives 0 alerts",
   "passed": true
  }
 ]

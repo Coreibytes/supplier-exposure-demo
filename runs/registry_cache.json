@@ -1,5 +1,6 @@
 {
  "Adobe": {
+  "direct_parent": null,
   "entity": "ADOBE INC.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2026-06-16",
@@ -11,6 +12,7 @@
   "status": "ISSUED"
  },
  "Alteryx": {
+  "direct_parent": "Azurite Intermediate Holdings, Inc.",
   "entity": "ALTERYX, INC.",
   "exception": "NO_LEI",
   "last_update": "2026-05-29",
@@ -22,6 +24,7 @@
   "status": "ISSUED"
  },
  "Amazon Web Services": {
+  "direct_parent": "AMAZON.COM, INC.",
   "entity": "AMAZON WEB SERVICES, INC.",
   "last_update": "2026-09-16",
   "lei": "2549000I2PRQGGIGCA75",
@@ -33,6 +36,7 @@
   "status": "ISSUED"
  },
  "Anaplan": {
+  "direct_parent": null,
   "entity": "ANAPLAN, INC.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2026-03-03",
@@ -44,6 +48,7 @@
   "status": "ISSUED"
  },
  "Ansys": {
+  "direct_parent": null,
   "entity": "ANSYS, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2023-10-25",
@@ -54,7 +59,26 @@
   "parent": null,
   "status": "LAPSED"
  },
+ "Apex Software Partners": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "Apollo Global Management": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "Apollo.io": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "AppDynamics": {
+  "direct_parent": null,
   "entity": "AppDynamics, Inc.",
   "exception": "no_relationship_record",
   "last_update": "2023-08-04",
@@ -66,6 +90,7 @@
   "status": "LAPSED"
  },
  "Apptio": {
+  "direct_parent": null,
   "entity": "Apptio, Inc.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2022-03-14",
@@ -77,6 +102,7 @@
   "status": "LAPSED"
  },
  "Atlassian": {
+  "direct_parent": null,
   "entity": "ATLASSIAN CORPORATION",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-01-27",
@@ -86,6 +112,12 @@
   "next_renewal": "2027-02-24",
   "parent": null,
   "status": "ISSUED"
+ },
+ "Box, Inc.": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
  },
  "Braintree": {
   "entity": "Braintree Electric Light Department",
@@ -105,6 +137,7 @@
   "parent": null
  },
  "Concur Technologies": {
+  "direct_parent": null,
   "entity": "Concur Technologies, Inc.",
   "exception": "no_relationship_record",
   "last_update": "2023-08-04",
@@ -116,6 +149,7 @@
   "status": "LAPSED"
  },
  "Confluent": {
+  "direct_parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
   "entity": "Confluent, Inc.",
   "last_update": "2026-09-05",
   "lei": "254900MRZ83YWUV7SN74",
@@ -138,6 +172,7 @@
   "status": "ISSUED"
  },
  "Cvent": {
+  "direct_parent": null,
   "entity": "CVENT, INC.",
   "exception": "NO_LEI",
   "last_update": "2026-02-02",
@@ -149,6 +184,7 @@
   "status": "ISSUED"
  },
  "CyberArk": {
+  "direct_parent": "PALO ALTO NETWORKS LTD",
   "entity": "CyberArk Software, Inc.",
   "last_update": "2026-06-22",
   "lei": "2549006DYHAFRZEQD459",
@@ -160,6 +196,7 @@
   "status": "ISSUED"
  },
  "Datadog": {
+  "direct_parent": null,
   "entity": "DATADOG, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-12-16",
@@ -171,6 +208,7 @@
   "status": "ISSUED"
  },
  "Dayforce": {
+  "direct_parent": null,
   "entity": "DAYFORCE, INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2026-04-29",
@@ -181,7 +219,26 @@
   "parent": null,
   "status": "ISSUED"
  },
+ "Delta Air Lines": {
+  "direct_parent": null,
+  "entity": "Delta Air Lines, Inc.",
+  "exception": "NON_CONSOLIDATING",
+  "last_update": "2026-01-08",
+  "lei": "Q2CCMS6R0AS67HJMBN42",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2027-01-20",
+  "parent": null,
+  "status": "ISSUED"
+ },
+ "Delta Faucet Company": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "DocuSign": {
+  "direct_parent": null,
   "entity": "DOCUSIGN, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-12-08",
@@ -216,6 +273,7 @@
   "status": "ISSUED"
  },
  "Everbridge": {
+  "direct_parent": null,
   "entity": "EVERBRIDGE, INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2026-04-08",
@@ -226,7 +284,20 @@
   "parent": null,
   "status": "ISSUED"
  },
+ "Facebook, Inc.": {
+  "direct_parent": null,
+  "entity": "FACEBOOK OVERSEAS, INC.",
+  "exception": "NO_KNOWN_PERSON",
+  "last_update": "2026-10-12",
+  "lei": "984500F92F40EB39F532",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2027-10-21",
+  "parent": null,
+  "status": "ISSUED"
+ },
  "Figma": {
+  "direct_parent": null,
   "entity": "FIGMA, INC.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2026-12-18",
@@ -237,7 +308,26 @@
   "parent": null,
   "status": "ISSUED"
  },
+ "FireEye, Inc.": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "Fitbit": {
+  "direct_parent": null,
+  "entity": "FITBIT, INC.",
+  "exception": "NON_PUBLIC",
+  "last_update": "2023-08-04",
+  "lei": "549300GYQQ375BZPXK02",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2019-10-24",
+  "parent": null,
+  "status": "LAPSED"
+ },
  "GitHub": {
+  "direct_parent": "MICROSOFT CORPORATION",
   "entity": "GITHUB INC",
   "last_update": "2026-02-06",
   "lei": "6354003LMZZAKOPXLX69",
@@ -266,6 +356,7 @@
   "status": "ISSUED"
  },
  "HashiCorp": {
+  "direct_parent": null,
   "entity": "HASHICORP, INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2026-01-29",
@@ -282,7 +373,19 @@
   "looked_up": "2026-12-21",
   "parent": null
  },
+ "Horizon Analytics Inc": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "Informatica": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "Instagram": {
   "entity": null,
   "exception": "no_lei_found",
   "looked_up": "2026-12-21",
@@ -311,6 +414,7 @@
   "status": "LAPSED"
  },
  "Juniper Networks": {
+  "direct_parent": null,
   "entity": "JUNIPER NETWORKS, INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2026-09-04",
@@ -321,7 +425,14 @@
   "parent": null,
   "status": "ISSUED"
  },
+ "Keystone Data Services": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "LinkedIn Corporation": {
+  "direct_parent": "MICROSOFT CORPORATION",
   "entity": "LINKEDIN CORPORATION",
   "last_update": "2026-08-11",
   "lei": "5493001S6ND3ULAKYF67",
@@ -332,6 +443,12 @@
   "parent_lei": "INR2EJN1ERAN0W5ZP974",
   "status": "ISSUED"
  },
+ "Looker": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "Mailchimp": {
   "entity": null,
   "exception": "no_lei_found",
@@ -339,6 +456,7 @@
   "parent": null
  },
  "Mandiant": {
+  "direct_parent": null,
   "entity": "MANDIANT, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-07-31",
@@ -350,6 +468,7 @@
   "status": "LAPSED"
  },
  "Marketo": {
+  "direct_parent": null,
   "entity": "Marketo, Inc.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-05-29",
@@ -361,6 +480,7 @@
   "status": "LAPSED"
  },
  "Medallia": {
+  "direct_parent": null,
   "entity": "MEDALLIA, INC.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2026-03-05",
@@ -372,6 +492,7 @@
   "status": "ISSUED"
  },
  "Moveworks": {
+  "direct_parent": null,
   "entity": "MOVEWORKS, INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2025-04-08",
@@ -383,6 +504,7 @@
   "status": "LAPSED"
  },
  "NetSuite": {
+  "direct_parent": null,
   "entity": "NetSuite Inc.",
   "last_update": "2026-08-05",
   "lei": "549300GBY5VYCIKSRU87",
@@ -393,7 +515,14 @@
   "parent_lei": "1Z4GXXU7ZHVWFCD8TV52",
   "status": "LAPSED"
  },
+ "Northstar Systems LLC": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "Nuance Communications": {
+  "direct_parent": null,
   "entity": "Nuance Communications, Inc.",
   "exception": "no_relationship_record",
   "last_update": "2023-08-04",
@@ -410,6 +539,18 @@
   "looked_up": "2026-12-21",
   "parent": null
  },
+ "Pinnacle Solutions LLC": {
+  "direct_parent": null,
+  "entity": "PINNACLE OZONE SOLUTIONS, LLC",
+  "exception": "NO_LEI",
+  "last_update": "2025-09-16",
+  "lei": "254900SA11PLP4TLDH50",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2025-09-16",
+  "parent": null,
+  "status": "LAPSED"
+ },
  "Pivotal Software": {
   "entity": null,
   "exception": "no_lei_found",
@@ -417,6 +558,7 @@
   "parent": null
  },
  "Plaid": {
+  "direct_parent": null,
   "entity": "PLAID INC.",
   "exception": "NATURAL_PERSONS",
   "last_update": "2026-09-03",
@@ -428,6 +570,7 @@
   "status": "ISSUED"
  },
  "Qualtrics": {
+  "direct_parent": null,
   "entity": "QUALTRICS, LLC",
   "exception": "NON_PUBLIC",
   "last_update": "2026-12-18",
@@ -439,6 +582,7 @@
   "status": "ISSUED"
  },
  "Red Hat": {
+  "direct_parent": null,
   "entity": "RED HAT, LLC",
   "last_update": "2026-02-06",
   "lei": "08C2IQ0VM1B2PBTVHC56",
@@ -448,6 +592,12 @@
   "parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
   "parent_lei": "VGRQXHF3J8VDLUA7XE92",
   "status": "ISSUED"
+ },
+ "Ring": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
  },
  "SecureWorks": {
   "entity": null,
@@ -462,6 +612,7 @@
   "parent": null
  },
  "Slack Technologies": {
+  "direct_parent": null,
   "entity": "SLACK TECHNOLOGIES, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2023-08-04",
@@ -473,6 +624,7 @@
   "status": "LAPSED"
  },
  "Smartsheet": {
+  "direct_parent": null,
   "entity": "SMARTSHEET INC.",
   "exception": "NO_LEI",
   "last_update": "2026-03-17",
@@ -484,6 +636,7 @@
   "status": "ISSUED"
  },
  "SolarWinds": {
+  "direct_parent": null,
   "entity": "SOLARWINDS WORLDWIDE, LLC",
   "exception": "NO_LEI",
   "last_update": "2026-10-23",
@@ -495,6 +648,7 @@
   "status": "ISSUED"
  },
  "Splunk": {
+  "direct_parent": "CISCO SYSTEMS, INC.",
   "entity": "SPLUNK LLC",
   "last_update": "2026-02-11",
   "lei": "549300XGDSGBP6UEI867",
@@ -505,7 +659,14 @@
   "parent_lei": "549300LKFJ962MZ46593",
   "status": "ISSUED"
  },
+ "Square, Inc.": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "Stripe": {
+  "direct_parent": "STRIPE GLOBAL HOLDINGS INC.",
   "entity": "STRIPE, LLC",
   "last_update": "2026-01-12",
   "lei": "549300CLHGIPTCYHQ143",
@@ -516,7 +677,20 @@
   "parent_lei": "254900VYCQ4K0SLSXF22",
   "status": "ISSUED"
  },
+ "Summit Technology Group": {
+  "direct_parent": null,
+  "entity": "Summit Technology Consulting Group, LLC",
+  "exception": "NATURAL_PERSONS",
+  "last_update": "2022-03-14",
+  "lei": "254900EQYEPY9KVVWJ83",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2021-03-16",
+  "parent": null,
+  "status": "LAPSED"
+ },
  "Sumo Logic": {
+  "direct_parent": null,
   "entity": "SUMO LOGIC, INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-07-03",
@@ -528,6 +702,7 @@
   "status": "ISSUED"
  },
  "Tableau Software": {
+  "direct_parent": null,
   "entity": "TABLEAU SOFTWARE, LLC",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2024-09-25",
@@ -551,6 +726,7 @@
   "parent": null
  },
  "Twilio": {
+  "direct_parent": null,
   "entity": "TWILIO INC.",
   "exception": "NON_CONSOLIDATING",
   "last_update": "2026-03-04",
@@ -562,6 +738,7 @@
   "status": "ISSUED"
  },
  "Twitch Interactive": {
+  "direct_parent": "AMAZON.COM, INC.",
   "entity": "Twitch Interactive, Inc.",
   "last_update": "2026-06-16",
   "lei": "254900S5FQVEIQC7G353",
@@ -573,6 +750,7 @@
   "status": "ISSUED"
  },
  "VMware": {
+  "direct_parent": null,
   "entity": "VMWARE LLC",
   "last_update": "2026-08-17",
   "lei": "549300BUDHS3LRWBE814",
@@ -589,6 +767,24 @@
   "looked_up": "2026-12-21",
   "parent": null
  },
+ "Waze": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "WhatsApp": {
+  "direct_parent": null,
+  "entity": "WHATSAPP LLC",
+  "exception": "NON_CONSOLIDATING",
+  "last_update": "2026-07-15",
+  "lei": "984500DBD07752F00118",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2027-08-01",
+  "parent": null,
+  "status": "ISSUED"
+ },
  "Whole Foods Market": {
   "entity": null,
   "exception": "no_lei_found",
@@ -596,6 +792,7 @@
   "parent": null
  },
  "Wiz": {
+  "direct_parent": "GOOGLE LLC",
   "entity": "WIZ, INC.",
   "last_update": "2026-10-13",
   "lei": "6488C2T08TXT755U3P86",
@@ -612,7 +809,20 @@
   "looked_up": "2026-12-21",
   "parent": null
  },
+ "YouTube": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "Zappos.com": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
  "Zendesk": {
+  "direct_parent": null,
   "entity": "ZENDESK, INC.",
   "exception": "NO_KNOWN_PERSON",
   "last_update": "2026-11-19",
@@ -620,6 +830,24 @@
   "level": "ultimate-parent",
   "looked_up": "2026-12-21",
   "next_renewal": "2027-11-19",
+  "parent": null,
+  "status": "ISSUED"
+ },
+ "Zoom Video Communications": {
+  "entity": null,
+  "exception": "no_lei_found",
+  "looked_up": "2026-12-21",
+  "parent": null
+ },
+ "ZoomInfo Technologies": {
+  "direct_parent": null,
+  "entity": "ZOOMINFO TECHNOLOGIES INC.",
+  "exception": "NON_CONSOLIDATING",
+  "last_update": "2026-07-30",
+  "lei": "2549008GSAHW4UWFEM58",
+  "level": "ultimate-parent",
+  "looked_up": "2026-12-21",
+  "next_renewal": "2027-08-07",
   "parent": null,
   "status": "ISSUED"
  }

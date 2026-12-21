@@ -32,3 +32,18 @@ def test_rival_claim_blocks_sufficiency():
 def test_payee_never_claims_itself():
     f = extract.findings("Okta", [r("https://a.com", "Okta is a company of Okta, Inc.")])
     assert f["top"] is None
+
+
+def test_rename_is_not_a_parent():
+    from supplier_exposure import extract
+    res = [{"url": "https://a.com/x", "title": "Block, Inc. (formerly Square, Inc.) is a financial company", "description": ""},
+           {"url": "https://b.org/y", "title": "Square was renamed Block in 2021; Block acquired Afterpay", "description": ""}]
+    f = extract.findings("Square, Inc.", res)
+    assert "block" in f["renamed_to"] and f["top"] != "block"
+
+
+def test_any_rival_blocks_early_acceptance():
+    from supplier_exposure import extract
+    f = {"top": "dell", "top_domains": 2, "rivals": {"sophos": 1}}
+    assert not extract.sufficient(f)
+    assert extract.sufficient({"top": "dell", "top_domains": 2, "rivals": {}})

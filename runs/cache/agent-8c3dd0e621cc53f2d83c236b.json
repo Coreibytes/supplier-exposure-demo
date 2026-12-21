@@ -1,0 +1,712 @@
+{
+ "_elapsed_s": 321.3,
+ "_run_id": "task_run_4e28ae8a4ba44f089bb04bc99ac6c259",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2020,
+    "payee_id": "H11",
+    "payee_name": "Looker",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": 2021,
+    "payee_id": "H12",
+    "payee_name": "Fitbit",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": 2006,
+    "payee_id": "H13",
+    "payee_name": "YouTube",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": 2013,
+    "payee_id": "H14",
+    "payee_name": "Waze",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": 2012,
+    "payee_id": "H15",
+    "payee_name": "Instagram",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-acquire-Instagram/default.aspx",
+    "ultimate_parent": "Meta Platforms, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+   },
+   {
+    "title": "Google completes Fitbit acquisition - The Keyword",
+    "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+   },
+   {
+    "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+   },
+   {
+    "title": "goog-20251231",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+   },
+   {
+    "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+    "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+   },
+   {
+    "title": "Meta - Facebook to Acquire Instagram - investor.atmeta.com",
+    "url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-Acquire-Instagram/default.aspx"
+   },
+   {
+    "title": "Meta Platforms, Inc. - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-12312024x10kexhibit211.htm"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+      },
+      {
+       "excerpts": [
+        "\u2026The following is a list of subsidiaries of Alphabet Inc., omitting subsidiaries which, considered in the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Google completes Looker acquisition February 13, 2020 *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Google completes Fitbit acquisition - The Keyword",
+       "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Google completes Fitbit acquisition - The Keyword",
+       "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Google completes Fitbit acquisition - The Keyword",
+       "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+      },
+      {
+       "excerpts": [
+        "\u2026The following is a list of subsidiaries of Alphabet Inc., omitting subsidiaries which, considered in the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Google completes Fitbit acquisition Jan 14, 2021 * * * Rick Osterloh Senior Vice President,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Google completes Fitbit acquisition - The Keyword",
+       "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "goog-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+      },
+      {
+       "excerpts": [
+        "\u2026formats and delivery. 33. * * * Table of Contents Alphabet Inc. YouTube ads YouTube ads revenues increased $4.2\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "goog-20251231",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Everywhere MOUNTAIN VIEW, Calif., October 9, 2006 - Google Inc. (NASDAQ: GOOG) announced today that\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+       "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a secondary source (news)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+       "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+       "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+      },
+      {
+       "excerpts": [
+        "\u2026The following is a list of subsidiaries of Alphabet Inc., omitting subsidiaries which, considered in the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and Seals Deal With Waze Published Tue, Jun 11 201312:25 PM EDT WATCH LIVE Google Getty Images Google\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+       "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a secondary source (news). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Meta - Facebook to Acquire Instagram - investor.atmeta.com",
+       "url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-Acquire-Instagram/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Meta - Facebook to Acquire Instagram - investor.atmeta.com",
+       "url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-Acquire-Instagram/default.aspx"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Meta Platforms, Inc. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-12312024x10kexhibit211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Document EXHIBIT 21.1 LIST OF SUBSIDIARIES META PLATFORMS, INC. Cassin Networks ApS (Denmark) Edge Network\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Meta Platforms, Inc. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-12312024x10kexhibit211.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Releases Facebook to Acquire Instagram April 9, 2012 * Download this Press Release (opens in new\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Meta - Facebook to Acquire Instagram - investor.atmeta.com",
+       "url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-Acquire-Instagram/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 90%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Welcoming Looker to Google Cloud | Google Cloud Blog",
+     "type": "primary",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/googexhibit2101q42024.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Google completes Fitbit acquisition - The Keyword",
+     "type": "primary",
+     "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "goog-20251231",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "news",
+     "source_intent": null,
+     "title": "Google Makes It Official and Seals Deal With Waze - CNBC",
+     "type": "secondary",
+     "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Meta - Facebook to Acquire Instagram - investor.atmeta.com",
+     "type": "primary",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-Acquire-Instagram/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Meta Platforms, Inc. - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-12312024x10kexhibit211.htm"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T18:38:46.115537Z",
+  "created_at": "2026-12-21T18:33:27.010426Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_4e28ae8a4ba44f089bb04bc99ac6c259",
+  "interaction_id": "task_run_4e28ae8a4ba44f089bb04bc99ac6c259",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 319.0,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T18:33:27.121438Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 111,
+  "page_reads": 16,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

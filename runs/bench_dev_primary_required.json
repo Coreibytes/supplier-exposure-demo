@@ -4,7 +4,7 @@
  "evidence_policy": "primary_required",
  "n": 36,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "c4ac7f0",
+ "code_sha": "59e782e",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -1019,8 +1019,8 @@
    "exposure_error_usd": 0.0
   },
   "D": {
-   "correct": 34,
-   "missed": 2,
+   "correct": 32,
+   "missed": 4,
    "n": 36,
    "per": {
     "P21": {
@@ -1079,12 +1079,12 @@
     },
     "P27": {
      "vendor": "Concur Technologies",
-     "verdict": "missed",
+     "verdict": "correct",
      "claim": {
-      "claim": "abstain",
-      "parent": null
+      "claim": "parent",
+      "parent": "sap"
      },
-     "grade": "unproven"
+     "grade": "verified"
     },
     "P28": {
      "vendor": "Heroku",
@@ -1106,19 +1106,19 @@
     },
     "P32": {
      "vendor": "Venmo",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "paypal"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
     "P37": {
      "vendor": "Carbon Black",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "broadcom"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -1133,10 +1133,10 @@
     },
     "P39": {
      "vendor": "SecureWorks",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "thoma"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "cited"
     },
@@ -1163,7 +1163,7 @@
      "verdict": "correct",
      "claim": {
       "claim": "parent",
-      "parent": "paloalto"
+      "parent": "palo"
      },
      "grade": "corroborated"
     },
@@ -1348,8 +1348,8 @@
      "grade": "independent_as_reported"
     }
    },
-   "primary_spend_share": 0.6864,
-   "exposure_error_usd": 1320000.0
+   "primary_spend_share": 0.7272,
+   "exposure_error_usd": 1590000.0
   }
  },
  "decisions": {
@@ -1390,7 +1390,7 @@
    "flags": null
   },
   "P42": {
-   "parent": "paloalto",
+   "parent": "palo",
    "grade": "corroborated",
    "path": "registry+web",
    "needs_review": false,
@@ -1400,7 +1400,7 @@
     "contracting_entity": "CyberArk Software, Inc.",
     "contracting_lei": "2549006DYHAFRZEQD459",
     "direct_parent": "PALO ALTO NETWORKS LTD",
-    "ultimate_accounting_parent": "paloalto",
+    "ultimate_accounting_parent": "palo",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
@@ -1500,7 +1500,7 @@
   "P25": {
    "parent": "adobe",
    "grade": "verified",
-   "path": "conflict:registry_says_independent_web_names_parent",
+   "path": "registry_exception_not_proof",
    "needs_review": false,
    "review_reason": null,
    "roles": {
@@ -1536,19 +1536,19 @@
    "flags": null
   },
   "P27": {
-   "parent": null,
-   "grade": "unproven",
-   "path": "secondary_evidence_only",
-   "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "parent": "sap",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
    "roles": {
     "commercial_name": "Concur Technologies",
     "contracting_entity": "Concur Technologies, Inc.",
     "contracting_lei": "OO5F1NP112HF423F0445",
     "direct_parent": null,
-    "ultimate_accounting_parent": null,
+    "ultimate_accounting_parent": "sap",
     "sponsor": null,
-    "status": "unresolved",
+    "status": "resolved",
     "independence_note": null
    },
    "flags": null
@@ -1628,9 +1628,9 @@
   "P38": {
    "parent": null,
    "grade": "unproven",
-   "path": "secondary_evidence_only",
+   "path": "ambiguous_identity_needs_second_channel",
    "needs_review": true,
-   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Pivotal Software",
     "contracting_entity": null,
@@ -1646,7 +1646,7 @@
   "P39": {
    "parent": "thoma",
    "grade": "cited",
-   "path": "secondary_evidence_only",
+   "path": "thin_evidence",
    "needs_review": true,
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
