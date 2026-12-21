@@ -9,4 +9,10 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: python -m pytest -q
-      - run: python -m supplier_exposure run --replay
+      - run: python -m supplier_exposure.scenarios
+      - run: |
+          export PYTHONPATH=src
+          for s in pilot dev holdout; do
+            python scripts/run_bench.py $s --replay
+            python scripts/run_bench.py $s primary_required --replay
+          done

@@ -7,8 +7,10 @@ from supplier_exposure.cli import load_env
 from supplier_exposure.client import Budget, Nimble
 from supplier_exposure.ledger import Ledger
 
-split = sys.argv[1]
-epol = sys.argv[2] if len(sys.argv) > 2 else "standard"
+replay = "--replay" in sys.argv
+args = [a for a in sys.argv[1:] if a != "--replay"]
+split = args[0]
+epol = args[1] if len(args) > 1 else "standard"
 suffix = "" if epol == "standard" else "_" + epol
 load_env()
 if split == "pilot":
@@ -21,12 +23,12 @@ log = json.loads(logp.read_text()) if logp.exists() else {}
 old = json.load(open("runs/agent_log_full.json"))
 for k, v in old.items():
     log.setdefault(k, v)
-agent_budget = 0 if split in ("dev", "pilot") or epol != "standard" else 8
-client = Nimble(budget=Budget(agent_runs=agent_budget, api_calls=400))
+agent_budget = 0 if split in ("dev", "pilot") or replay or epol != "standard" else 8
+client = Nimble(budget=Budget(agent_runs=agent_budget, api_calls=400), replay=replay)
 db = Path(f"runs/ledger_{split}{suffix}.db"); db.unlink(missing_ok=True)
 led = Ledger(str(db)) if "path" in Ledger.__init__.__code__.co_varnames or True else Ledger()
 al = fullrun.aliases(".")
-r = bench.run_policies(client, vs, al, led, log, evidence_policy=epol)
+r = bench.run_policies(client, vs, al, led, log, replay_registry=replay, evidence_policy=epol)
 if epol == "standard":
     logp.write_text(json.dumps(r["agent_rows"], indent=1))
 res = {"schema_version": bench.SCHEMA_VERSION, "split": split, "evidence_policy": epol, "n": len(vs), "key_sha256": bench.key_sha("."),
@@ -39,4 +41,11 @@ for p in "ABCD":
     res["policies"][p] = s
     print(p, {k: s.get(k) for k in ("correct", "false_assignment", "missed", "correct_abstention", "unsupported_claim")}, "exp_err", ee, "primary", s["primary_spend_share"])
 print("esc C", len(r["esc_c"]), "esc D", len(r["esc_d"]), "billed", client.budget.billed)
-Path(f"runs/bench_{split}{suffix}.json").write_text(json.dumps(res, indent=1, default=str))
+out = Path(f"runs/bench_{split}{suffix}.json")
+if replay:  # CI check: results must reproduce the committed file exactly
+    old = json.loads(out.read_text())
+    for p in "ABCD":
+        a = {k: v for k, v in old["policies"][p].items() if k != "per"}; b = {k: v for k, v in res["policies"][p].items() if k != "per"}
+        assert a == b, (split, p, a, b)
+    print("replay reproduces committed results for", split, epol); sys.exit(0)
+out.write_text(json.dumps(res, indent=1, default=str))
