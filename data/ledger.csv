@@ -19,3 +19,47 @@ P17,Twilio,Messaging,580000
 P18,Segment,Customer data,450000
 P19,Qualtrics,Survey software,300000
 P20,Datadog,Observability,820000
+P21,Duo Security,MFA,490000
+P22,AppDynamics,APM,610000
+P23,ThousandEyes,Network monitoring,440000
+P24,NetSuite,ERP,840000
+P25,Marketo,Marketing automation,130000
+P26,Workfront,Work management,890000
+P27,Concur Technologies,Expense management,670000
+P28,Heroku,App hosting,750000
+P29,Trello,Project tracking,750000
+P30,Apptio,Cost management,280000
+P31,Braintree,Payments,760000
+P32,Venmo,Payments,630000
+P33,Mailchimp,Email marketing,230000
+P34,Credit Karma,Advertising,790000
+P35,EMC Corporation,Storage,460000
+P36,Harman International,Audio equipment,680000
+P37,Carbon Black,Endpoint security,190000
+P38,Pivotal Software,Application platform,650000
+P39,SecureWorks,Managed security,120000
+P40,Moveworks,AI support,170000
+P41,Wiz,Cloud security,200000
+P42,CyberArk,Privileged access,160000
+P43,Confluent,Data streaming,580000
+P44,Alteryx,Analytics,290000
+P45,Anaplan,Planning,270000
+P46,Zendesk,Support software,760000
+P47,Smartsheet,Work management,720000
+P48,SolarWinds,IT management,430000
+P49,Medallia,Customer experience,290000
+P50,Cvent,Events,700000
+P51,Sumo Logic,Log analytics,550000
+P52,Everbridge,Critical events,400000
+P53,Dayforce,HR software,360000
+P54,Jamf,Device management,400000
+P55,Paycor,Payroll,500000
+P56,Ansys,Simulation,260000
+P57,Dun & Bradstreet,Credit data,120000
+P58,Instructure,Learning platform,480000
+P59,Stripe,Payments,290000
+P60,Figma,Design,160000
+P61,DocuSign,E-signature,340000
+P62,Adobe,Creative software,640000
+P63,Plaid,Bank connectivity,770000
+P64,Atlassian,Developer tools,140000

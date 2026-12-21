@@ -1,0 +1,88 @@
+"""Production path: registry first, cheap web search second, agent only where the cheap
+evidence is thin or conflicting, then re-open every cited page before trusting it."""
+from __future__ import annotations
+
+import math
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+from . import decision, evidence, extract, registry, strategies
+from .ledger import Ledger
+
+BATCH = strategies.BATCH
+
+
+def web_view(client, payee):
+    res = client.search(f"{payee['payee_name']} ultimate parent company who owns", max_results=8, depth="lite")
+    f = extract.findings(payee["payee_name"], res.get("results", []))
+    f["sufficient"] = extract.sufficient(f)
+    return f
+
+
+def agent_rows(client, payees, agent_log=None):
+    """Return {payee_id: row} for the vendors, running agent batches of five. If `agent_log`
+    (a dict of previously logged per-vendor agent rows) already has a vendor, reuse it; that is
+    how policies are compared on identical agent outputs without paying twice."""
+    out, todo = {}, []
+    for p in payees:
+        if agent_log and p["payee_id"] in agent_log:
+            out[p["payee_id"]] = agent_log[p["payee_id"]]
+        else:
+            todo.append(p)
+    batches = [todo[i:i + BATCH] for i in range(0, len(todo), BATCH)]
+
+    def one(batch):
+        return client.agent_run(
+            agent_name="supplier-parent-verifier", input="Establish the current ultimate parent of each vendor in input_data.",
+            input_data=[{"payee_id": p["payee_id"], "payee_name": p["payee_name"], "category": p["category"]} for p in batch],
+            output_schema=strategies.SCHEMA, skill=strategies.SKILL, goals=strategies.GOALS, effort="high")
+
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for res in ex.map(one, batches):
+            for row in (res.get("output", {}).get("content") or []):
+                out[row.get("payee_id")] = row
+    return out
+
+
+def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry=False):
+    t0 = time.time()
+    results, escalate = {}, []
+    # stage 1: registry + web for everyone (cheap), recorded step by step so a crash resumes
+    for p in payees:
+        pid = p["payee_id"]
+        reg = ledger.done(pid, "registry")
+        if reg is None:
+            reg = decision.registry_view(registry.lookup(p["payee_name"], replay=replay_registry))
+            ledger.record(pid, "registry", reg)
+        web = ledger.done(pid, "web")
+        if web is None:
+            web = web_view(client, p)
+            ledger.record(pid, "web", web)
+        accept, path, pk = decision.route(p["payee_name"], reg, web)
+        if accept:
+            results[pid] = decision.finalize(p, aliases, reg, web, path, pk)
+        else:
+            escalate.append((p, reg, web, path))
+    # stage 2: agent for the thin or conflicting ones
+    rows = agent_rows(client, [e[0] for e in escalate], agent_log)
+    for p, reg, web, path in escalate:
+        pid = p["payee_id"]
+        row = rows.get(pid)
+        if row is None:  # the agent did not return the row: an explicit miss, never silent
+            d = decision.finalize(p, aliases, reg, web, path, None)
+            d.update(review_reason="agent did not return this vendor", needs_review=True, escalated=True)
+            results[pid] = d
+            continue
+        v = ledger.done(pid, "verify")
+        if v is None:
+            if row.get("relationship") == "independent":
+                v = evidence.verify_independent(client, row.get("source_url"), p["payee_name"])
+            else:
+                v = evidence.verify(client, row.get("source_url"), p["payee_name"], row.get("ultimate_parent"))
+            ledger.record(pid, "verify", v)
+        results[pid] = decision.finalize(p, aliases, reg, web, path, None, agent_row=row, verification=v)
+    for pid, d in results.items():
+        ledger.save_decision(pid, d)
+    agent_runs_equiv = math.ceil(len(escalate) / BATCH)
+    return {"decisions": results, "escalated": [e[0]["payee_id"] for e in escalate],
+            "agent_runs_equivalent": agent_runs_equiv, "seconds": round(time.time() - t0, 1)}

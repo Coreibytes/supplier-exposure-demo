@@ -1,0 +1,617 @@
+{
+ "_elapsed_s": 565.7,
+ "_run_id": "task_run_46b4c3af12404f89aed58c5f10fe9987",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2020,
+    "payee_id": "P26",
+    "payee_name": "Workfront",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition",
+    "ultimate_parent": "Adobe"
+   },
+   {
+    "ownership_since_year": 2014,
+    "payee_id": "P27",
+    "payee_name": "Concur Technologies",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm",
+    "ultimate_parent": "SAP SE"
+   },
+   {
+    "ownership_since_year": 2011,
+    "payee_id": "P28",
+    "payee_name": "Heroku",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/",
+    "ultimate_parent": "Salesforce, Inc."
+   },
+   {
+    "ownership_since_year": 2017,
+    "payee_id": "P29",
+    "payee_name": "Trello",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm",
+    "ultimate_parent": "Atlassian Corporation"
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P30",
+    "payee_name": "Apptio",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc",
+    "ultimate_parent": "IBM"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+    "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+   },
+   {
+    "title": "8-K - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+   },
+   {
+    "title": "SAP Completes Acquisition of Concur - PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/sap-completes-acquisition-of-concur-300005226.html"
+   },
+   {
+    "title": "Salesforce.com Completes Acquisition of Heroku",
+    "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+   },
+   {
+    "title": "FORM 20-F - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+   },
+   {
+    "title": "https://data.sec.gov/submissions/CIK0001650372.json",
+    "url": "https://data.sec.gov/submissions/CIK0001650372.json"
+   },
+   {
+    "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+    "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+       "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+       "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and customer experience management. Together, Adobe and Workfront will provide our customers access\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+       "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026https://blog.adobe.com/en/publish/2020/03/24/cc-integrations-work-from-home#gs.k0sy4f\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+       "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+      },
+      {
+       "excerpts": [
+        "\u2026* WALLDORF, Germany, Dec. 4, 2014 /PRNewswire/ -- SAP SE (NYSE: SAP) today announced that it has completed\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "SAP Completes Acquisition of Concur - PR Newswire",
+       "url": "https://www.prnewswire.com/news-releases/sap-completes-acquisition-of-concur-300005226.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026(Date of Earliest Event Reported): December 4, 2014 CONCUR TECHNOLOGIES, INC. (Exact name of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce.com Completes Acquisition of Heroku",
+       "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce.com Completes Acquisition of Heroku",
+       "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to Preferred Sources Worldwide \u00a9 Copyright 2026 Salesforce, inc. All rights reserved. Various trademarks held by\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce.com Completes Acquisition of Heroku",
+       "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Heroku January 3, 2011 3 min read Salesforce.com \\[NYSE: CRM\\], the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Salesforce.com Completes Acquisition of Heroku",
+       "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "FORM 20-F - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "FORM 20-F - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Australia Atlassian Australia 2 Pty Ltd Australia Atlassian Corporation Pty. Ltd. Australia Atlassian Pty Ltd Australia\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "FORM 20-F - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://data.sec.gov/submissions/CIK0001650372.json",
+       "url": "https://data.sec.gov/submissions/CIK0001650372.json"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and the regulations made thereunder. In February 2017, we acquired Trello, Inc. (\u201cTrello\u201d), a leading\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "FORM 20-F - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+       "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+       "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+       "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Apptio from Vista Equity Partners on June 26, 2023. \"Our journey with Apptio is a testament to\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+       "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Adobe completes Workfront acquisition, brings leading work management ...",
+     "type": "primary",
+     "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "8-K - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "aggregator",
+     "source_intent": null,
+     "title": "SAP Completes Acquisition of Concur - PR Newswire",
+     "type": "secondary",
+     "url": "https://www.prnewswire.com/news-releases/sap-completes-acquisition-of-concur-300005226.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Salesforce.com Completes Acquisition of Heroku",
+     "type": "primary",
+     "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "FORM 20-F - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://data.sec.gov/submissions/CIK0001650372.json",
+     "type": "primary",
+     "url": "https://data.sec.gov/submissions/CIK0001650372.json"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+     "type": "primary",
+     "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:41:53.797408Z",
+  "created_at": "2026-12-21T17:32:31.641870Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_46b4c3af12404f89aed58c5f10fe9987",
+  "interaction_id": "task_run_46b4c3af12404f89aed58c5f10fe9987",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 562.0,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:32:31.757968Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 112,
+  "page_reads": 14,
+  "scripts_run": 8,
+  "searches": 5
+ }
+}

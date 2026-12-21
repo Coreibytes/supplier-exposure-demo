@@ -1,0 +1,102 @@
+"""Combine registry, web search and (when needed) the research agent into one decision with a
+grade, the evidence behind it, and a plain reason when a person has to look."""
+from __future__ import annotations
+
+from . import evidence, extract, registry
+
+
+def canon(name, aliases):
+    k = extract.key(name or "")
+    for c, names in aliases.items():
+        if any(k == extract.key(n) for n in names):
+            return c
+    return k
+
+
+def registry_view(rec):
+    """What GLEIF says, reduced to one of: parent / no_parent / silent."""
+    if not rec or not rec.get("entity"):
+        return {"kind": "silent", "why": "no LEI found"}
+    if rec.get("parent"):
+        return {"kind": "parent", "parent": rec["parent"], "as_of": rec.get("last_update"), "status": rec.get("status")}
+    if rec.get("exception") in registry.NO_PARENT_REASONS:
+        return {"kind": "no_parent", "reason": rec["exception"], "as_of": rec.get("last_update"), "status": rec.get("status")}
+    return {"kind": "silent", "why": rec.get("exception") or "no relationship record"}
+
+
+def route(payee_name, reg, web):
+    """Decide whether cheap evidence is enough or the agent is needed.
+    Returns (accept: bool, path: str, parent_key: str|None)."""
+    pk = extract.key(payee_name)
+    wk = web["top"] if web and web.get("top") else None
+    web_ok = bool(web) and web.get("sufficient", False)
+    if reg["kind"] == "parent":
+        rk = extract.key(reg["parent"])
+        if wk and wk != rk and web_ok:
+            return False, "conflict:registry_vs_web", None
+        return True, "registry+web" if wk == rk else "registry", rk
+    if reg["kind"] == "no_parent":
+        # A registry exception ("no known person", "natural persons") is silence, not proof: private-equity
+        # owned companies report exactly that. Independence has to be shown by something positive.
+        return False, ("conflict:registry_says_independent_web_names_parent" if web_ok else "registry_exception_not_proof"), None
+    # registry silent
+    if web_ok:
+        return True, "web_two_domains", wk
+    return False, "thin_evidence", None
+
+
+def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verification=None):
+    """Build the decision record and its grade."""
+    d = {"payee": payee["payee_name"], "path": path, "registry": reg, "web": {k: web.get(k) for k in ("top", "top_domains", "urls")} if web else None}
+    d["evidence"] = []
+    if agent_row is not None:
+        rel = agent_row.get("relationship")
+        pname = agent_row.get("ultimate_parent")
+        parent = extract.key(pname) if pname and rel != "cannot_verify" else None
+        d.update(parent=canon(pname, aliases) if parent else None, parent_name=pname, since=agent_row.get("ownership_since_year"),
+                 agent_relationship=rel)
+        v = verification or {}
+        d["evidence"].append({"type": "agent_citation", **v})
+        ok = v.get("status") in ("verified", "verified_by_name")
+        if parent and ok:
+            d["grade"] = "verified"
+        elif parent and reg["kind"] == "parent" and extract.key(reg["parent"]) == parent:
+            d["grade"] = "corroborated"
+        elif parent and rel == "independent" and v.get("status") == "listed":
+            d["grade"] = "independent_listed"
+        elif parent and rel == "independent" and reg["kind"] == "no_parent":
+            d["grade"] = "independent_as_reported"
+        elif parent:
+            d["grade"] = "cited"
+        else:
+            d["grade"] = "unproven"
+        # a conflict between a verified web answer and the registry is a registry-lag signal worth a human glance
+        if reg["kind"] == "parent" and parent and extract.key(reg["parent"]) != parent:
+            d["flags"] = ["registry_disagrees"]
+        elif reg["kind"] == "no_parent" and parent and parent != extract.key(payee["payee_name"]) and rel != "independent":
+            d["flags"] = ["registry_lags_deal"]
+        d["escalated"] = True
+    else:
+        d.update(parent=canon(parent_key, aliases) if parent_key else None, escalated=False)
+        if path.startswith("registry+web"):
+            d["grade"] = "corroborated"
+        elif path == "registry":
+            d["grade"] = "registry"
+        elif path == "web_two_domains":
+            d["grade"] = "corroborated"
+        else:
+            d["grade"] = "unproven"
+    if reg["kind"] != "silent":
+        d["evidence"].append({"type": "registry", "as_of": reg.get("as_of"), "status": reg.get("status"),
+                              "says": reg.get("parent") or f"no parent ({reg.get('reason')})"})
+    if web and web.get("urls"):
+        d["evidence"].append({"type": "web_search", "urls": web["urls"][:2], "independent_domains": web.get("top_domains")})
+    # who needs to look
+    reason = None
+    if d["grade"] in ("cited", "unproven"):
+        reason = f"grade {d['grade']}: evidence does not prove the relationship"
+    elif "registry_disagrees" in d.get("flags", []):
+        reason = "registry and a verified source name different parents"
+    d["needs_review"] = bool(reason)
+    d["review_reason"] = reason
+    return d

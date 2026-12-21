@@ -1,0 +1,17 @@
+{
+ "data": {
+  "markdown": "# About us\n\n## Hi, we\u2019re Venmo\n\nSince 2009, Venmo has been an app for fast, safe, social payments between friends. It\u2019s an app where settling up feels like catching up, and where money enhances friendships rather than complicating them. Millions of users, and bajillions of delightful payments (and emojis, and inside jokes) later, we\u2019re still that\u2014and much more.\n\nYou can pay with Venmo online or on some of your favorite apps. You can put Venmo in your wallet, literally, with the Venmo Debit Card. You can connect with brands and businesses, just like you do friends. Our community of users like you has led us to where we are today. And we can\u2019t wait to see where you take Venmo next.\n\n## Part of the PayPal family\n\nWe\u2019re owned by PayPal, a global leader in digital payments. We\u2019re proud to be part of the pack.\n\n[PayPal investor relations](https://investor.pypl.com/home/)\n\n## Our team\n\nWe\u2019re always looking for new people who share our vision and excitement for what\u2019s possible.\n\n[Join our team](https://venmo.com/about/jobs/)\n\n## Want to get in touch?\n\nContact our team if you\u2019d like to know more.\n\n[Contact us](https://help.venmo.com/hc/en-us/requests/new?ticket_form_id=624807)\n\n[Download the Venmo app](https://get.venmo.com/RBURbuX97Mb/?3p_vid=99bf28491a2644be229d1561ffffecca&3p_fpti=99bf28491a2644be229d1561ffffeccb&btn_text=Download+the+Venmo+app)\n\nThe Venmo Mastercard\u00ae is issued by The Bancorp Bank, N.A., pursuant to license by Mastercard International Incorporated. Card may be used everywhere Mastercard is accepted. Mastercard and the circles design are registered trademarks of Mastercard International Incorporated. The Bancorp Bank, N.A. is issuer of the Card only and not responsible for the associated accounts or other products, services, or offers from Venmo.\n\nAll trademarks and brand names belong to their respective owners. Use of these trademarks and brand names do not represent endorsement by or association with this card program.\n\nAll rights reserved. Standard data rates from your wireless service provider may apply."
+ },
+ "metadata": {
+  "driver": "vx6",
+  "query_duration": 3370,
+  "query_time": "2026-12-21T17:58:04.337Z",
+  "response_parameters": {
+   "input_url": "https://venmo.com/about/us"
+  }
+ },
+ "status": "success",
+ "status_code": 200,
+ "task_id": "9c604623-dab9-4335-bd3f-dafb6eb7cb22",
+ "url": "https://venmo.com/about/us"
+}

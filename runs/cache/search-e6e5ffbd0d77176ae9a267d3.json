@@ -1,0 +1,174 @@
+{
+ "_elapsed_s": 12.85,
+ "request_id": "4bde7baa-30f0-40f7-b4a4-1fa2365cb34c",
+ "results": [
+  {
+   "content": "",
+   "description": "IBM announced it has completed its acquisition of Apptio Inc. after receiving all required regulatory approvals.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "IBM Completes Acquisition of Apptio Inc. - IBM Newsroom",
+   "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc"
+  },
+  {
+   "content": "",
+   "description": "Apptio, Inc. is a Bellevue, Washington-based company. Owner Vista Equity Partners. Parent IBM (2023\u2013present) Apptio would be acquired by the private equity ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Apptio - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apptio"
+  },
+  {
+   "content": "",
+   "description": "Apptio, Inc. today announced it has completed the acquisition of Digital Fuel SV, LLC, a provider of IT business management (ITBM) tools.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Apptio, Inc. Completes Acquisition of Digital Fuel",
+   "url": "https://www.apptio.com/company/news/press-releases/apptio-inc-completes-acquisition-of-digital-fuel-from-skyview-capital/"
+  },
+  {
+   "content": "",
+   "description": "Apptio, an IBM company, is the leading technology spend and value management software provider. Its AI-powered data insights empower leaders to make smarter ...",
+   "entities": [
+    {
+     "collected_at": "2026-11-04",
+     "company_type": "privately held",
+     "domain": "apptio.com",
+     "headquarters": {
+      "city": "Bellevue",
+      "country": "United States",
+      "state": "Washington"
+     },
+     "industry": "software development",
+     "linkedin_followers": 155078,
+     "linkedin_url": "https://www.linkedin.com/company/apptio-an-ibm-company",
+     "locations": [
+      "4000 Centregreen Parkway, Suite 100, Cary, North Carolina 27516, US",
+      "Apptio Europe, 9 Bentinck Street, London, W1U 2EL, GB",
+      "Via Pietro Paleocapa, 7, Milan, Lomb. 20121, IT",
+      "3005 Carrington Mill Blvd, Morrisville, NC 27560, US"
+     ],
+     "name": "Apptio, an IBM Company",
+     "specialties": [
+      "Technology Business Management (TBM) Solutions",
+      "IT Cost Transparency",
+      "IT Service Costing",
+      "IT Financial Management",
+      "Bill of IT",
+      "Budgeting and Forecasting",
+      "Agile Investment Management",
+      "Cloud Cost Management"
+     ],
+     "technologies": [
+      "cloudability",
+      "q4",
+      "marketo",
+      "hashicorp",
+      "salesforce",
+      "accenture",
+      "asp",
+      "jenkins",
+      "html5",
+      "python",
+      "marketo email",
+      "jira",
+      "kvm",
+      "ams",
+      "dbt",
+      "ceph",
+      "databricks",
+      "datalink",
+      "typescript",
+      "github",
+      "tableau",
+      "nagios",
+      "apache airflow",
+      "cbrs",
+      "microservices",
+      "react",
+      "docker",
+      "javascript",
+      "atlassian",
+      "sql"
+     ],
+     "type": "company",
+     "website": "http://apptio.com",
+     "workforce_range": {
+      "label": "1001-5000 employees",
+      "max": 5000,
+      "min": 1001
+     }
+    }
+   ],
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Apptio, an IBM Company - LinkedIn",
+   "url": "https://www.linkedin.com/company/apptio-an-ibm-company"
+  },
+  {
+   "content": "",
+   "description": "Vista Equity Partners to purchase Apptio Inc., a leader in financial and operational IT management and optimization (FinOps) software, for $4.6 billion.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "IBM To Acquire Apptio Inc., Providing Actionable Financial and ...",
+   "url": "https://www.vistaequitypartners.com/news/ibm-to-acquire-apptio-inc-providing-actionable-financial-and-operational-insights-across-enterprise-it/"
+  },
+  {
+   "content": "",
+   "description": "This is an initial public offering of shares of Class A common stock of Apptio, Inc. Apptio Europe Limited, Apptio GmbH, Apptio Nordic. Apptio Pty Ltd and ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "S-1 - SEC.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419625/000119312516693063/d76087ds1.htm"
+  },
+  {
+   "content": "",
+   "description": "IBM recently announced its plans to acquire Apptio, an IT management company. The cash deal involved $4.6 billion from Vista Equity Partners.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "IBM Acquires Apptio for $4.6 Billion to Boost IT Automation",
+   "url": "https://research.g2.com/insights/ibm-acquires-apptio"
+  },
+  {
+   "content": "",
+   "description": "Apptio is a provider of SaaS-based Technology Business Management. IBM Legal Name Apptio, Inc. Company Type For-profit Founders Kurt Shintaffer, Paul McLachlan",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Apptio - Crunchbase Company Profile & Funding",
+   "url": "https://www.crunchbase.com/organization/apptio"
+  }
+ ],
+ "total_results": 8
+}

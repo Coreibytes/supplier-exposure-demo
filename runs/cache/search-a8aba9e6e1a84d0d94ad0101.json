@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 3.12,
+ "request_id": "61c338f1-ae82-43f7-ba45-16a84e450556",
+ "results": [
+  {
+   "content": "",
+   "description": "Plaid Inc. is an American financial services company based in San Francisco, California. The company builds a data transfer network that powers fintech and digital finance products.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Plaid Inc. - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plaid_Inc."
+  },
+  {
+   "content": "",
+   "description": "Meet Plaid, the company behind the network that connects people to the apps they use to manage money. Learn about our mission, customers, and open roles.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "About Plaid: Our company, mission & story | Plaid",
+   "url": "https://plaid.com/company/"
+  },
+  {
+   "content": "",
+   "description": "Information on valuation, funding, cap tables, investors, and executives for Plaid. Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Plaid 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+   "url": "https://pitchbook.com/profiles/company/59128-48"
+  },
+  {
+   "content": "",
+   "description": "As of 2026, Plaid is a company with no controlling parent company documented in Polaris7 and documented institutional shareholders including Goldman Sachs, Spark Capital, Citi. Explore documented corporate hierarchy, parent entities, and major shareholders in the Polaris7 Knowledge Graph.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Who Owns Plaid? Parent Company, Corporate Structure & Investors (2026 ...",
+   "url": "https://www.polaris7.io/who-owns/plaid"
+  },
+  {
+   "content": "",
+   "description": "Explore Plaid's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Plaid - 2026 Company Profile & Team - Tracxn",
+   "url": "https://tracxn.com/d/companies/plaid/__PFsXp_Fl7Y2dkZ33wduP6cmZ6cBUapYqMjqrsc6oP9g"
+  },
+  {
+   "content": "",
+   "description": "Zach Perret is CEO of Plaid, which helps other fintechs connect to customers' bank accounts so the customers can make deposits and payments. Perret and his cofounder William Hockey met as junior ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Zach Perret - Forbes",
+   "url": "https://www.forbes.com/profile/zach-perret/"
+  },
+  {
+   "content": "",
+   "description": "Plaid is a Financial Services company based in San Francisco, United States. Open banking aggregation APIs are provided for individuals and businesses.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Plaid - 2026 Company Profile, Funding & Investors - The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/plaid/je5wkrmcnksun8ogq"
+  },
+  {
+   "content": "",
+   "description": "Plaid \u2014 Financial data connectivity platform linking apps to users' bank accounts for payments and verification. Co-founder: Zach Perret. Latest valuation $8B.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Plaid \u2014 founder & CEO Zach Perret \u00b7 $8B",
+   "url": "https://siliconvalleyinvestclub.com/companies/plaid/"
+  }
+ ],
+ "total_results": 8
+}

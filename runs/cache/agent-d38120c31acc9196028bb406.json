@@ -1,0 +1,577 @@
+{
+ "_elapsed_s": 244.9,
+ "_run_id": "task_run_a5b90fd441164ecfa116b2dba23b5c07",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2018,
+    "payee_id": "P21",
+    "payee_name": "Duo Security",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx",
+    "ultimate_parent": "Cisco"
+   },
+   {
+    "ownership_since_year": 2017,
+    "payee_id": "P22",
+    "payee_name": "AppDynamics",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html",
+    "ultimate_parent": "Cisco"
+   },
+   {
+    "ownership_since_year": 2020,
+    "payee_id": "P23",
+    "payee_name": "ThousandEyes",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html",
+    "ultimate_parent": "Cisco"
+   },
+   {
+    "ownership_since_year": 2016,
+    "payee_id": "P24",
+    "payee_name": "NetSuite",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html",
+    "ultimate_parent": "Oracle Corporation"
+   },
+   {
+    "ownership_since_year": 2018,
+    "payee_id": "P25",
+    "payee_name": "Marketo",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo",
+    "ultimate_parent": "Adobe"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cisco Completes Acquisition of Duo Security",
+    "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+   },
+   {
+    "title": "Cisco Completes Acquisition of AppDynamics",
+    "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+   },
+   {
+    "title": "Cisco Completes Acquisition of ThousandEyes",
+    "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+   },
+   {
+    "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+    "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+   },
+   {
+    "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+    "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of Duo Security",
+       "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of Duo Security",
+       "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and expanding endpoint visibility coverage. Cisco acquired Duo Security for $2.35 billion in cash\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of Duo Security",
+       "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Duo Security October 1, 2018 * Download (opens in new window) SAN JOSE,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of Duo Security",
+       "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of AppDynamics",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of AppDynamics",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026senior vice president Rowan Trollope. As part of Cisco, AppDynamics will serve a critical role in\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of AppDynamics",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026in-between SAN JOSE, Calif. \u2013 March 22, 2017 \u2013 Cisco (NASDAQ: CSCO) today announced that it\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of AppDynamics",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of ThousandEyes",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of ThousandEyes",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026performance across enterprise and cloud networks. Cisco will incorporate ThousandEyes capabilities across\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of ThousandEyes",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026search Explore Cisco Search News Release Aug 07, 2020 Cisco Completes Acquisition of ThousandEyes SAN\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Cisco Completes Acquisition of ThousandEyes",
+       "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+       "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+       "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Monday Redwood Shores Calif\u2014Nov 5, 2016 * * * Oracle Corporation (NYSE: ORCL) announced that a majority of the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+       "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026from time to time. In addition, on August 18, 2016, NetSuite Inc. filed a\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+       "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+       "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+       "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026engagement. The addition of Marketo widens Adobe\u2019s leadership in customer experience. The\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+       "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026with Addition of Marketo Brad Rencher 10-31-2018 If you were a fly on the wall in all the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+       "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "medium",
+   "reasoning": "Medium confidence - trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Cisco Completes Acquisition of Duo Security",
+     "type": "secondary",
+     "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Cisco Completes Acquisition of AppDynamics",
+     "type": "secondary",
+     "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Cisco Completes Acquisition of ThousandEyes",
+     "type": "secondary",
+     "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Oracle Completes Tender Offer for Acquisition of NetSuite",
+     "type": "primary",
+     "url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Adobe Expands Customer Experience Leadership with Addition of Marketo",
+     "type": "secondary",
+     "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:36:28.865725Z",
+  "created_at": "2026-12-21T17:32:31.712671Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_a5b90fd441164ecfa116b2dba23b5c07",
+  "interaction_id": "task_run_a5b90fd441164ecfa116b2dba23b5c07",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 237.0,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:32:31.899544Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 103,
+  "page_reads": 7,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

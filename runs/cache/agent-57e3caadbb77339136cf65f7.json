@@ -1,0 +1,736 @@
+{
+ "_elapsed_s": 351.6,
+ "_run_id": "task_run_7803ed22b0164241ada471fc1fdd46f5",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2013,
+    "payee_id": "P31",
+    "payee_name": "Braintree",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.paypal.com/us/braintree",
+    "ultimate_parent": "PayPal Holdings, Inc."
+   },
+   {
+    "ownership_since_year": 2013,
+    "payee_id": "P32",
+    "payee_name": "Venmo",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://venmo.com/about/us",
+    "ultimate_parent": "PayPal Holdings, Inc."
+   },
+   {
+    "ownership_since_year": 2021,
+    "payee_id": "P33",
+    "payee_name": "Mailchimp",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp",
+    "ultimate_parent": "Intuit Inc."
+   },
+   {
+    "ownership_since_year": 2020,
+    "payee_id": "P34",
+    "payee_name": "Credit Karma",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma",
+    "ultimate_parent": "Intuit Inc."
+   },
+   {
+    "ownership_since_year": 2016,
+    "payee_id": "P35",
+    "payee_name": "EMC Corporation",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm",
+    "ultimate_parent": "Dell Technologies Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Braintree | Enterprise Payment Solution | PayPal US",
+    "url": "https://www.paypal.com/us/braintree"
+   },
+   {
+    "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+    "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+   },
+   {
+    "title": "eBay Inc. Completes Acquisition of Global Payments Innovator Braintree",
+    "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
+   },
+   {
+    "title": "Article: PayPal Newsroom - PayPal Stories Archive",
+    "url": "https://newsroom.paypal-corp.com/Braintree-Sees-Continued-Growth-3-Years-into-Acquisition"
+   },
+   {
+    "title": "About Us | What is Venmo | Venmo",
+    "url": "https://venmo.com/about/us"
+   },
+   {
+    "title": "Intuit Completes Acquisition of Mailchimp",
+    "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+   },
+   {
+    "title": "Intuit Reports First-Quarter Results and Enters Agreement to Sell ...",
+    "url": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+   },
+   {
+    "title": "Intuit Completes Acquisition of Credit Karma",
+    "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+   },
+   {
+    "title": "Form 8-K - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+   },
+   {
+    "title": "Historic Dell and EMC Merger Complete; Forms World's Largest Privately ...",
+    "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1644/historic-dell-and-emc-merger-complete-forms-worlds-largest-privately-controlled-tech-company"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Braintree | Enterprise Payment Solution | PayPal US",
+       "url": "https://www.paypal.com/us/braintree"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Braintree | Enterprise Payment Solution | PayPal US",
+       "url": "https://www.paypal.com/us/braintree"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+       "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Braintree | Enterprise Payment Solution | PayPal US",
+       "url": "https://www.paypal.com/us/braintree"
+      },
+      {
+       "excerpts": [
+        "\u2026SAN JOSE, Calif., April 29, 2026 /PRNewswire/ -- PayPal Holdings, Inc. (NASDAQ: PYPL) today announced a strategic\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+       "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026the acquisition agreement announced September 26, 2013, eBay acquired Braintree for total consideration\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "eBay Inc. Completes Acquisition of Global Payments Innovator Braintree",
+       "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Article: PayPal Newsroom - PayPal Stories Archive",
+       "url": "https://newsroom.paypal-corp.com/Braintree-Sees-Continued-Growth-3-Years-into-Acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Us | What is Venmo | Venmo",
+       "url": "https://venmo.com/about/us"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Us | What is Venmo | Venmo",
+       "url": "https://venmo.com/about/us"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+       "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Us | What is Venmo | Venmo",
+       "url": "https://venmo.com/about/us"
+      },
+      {
+       "excerpts": [
+        "\u2026SAN JOSE, Calif., April 29, 2026 /PRNewswire/ -- PayPal Holdings, Inc. (NASDAQ: PYPL) today announced a strategic\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+       "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026approximately $12 billion in payment volume in 2013 for thousands of online and mobile commerce\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "eBay Inc. Completes Acquisition of Global Payments Innovator Braintree",
+       "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Us | What is Venmo | Venmo",
+       "url": "https://venmo.com/about/us"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Mailchimp",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Mailchimp",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Reports First-Quarter Results and Enters Agreement to Sell ...",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Mailchimp",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+      },
+      {
+       "excerpts": [
+        "\u2026Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Reports First-Quarter Results and Enters Agreement to Sell ...",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026between QuickBooks Online and Mailchimp in July 2021, and since then QuickBooks customers have\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Mailchimp",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Credit Karma",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Credit Karma",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Credit Karma",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Acquisition of Credit Karma December 03, 2020 8:52am EST Download as PDF Companies Will Provide\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Intuit Completes Acquisition of Credit Karma",
+       "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Form 8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Form 8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Historic Dell and EMC Merger Complete; Forms World's Largest Privately ...",
+       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1644/historic-dell-and-emc-merger-complete-forms-worlds-largest-privately-controlled-tech-company"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026among Dell International L.L.C., EMC Corporation, Dell Technologies Inc., Denali Intermediate Inc., Dell Inc., the other\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Form 8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Historic Dell and EMC Merger Complete; Forms World's Largest Privately ...",
+       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1644/historic-dell-and-emc-merger-complete-forms-worlds-largest-privately-controlled-tech-company"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026(Date of earliest event reported): September 7, 2016 EMC CORPORATION (Exact name of registrant as\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "Form 8-K - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Historic Dell and EMC Merger Complete; Forms World's Largest Privately ...",
+       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1644/historic-dell-and-emc-merger-complete-forms-worlds-largest-privately-controlled-tech-company"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Braintree | Enterprise Payment Solution | PayPal US",
+     "type": "primary",
+     "url": "https://www.paypal.com/us/braintree"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "PayPal Announces Strategic Reorganization to Accelerate Growth",
+     "type": "primary",
+     "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Announces-Strategic-Reorganization-to-Accelerate-Growth/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "eBay Inc. Completes Acquisition of Global Payments Innovator Braintree",
+     "type": "primary",
+     "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Article: PayPal Newsroom - PayPal Stories Archive",
+     "type": "primary",
+     "url": "https://newsroom.paypal-corp.com/Braintree-Sees-Continued-Growth-3-Years-into-Acquisition"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "About Us | What is Venmo | Venmo",
+     "type": "primary",
+     "url": "https://venmo.com/about/us"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Intuit Completes Acquisition of Mailchimp",
+     "type": "primary",
+     "url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Intuit Reports First-Quarter Results and Enters Agreement to Sell ...",
+     "type": "primary",
+     "url": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Intuit Completes Acquisition of Credit Karma",
+     "type": "primary",
+     "url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Form 8-K - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Historic Dell and EMC Merger Complete; Forms World's Largest Privately ...",
+     "type": "primary",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1644/historic-dell-and-emc-merger-complete-forms-worlds-largest-privately-controlled-tech-company"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:38:12.989293Z",
+  "created_at": "2026-12-21T17:32:31.814855Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_7803ed22b0164241ada471fc1fdd46f5",
+  "interaction_id": "task_run_7803ed22b0164241ada471fc1fdd46f5",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 341.1,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:32:31.903858Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 95,
+  "page_reads": 25,
+  "scripts_run": 2,
+  "searches": 5
+ }
+}

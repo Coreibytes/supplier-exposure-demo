@@ -1,0 +1,514 @@
+{
+ "P01": {
+  "ownership_since_year": 2006,
+  "payee_id": "P01",
+  "payee_name": "Amazon Web Services",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+  "ultimate_parent": "Amazon.com, Inc."
+ },
+ "P02": {
+  "ownership_since_year": 2017,
+  "payee_id": "P02",
+  "payee_name": "Whole Foods Market",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+  "ultimate_parent": "Amazon.com, Inc."
+ },
+ "P03": {
+  "ownership_since_year": 2014,
+  "payee_id": "P03",
+  "payee_name": "Twitch Interactive",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872416000172/amzn-20151231x10k.htm",
+  "ultimate_parent": "Amazon.com, Inc."
+ },
+ "P04": {
+  "ownership_since_year": 2016,
+  "payee_id": "P04",
+  "payee_name": "LinkedIn Corporation",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312516788575/d259484d8k.htm",
+  "ultimate_parent": "Microsoft Corporation"
+ },
+ "P05": {
+  "ownership_since_year": 2018,
+  "payee_id": "P05",
+  "payee_name": "GitHub",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/",
+  "ultimate_parent": "Microsoft Corporation"
+ },
+ "P06": {
+  "ownership_since_year": 2022,
+  "payee_id": "P06",
+  "payee_name": "Nuance Communications",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+  "ultimate_parent": "Microsoft Corporation"
+ },
+ "P07": {
+  "ownership_since_year": 2021,
+  "payee_id": "P07",
+  "payee_name": "Slack Technologies",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/",
+  "ultimate_parent": "Salesforce, Inc."
+ },
+ "P08": {
+  "ownership_since_year": 2019,
+  "payee_id": "P08",
+  "payee_name": "Tableau Software",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx",
+  "ultimate_parent": "Salesforce, Inc."
+ },
+ "P09": {
+  "ownership_since_year": 2025,
+  "payee_id": "P09",
+  "payee_name": "Informatica",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+  "ultimate_parent": "Salesforce, Inc."
+ },
+ "P10": {
+  "ownership_since_year": 2019,
+  "payee_id": "P10",
+  "payee_name": "Red Hat",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future",
+  "ultimate_parent": "International Business Machines Corporation (IBM)"
+ },
+ "P11": {
+  "ownership_since_year": 2025,
+  "payee_id": "P11",
+  "payee_name": "HashiCorp",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform",
+  "ultimate_parent": "IBM"
+ },
+ "P12": {
+  "ownership_since_year": 2023,
+  "payee_id": "P12",
+  "payee_name": "VMware",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware",
+  "ultimate_parent": "Broadcom Inc."
+ },
+ "P13": {
+  "ownership_since_year": 2024,
+  "payee_id": "P13",
+  "payee_name": "Splunk",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+  "ultimate_parent": "Cisco Systems, Inc."
+ },
+ "P14": {
+  "ownership_since_year": 2025,
+  "payee_id": "P14",
+  "payee_name": "Juniper Networks",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html",
+  "ultimate_parent": "Hewlett Packard Enterprise Company"
+ },
+ "P15": {
+  "ownership_since_year": 2015,
+  "payee_id": "P15",
+  "payee_name": "Google Cloud",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://abc.xyz/investor/faqs-and-general-information/",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "P16": {
+  "ownership_since_year": 2022,
+  "payee_id": "P16",
+  "payee_name": "Mandiant",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "P17": {
+  "ownership_since_year": null,
+  "payee_id": "P17",
+  "payee_name": "Twilio",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm",
+  "ultimate_parent": "Twilio Inc."
+ },
+ "P18": {
+  "ownership_since_year": 2020,
+  "payee_id": "P18",
+  "payee_name": "Segment",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform",
+  "ultimate_parent": "Twilio Inc."
+ },
+ "P19": {
+  "ownership_since_year": 2023,
+  "payee_id": "P19",
+  "payee_name": "Qualtrics",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/",
+  "ultimate_parent": "Silver Lake"
+ },
+ "P20": {
+  "ownership_since_year": null,
+  "payee_id": "P20",
+  "payee_name": "Datadog",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+  "ultimate_parent": "Datadog, Inc."
+ },
+ "P21": {
+  "ownership_since_year": 2018,
+  "payee_id": "P21",
+  "payee_name": "Duo Security",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx",
+  "ultimate_parent": "Cisco"
+ },
+ "P22": {
+  "ownership_since_year": 2017,
+  "payee_id": "P22",
+  "payee_name": "AppDynamics",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html",
+  "ultimate_parent": "Cisco"
+ },
+ "P23": {
+  "ownership_since_year": 2020,
+  "payee_id": "P23",
+  "payee_name": "ThousandEyes",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html",
+  "ultimate_parent": "Cisco"
+ },
+ "P24": {
+  "ownership_since_year": 2016,
+  "payee_id": "P24",
+  "payee_name": "NetSuite",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.oracle.com/corporate/pressrelease/oracle-tender-offer-netsuite.html",
+  "ultimate_parent": "Oracle Corporation"
+ },
+ "P25": {
+  "ownership_since_year": 2018,
+  "payee_id": "P25",
+  "payee_name": "Marketo",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo",
+  "ultimate_parent": "Adobe"
+ },
+ "P26": {
+  "ownership_since_year": 2020,
+  "payee_id": "P26",
+  "payee_name": "Workfront",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition",
+  "ultimate_parent": "Adobe"
+ },
+ "P27": {
+  "ownership_since_year": 2014,
+  "payee_id": "P27",
+  "payee_name": "Concur Technologies",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm",
+  "ultimate_parent": "SAP SE"
+ },
+ "P28": {
+  "ownership_since_year": 2011,
+  "payee_id": "P28",
+  "payee_name": "Heroku",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/",
+  "ultimate_parent": "Salesforce, Inc."
+ },
+ "P29": {
+  "ownership_since_year": 2017,
+  "payee_id": "P29",
+  "payee_name": "Trello",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm",
+  "ultimate_parent": "Atlassian Corporation"
+ },
+ "P30": {
+  "ownership_since_year": 2023,
+  "payee_id": "P30",
+  "payee_name": "Apptio",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc",
+  "ultimate_parent": "IBM"
+ },
+ "P31": {
+  "ownership_since_year": 2013,
+  "payee_id": "P31",
+  "payee_name": "Braintree",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.paypal.com/us/braintree",
+  "ultimate_parent": "PayPal Holdings, Inc."
+ },
+ "P32": {
+  "ownership_since_year": 2013,
+  "payee_id": "P32",
+  "payee_name": "Venmo",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://venmo.com/about/us",
+  "ultimate_parent": "PayPal Holdings, Inc."
+ },
+ "P33": {
+  "ownership_since_year": 2021,
+  "payee_id": "P33",
+  "payee_name": "Mailchimp",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investors.intuit.com/news-events/press-releases/detail/154/intuit-completes-acquisition-of-mailchimp",
+  "ultimate_parent": "Intuit Inc."
+ },
+ "P34": {
+  "ownership_since_year": 2020,
+  "payee_id": "P34",
+  "payee_name": "Credit Karma",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investors.intuit.com/news-events/press-releases/detail/202/intuit-completes-acquisition-of-credit-karma",
+  "ultimate_parent": "Intuit Inc."
+ },
+ "P35": {
+  "ownership_since_year": 2016,
+  "payee_id": "P35",
+  "payee_name": "EMC Corporation",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/790070/000119312516706576/d258881d8k.htm",
+  "ultimate_parent": "Dell Technologies Inc."
+ },
+ "P36": {
+  "ownership_since_year": 2017,
+  "payee_id": "P36",
+  "payee_name": "Harman International",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman",
+  "ultimate_parent": "Samsung Electronics"
+ },
+ "P37": {
+  "ownership_since_year": 2023,
+  "payee_id": "P37",
+  "payee_name": "Carbon Black",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm",
+  "ultimate_parent": "Broadcom Inc."
+ },
+ "P38": {
+  "ownership_since_year": 2023,
+  "payee_id": "P38",
+  "payee_name": "Pivotal Software",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm",
+  "ultimate_parent": "Broadcom Inc."
+ },
+ "P39": {
+  "ownership_since_year": 2025,
+  "payee_id": "P39",
+  "payee_name": "SecureWorks",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition",
+  "ultimate_parent": "Thoma Bravo"
+ },
+ "P40": {
+  "ownership_since_year": 2025,
+  "payee_id": "P40",
+  "payee_name": "Moveworks",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx",
+  "ultimate_parent": "ServiceNow"
+ },
+ "P41": {
+  "ownership_since_year": 2026,
+  "payee_id": "P41",
+  "payee_name": "Wiz",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "P42": {
+  "ownership_since_year": 2026,
+  "payee_id": "P42",
+  "payee_name": "CyberArk",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era",
+  "ultimate_parent": "Palo Alto Networks, Inc."
+ },
+ "P43": {
+  "ownership_since_year": 2026,
+  "payee_id": "P43",
+  "payee_name": "Confluent",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+  "ultimate_parent": "International Business Machines Corporation (IBM)"
+ },
+ "P44": {
+  "ownership_since_year": 2024,
+  "payee_id": "P44",
+  "payee_name": "Alteryx",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm",
+  "ultimate_parent": "Clearlake Capital Group, L.P. and Insight Partners (co-owners)"
+ },
+ "P45": {
+  "ownership_since_year": 2022,
+  "payee_id": "P45",
+  "payee_name": "Anaplan",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan",
+  "ultimate_parent": "Thoma Bravo"
+ },
+ "P46": {
+  "ownership_since_year": 2022,
+  "payee_id": "P46",
+  "payee_name": "Zendesk",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/",
+  "ultimate_parent": "Hellman & Friedman and Permira (investor consortium)"
+ },
+ "P47": {
+  "ownership_since_year": 2025,
+  "payee_id": "P47",
+  "payee_name": "Smartsheet",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/",
+  "ultimate_parent": "Blackstone and Vista Equity Partners"
+ },
+ "P48": {
+  "ownership_since_year": 2025,
+  "payee_id": "P48",
+  "payee_name": "SolarWinds",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds",
+  "ultimate_parent": "Turn/River Capital"
+ },
+ "P49": {
+  "ownership_since_year": 2026,
+  "payee_id": "P49",
+  "payee_name": "Medallia",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+  "ultimate_parent": "Investor group led by Blackstone, with Apollo and FS KKR Capital Corp (FSK)"
+ },
+ "P50": {
+  "ownership_since_year": 2023,
+  "payee_id": "P50",
+  "payee_name": "Cvent",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent",
+  "ultimate_parent": "Blackstone"
+ },
+ "P51": {
+  "ownership_since_year": 2023,
+  "payee_id": "P51",
+  "payee_name": "Sumo Logic",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic/",
+  "ultimate_parent": "Francisco Partners"
+ },
+ "P52": {
+  "ownership_since_year": 2024,
+  "payee_id": "P52",
+  "payee_name": "Everbridge",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/",
+  "ultimate_parent": "Thoma Bravo"
+ },
+ "P53": {
+  "ownership_since_year": 2026,
+  "payee_id": "P53",
+  "payee_name": "Dayforce",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce",
+  "ultimate_parent": "Thoma Bravo"
+ },
+ "P54": {
+  "ownership_since_year": 2026,
+  "payee_id": "P54",
+  "payee_name": "Jamf",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf",
+  "ultimate_parent": "Francisco Partners"
+ },
+ "P55": {
+  "ownership_since_year": 2025,
+  "payee_id": "P55",
+  "payee_name": "Paycor",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete",
+  "ultimate_parent": "Paychex, Inc."
+ },
+ "P56": {
+  "ownership_since_year": 2025,
+  "payee_id": "P56",
+  "payee_name": "Ansys",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys",
+  "ultimate_parent": "Synopsys, Inc."
+ },
+ "P57": {
+  "ownership_since_year": 2025,
+  "payee_id": "P57",
+  "payee_name": "Dun & Bradstreet",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/",
+  "ultimate_parent": "Clearlake Capital Group, L.P."
+ },
+ "P58": {
+  "ownership_since_year": 2024,
+  "payee_id": "P58",
+  "payee_name": "Instructure",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure",
+  "ultimate_parent": "Investment funds managed by KKR (with Dragoneer Investment Group)"
+ },
+ "P59": {
+  "ownership_since_year": null,
+  "payee_id": "P59",
+  "payee_name": "Stripe",
+  "relationship": "independent",
+  "source_url": "https://stripe.com/about",
+  "ultimate_parent": "Stripe, LLC"
+ },
+ "P60": {
+  "ownership_since_year": null,
+  "payee_id": "P60",
+  "payee_name": "Figma",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+  "ultimate_parent": "Figma, Inc."
+ },
+ "P61": {
+  "ownership_since_year": null,
+  "payee_id": "P61",
+  "payee_name": "DocuSign",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf",
+  "ultimate_parent": "DocuSign, Inc."
+ },
+ "P62": {
+  "ownership_since_year": null,
+  "payee_id": "P62",
+  "payee_name": "Adobe",
+  "relationship": "independent",
+  "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf",
+  "ultimate_parent": "Adobe Inc."
+ },
+ "P63": {
+  "ownership_since_year": null,
+  "payee_id": "P63",
+  "payee_name": "Plaid",
+  "relationship": "independent",
+  "source_url": "https://plaid.com/company/",
+  "ultimate_parent": "Plaid Inc."
+ },
+ "P64": {
+  "ownership_since_year": null,
+  "payee_id": "P64",
+  "payee_name": "Atlassian",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001650372",
+  "ultimate_parent": "Atlassian Corporation"
+ }
+}

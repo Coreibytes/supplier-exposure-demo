@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 2.92,
+ "request_id": "40ef1db2-746d-4a35-b94e-339e7326a59b",
+ "results": [
+  {
+   "content": "",
+   "description": "SAN JOSE, Calif. - October 1, 2018 - Cisco (NASDAQ: CSCO) today announced it has completed the acquisition of Duo Security, a privately-held company headquartered in Ann Arbor, Michigan. Duo is the leading provider of unified access security and multi-factor authentication delivered through the cloud. Duo's solution verifies the identity of users and the health of their devices before ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Cisco Completes Acquisition of Duo Security",
+   "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2018/m10/cisco-announces-placeholder.html"
+  },
+  {
+   "content": "",
+   "description": "Jon Oberheide is an American computer scientist and entrepreneur in the field of cybersecurity. He is the founder of Duo Security, a security firm that was later purchased by Cisco. He also sits on the board of directors for numerous companies. [1]",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Jon Oberheide - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jon_Oberheide"
+  },
+  {
+   "content": "",
+   "description": "Today, Duo offers a full suite of easy-to-use, hard-to-compromise security tools, including strong phishing-resistant MFA, device trust, and identity security to protect what matters most. In 2018, we joined Cisco, extending our reach to 40,000+ customers in 100+ countries as part of Cisco Security.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "About Duo Security: Explore Identity Solutions | Cisco Duo",
+   "url": "https://duo.com/about"
+  },
+  {
+   "content": "",
+   "description": "The company's internet security services provide authentication and mobile security software that is used to prevent online account takeover, credential theft and application breaches, enabling businesses to protect their sensitive and confidential data and applications.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Duo Security 2026 Company Profile: Valuation, Investors ... - PitchBook",
+   "url": "https://pitchbook.com/profiles/company/50877-91"
+  },
+  {
+   "content": "",
+   "description": "Duo Security is owned by Cisco. Deal timeline, pricing before and after, and alternatives.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Who owns Duo Security? Acquired by Cisco in 2018 | SoftClub",
+   "url": "https://www.gosoftclub.com/acquisitions/duo"
+  },
+  {
+   "content": "",
+   "description": "Duo Security is a cybersecurity company specializing in IAM, founded in 2010 and headquartered in Ann Arbor, United States. It has raised $119M in equity across 6 priced rounds, plus $2.5M non-dilutive & grants, employs about 425 people, and was acquired by Cisco in 2018.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Duo Security: Acquired by Cisco & $119M Funding | Mandos",
+   "url": "https://mandos.io/data/companies/duo-security"
+  },
+  {
+   "content": "",
+   "description": "Who Owns Duo Security? As of November 2026, Duo Security is owned by Cisco Systems, which acquired it in 2018.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Who Owns Duo Security? Cisco Systems Since 2018 | Mergr",
+   "url": "https://mergr.com/company/duo-security/ownership"
+  },
+  {
+   "content": "",
+   "description": "Cisco today announced its intention to buy Ann Arbor, MI-based security firm, Duo Security. Under the terms of the agreement, Cisco is paying $2.35 billion in cash and assumed equity awards for Duo.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Cisco is buying Duo Security for $2.35B in cash - TechCrunch",
+   "url": "https://techcrunch.com/2018/08/02/cisco-is-buying-duo-security-for-2-35b-in-cash/"
+  }
+ ],
+ "total_results": 8
+}

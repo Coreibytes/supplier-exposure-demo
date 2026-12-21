@@ -15,7 +15,8 @@ PATTERNS = [
     rf"parent company(?: is|,| of)? {NAME}",
     rf"part of (?:the )?{NAME}",
 ]
-SUFFIX = {"inc", "corp", "corporation", "llc", "ltd", "co", "company", "group", "plc", "the"}
+SUFFIX = {"inc", "corp", "corporation", "llc", "ltd", "co", "company", "group", "plc", "the",
+          "investor", "investors", "investment", "funds", "fund", "consortium", "led", "by", "managed"}
 STOP = {"The", "A", "An", "It", "In", "On", "As", "This", "That", "Its", "Their", "Who", "What"}
 
 

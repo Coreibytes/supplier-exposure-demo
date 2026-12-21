@@ -14,7 +14,7 @@ PRICES = {  # USD, from Nimble's public pricing page (checked 2026-12-21)
 }
 
 
-def load(data_dir="data"):
+def load(data_dir="data/pilot"):
     d = Path(data_dir)
     payees = list(csv.DictReader(open(d / "ledger.csv")))
     for p in payees:

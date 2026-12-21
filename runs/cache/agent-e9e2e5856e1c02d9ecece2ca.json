@@ -1,0 +1,694 @@
+{
+ "_elapsed_s": 229.7,
+ "_run_id": "task_run_cc5d2e9f88584fe290388416c6e61b19",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P51",
+    "payee_name": "Sumo Logic",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic/",
+    "ultimate_parent": "Francisco Partners"
+   },
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "P52",
+    "payee_name": "Everbridge",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/",
+    "ultimate_parent": "Thoma Bravo"
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P53",
+    "payee_name": "Dayforce",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce",
+    "ultimate_parent": "Thoma Bravo"
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P54",
+    "payee_name": "Jamf",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf",
+    "ultimate_parent": "Francisco Partners"
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P55",
+    "payee_name": "Paycor",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete",
+    "ultimate_parent": "Paychex, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+    "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+   },
+   {
+    "title": "EX-99.1 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1643269/000114036123024758/brhc20052953_ex99-1.htm"
+   },
+   {
+    "title": "Thoma Bravo Completes Acquisition of Everbridge",
+    "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+   },
+   {
+    "title": "Thoma Bravo Completes Acquisition of Everbridge",
+    "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-everbridge"
+   },
+   {
+    "title": "Thoma Bravo Completes Acquisition of Dayforce",
+    "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+   },
+   {
+    "title": "Thoma Bravo Completes Acquisition of Dayforce",
+    "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce"
+   },
+   {
+    "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+    "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+   },
+   {
+    "title": "Paychex Completes Acquisition of Paycor",
+    "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+       "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+       "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1643269/000114036123024758/brhc20052953_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026live demo Contact sales Chat with us now Newsroom Francisco Partners Completes Acquisition of Sumo Logic May 12, 2023\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+       "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1643269/000114036123024758/brhc20052953_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of Sumo Logic May 12, 2023 Sumo Logic Share on FacebookShare on XShare on\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+       "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1643269/000114036123024758/brhc20052953_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-everbridge"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026growth plans,\u201d said Hudson Smith, Partner at Thoma Bravo. \u201cEverbridge has an incredibly strong foundation,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-everbridge"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Special Meeting of Stockholders held on April 25, 2024. With the completion of the transaction,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Everbridge",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-everbridge"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026we are excited to welcome Dayforce to Thoma Bravo\u2019s portfolio and together unlock their next phase\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Facebook * LinkedIn * X (formally Twitter) \u00a9 2026 Dayforce * Privacy * Terms * Accessibility *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Dayforce",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+       "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a secondary source (aggregator)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+       "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a secondary source (aggregator)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Media Contact Liarna LaPorta media@jamf.com Francisco Partners Prosek Partners pro-FP@prosek.com Industry: -\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+       "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a secondary source (aggregator). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of Apple administrators. Announced at the 2026 Jamf Nation User Conference (JNUC), the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+       "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a secondary source (aggregator). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Paychex Completes Acquisition of Paycor",
+       "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Paychex Completes Acquisition of Paycor",
+       "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026served as legal advisor to Paycor. About Paychex Paychex, Inc. (Nasdaq: PAYX) is the digitally driven HR leader\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Paychex Completes Acquisition of Paycor",
+       "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Paychex Completes Acquisition of Paycor April 14, 2025 Deal strengthens Paychex\u2019s upmarket position,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Paychex Completes Acquisition of Paycor",
+       "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 80%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+     "type": "primary",
+     "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "EX-99.1 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1643269/000114036123024758/brhc20052953_ex99-1.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Thoma Bravo Completes Acquisition of Everbridge",
+     "type": "primary",
+     "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Thoma Bravo Completes Acquisition of Everbridge",
+     "type": "primary",
+     "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-everbridge"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Thoma Bravo Completes Acquisition of Dayforce",
+     "type": "primary",
+     "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Thoma Bravo Completes Acquisition of Dayforce",
+     "type": "primary",
+     "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "aggregator",
+     "source_intent": null,
+     "title": "Francisco Partners Completes Acquisition of Jamf - Business Wire",
+     "type": "secondary",
+     "url": "https://www.businesswire.com/news/home/20260130192806/en/Francisco-Partners-Completes-Acquisition-of-Jamf"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Paychex Completes Acquisition of Paycor",
+     "type": "primary",
+     "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:43:42.898130Z",
+  "created_at": "2026-12-21T17:39:55.360427Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_cc5d2e9f88584fe290388416c6e61b19",
+  "interaction_id": "task_run_cc5d2e9f88584fe290388416c6e61b19",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 227.4,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:39:55.448549Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 95,
+  "page_reads": 5,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

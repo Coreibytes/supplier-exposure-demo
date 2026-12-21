@@ -1,0 +1,397 @@
+{
+ "_about": "Locked answer key for the 60-vendor benchmark. 'accept' lists the parent names a correct answer may name (first token, lowercase). 'independent' means no corporate parent. 'unresolved' means the AP record alone cannot identify one entity, so abstaining is the correct answer. Holdout entries were written before any holdout run; the dev entries were written after I had seen agent output for those vendors, which is why the holdout exists.",
+ "vendors": {
+  "H01": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "H02": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "H03": {
+   "accept": [],
+   "note": "Square, Inc. was renamed Block, Inc.; listed",
+   "outcome": "independent"
+  },
+  "H04": {
+   "accept": [],
+   "note": "Facebook, Inc. was renamed Meta Platforms, Inc.; listed",
+   "outcome": "independent"
+  },
+  "H05": {
+   "accept": [],
+   "note": "FireEye name was retired: products business went to STG (Trellix), Mandiant went to Google. The name alone does not say which.",
+   "outcome": "unresolved"
+  },
+  "H06": {
+   "accept": [],
+   "note": "private company: independence can only be 'as reported'",
+   "outcome": "independent"
+  },
+  "H07": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "H08": {
+   "accept": [
+    "masco"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "H09": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "H10": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "H11": {
+   "accept": [
+    "alphabet",
+    "google"
+   ],
+   "note": "via Google LLC",
+   "outcome": "resolved"
+  },
+  "H12": {
+   "accept": [
+    "alphabet",
+    "google"
+   ],
+   "note": "via Google LLC",
+   "outcome": "resolved"
+  },
+  "H13": {
+   "accept": [
+    "alphabet",
+    "google"
+   ],
+   "note": "via Google LLC",
+   "outcome": "resolved"
+  },
+  "H14": {
+   "accept": [
+    "alphabet",
+    "google"
+   ],
+   "note": "via Google LLC",
+   "outcome": "resolved"
+  },
+  "H15": {
+   "accept": [
+    "meta",
+    "facebook"
+   ],
+   "note": "via Meta Platforms",
+   "outcome": "resolved"
+  },
+  "H16": {
+   "accept": [
+    "meta",
+    "facebook"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "H17": {
+   "accept": [
+    "amazon"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "H18": {
+   "accept": [
+    "amazon"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "H19": {
+   "accept": [],
+   "note": "generic name matches many unrelated companies; no tax ID or address on the record",
+   "outcome": "unresolved"
+  },
+  "H20": {
+   "accept": [],
+   "note": "generic name",
+   "outcome": "unresolved"
+  },
+  "H21": {
+   "accept": [],
+   "note": "generic name",
+   "outcome": "unresolved"
+  },
+  "H22": {
+   "accept": [],
+   "note": "generic name",
+   "outcome": "unresolved"
+  },
+  "H23": {
+   "accept": [],
+   "note": "generic name",
+   "outcome": "unresolved"
+  },
+  "H24": {
+   "accept": [],
+   "note": "generic name",
+   "outcome": "unresolved"
+  },
+  "P21": {
+   "accept": [
+    "cisco"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P22": {
+   "accept": [
+    "cisco"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P23": {
+   "accept": [
+    "cisco"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P24": {
+   "accept": [
+    "oracle"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P25": {
+   "accept": [
+    "adobe"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P26": {
+   "accept": [
+    "adobe"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P27": {
+   "accept": [
+    "sap"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P28": {
+   "accept": [
+    "salesforce"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P29": {
+   "accept": [
+    "atlassian"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P30": {
+   "accept": [
+    "ibm",
+    "international"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P32": {
+   "accept": [
+    "paypal"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P37": {
+   "accept": [
+    "broadcom"
+   ],
+   "note": "via VMware",
+   "outcome": "resolved"
+  },
+  "P38": {
+   "accept": [
+    "broadcom"
+   ],
+   "note": "via VMware",
+   "outcome": "resolved"
+  },
+  "P39": {
+   "accept": [
+    "thoma",
+    "sophos"
+   ],
+   "note": "Sophos is held by Thoma Bravo",
+   "outcome": "resolved"
+  },
+  "P40": {
+   "accept": [
+    "servicenow"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P41": {
+   "accept": [
+    "alphabet",
+    "google"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P42": {
+   "accept": [
+    "palo"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P43": {
+   "accept": [
+    "ibm",
+    "international"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P44": {
+   "accept": [
+    "clearlake",
+    "insight"
+   ],
+   "note": "co-owned",
+   "outcome": "resolved"
+  },
+  "P45": {
+   "accept": [
+    "thoma"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P46": {
+   "accept": [
+    "hellman",
+    "permira"
+   ],
+   "note": "consortium",
+   "outcome": "resolved"
+  },
+  "P47": {
+   "accept": [
+    "blackstone",
+    "vista"
+   ],
+   "note": "co-owned",
+   "outcome": "resolved"
+  },
+  "P48": {
+   "accept": [
+    "turn"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P49": {
+   "accept": [
+    "thoma",
+    "blackstone"
+   ],
+   "note": "contested: needs a human",
+   "outcome": "resolved"
+  },
+  "P50": {
+   "accept": [
+    "blackstone"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P51": {
+   "accept": [
+    "francisco"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P52": {
+   "accept": [
+    "thoma"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P53": {
+   "accept": [
+    "thoma"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P55": {
+   "accept": [
+    "paychex"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P56": {
+   "accept": [
+    "synopsys"
+   ],
+   "note": "",
+   "outcome": "resolved"
+  },
+  "P59": {
+   "accept": [],
+   "note": "private company: independence can only be 'as reported'",
+   "outcome": "independent"
+  },
+  "P60": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "P61": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "P62": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  },
+  "P63": {
+   "accept": [],
+   "note": "private company: independence can only be 'as reported'",
+   "outcome": "independent"
+  },
+  "P64": {
+   "accept": [],
+   "note": "listed",
+   "outcome": "independent"
+  }
+ }
+}
