@@ -68,10 +68,17 @@ def claim_from_web(f):
     return {"claim": "parent", "parent": f["top"]} if f.get("top") else {"claim": "abstain", "parent": None}
 
 
+def _tokens(name):
+    import re
+    s = re.sub(r"\.com\b", "", name.lower())
+    return [t for t in re.findall(r"[a-z0-9]+", s) if t not in extract.SUFFIX]
+
+
 def claim_from_decision(d):
     if d.get("grade") in ("unproven",) or not d.get("parent"):
         return {"claim": "abstain", "parent": None}
-    if d.get("parent") == extract.key(d.get("payee", "")):  # registry's "parent" is the company's own holding entity
+    if d.get("parent") == extract.key(d.get("payee", "")) and len(_tokens(d.get("payee", ""))) == 1:
+        # a one-word company whose registry "parent" is its own holding entity (Stripe -> Stripe Global Holdings)
         return {"claim": "independent", "parent": d["parent"]}
     if d.get("agent_relationship") == "independent" or d.get("grade", "").startswith("independent"):
         return {"claim": "independent", "parent": d["parent"]}
@@ -136,7 +143,9 @@ def exposure_error(vendors, key, claims):
     for v in vendors:
         c = claims.get(v["payee_id"], {"claim": "abstain", "parent": None})
         t[truth_group(v, key[v["payee_id"]])] += v["annual_spend_usd"]
-        p[group_of(v, c, key[v["payee_id"]])] += v["annual_spend_usd"]
+        k = key[v["payee_id"]]
+        # an accepted answer lands in the true group even when it spells the parent differently ('international' for IBM)
+        p[truth_group(v, k) if verdict(c, k) == "correct" else group_of(v, c, k)] += v["annual_spend_usd"]
     keys = set(t) | set(p)
     return sum(abs(t.get(k, 0) - p.get(k, 0)) for k in keys) / 2, dict(t), dict(p)
 
@@ -161,7 +170,9 @@ def run_policies(client, vendors, aliases, ledger, agent_log, replay_registry=Fa
     C, esc_c = {}, []
     for v in vendors:
         pid = v["payee_id"]
-        if webs[pid]["sufficient"]:
+        # the selective rule accepts two agreeing web pages; those are secondary sources, so a
+        # primary-source requirement leaves it nothing it may accept without the agent
+        if webs[pid]["sufficient"] and evidence_policy == "standard":
             C[pid] = claim_from_web(webs[pid])
         else:
             esc_c.append(pid)

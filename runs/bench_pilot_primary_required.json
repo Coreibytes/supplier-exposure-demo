@@ -1,0 +1,1188 @@
+{
+ "schema_version": 2,
+ "split": "pilot",
+ "evidence_policy": "primary_required",
+ "n": 20,
+ "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
+ "code_sha": "c4ac7f0",
+ "date": "2026-12-21",
+ "billed": {
+  "agent_runs": 0,
+  "api_calls": 0
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 40,
+   "standard": 0
+  },
+  "extract_calls": 14,
+  "agent_runs": {},
+  "cache_hits": 54
+ },
+ "policies": {
+  "A": {
+   "missed": 5,
+   "correct": 15,
+   "n": 20,
+   "per": {
+    "P01": {
+     "vendor": "Amazon Web Services",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P02": {
+     "vendor": "Whole Foods Market",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P03": {
+     "vendor": "Twitch Interactive",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P04": {
+     "vendor": "LinkedIn Corporation",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P05": {
+     "vendor": "GitHub",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P06": {
+     "vendor": "Nuance Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P07": {
+     "vendor": "Slack Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P08": {
+     "vendor": "Tableau Software",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P09": {
+     "vendor": "Informatica",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P10": {
+     "vendor": "Red Hat",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P11": {
+     "vendor": "HashiCorp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P12": {
+     "vendor": "VMware",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P13": {
+     "vendor": "Splunk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P14": {
+     "vendor": "Juniper Networks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hewlett"
+     },
+     "grade": null
+    },
+    "P15": {
+     "vendor": "Google Cloud",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P16": {
+     "vendor": "Mandiant",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "P17": {
+     "vendor": "Twilio",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P18": {
+     "vendor": "Segment",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P19": {
+     "vendor": "Qualtrics",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "P20": {
+     "vendor": "Datadog",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 2050000.0
+  },
+  "B": {
+   "correct": 20,
+   "n": 20,
+   "per": {
+    "P01": {
+     "vendor": "Amazon Web Services",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P02": {
+     "vendor": "Whole Foods Market",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P03": {
+     "vendor": "Twitch Interactive",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P04": {
+     "vendor": "LinkedIn Corporation",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P05": {
+     "vendor": "GitHub",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P06": {
+     "vendor": "Nuance Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P07": {
+     "vendor": "Slack Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P08": {
+     "vendor": "Tableau Software",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P09": {
+     "vendor": "Informatica",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P10": {
+     "vendor": "Red Hat",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "international"
+     },
+     "grade": null
+    },
+    "P11": {
+     "vendor": "HashiCorp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P12": {
+     "vendor": "VMware",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P13": {
+     "vendor": "Splunk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P14": {
+     "vendor": "Juniper Networks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hewlett"
+     },
+     "grade": null
+    },
+    "P15": {
+     "vendor": "Google Cloud",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P16": {
+     "vendor": "Mandiant",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P17": {
+     "vendor": "Twilio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "twilio"
+     },
+     "grade": null
+    },
+    "P18": {
+     "vendor": "Segment",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "twilio"
+     },
+     "grade": null
+    },
+    "P19": {
+     "vendor": "Qualtrics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "silver"
+     },
+     "grade": null
+    },
+    "P20": {
+     "vendor": "Datadog",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "datadog"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 0.0
+  },
+  "C": {
+   "correct": 20,
+   "n": 20,
+   "per": {
+    "P01": {
+     "vendor": "Amazon Web Services",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P02": {
+     "vendor": "Whole Foods Market",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P03": {
+     "vendor": "Twitch Interactive",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "P04": {
+     "vendor": "LinkedIn Corporation",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P05": {
+     "vendor": "GitHub",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P06": {
+     "vendor": "Nuance Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": null
+    },
+    "P07": {
+     "vendor": "Slack Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P08": {
+     "vendor": "Tableau Software",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P09": {
+     "vendor": "Informatica",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": null
+    },
+    "P10": {
+     "vendor": "Red Hat",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "international"
+     },
+     "grade": null
+    },
+    "P11": {
+     "vendor": "HashiCorp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": null
+    },
+    "P12": {
+     "vendor": "VMware",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": null
+    },
+    "P13": {
+     "vendor": "Splunk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": null
+    },
+    "P14": {
+     "vendor": "Juniper Networks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hewlett"
+     },
+     "grade": null
+    },
+    "P15": {
+     "vendor": "Google Cloud",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P16": {
+     "vendor": "Mandiant",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "P17": {
+     "vendor": "Twilio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "twilio"
+     },
+     "grade": null
+    },
+    "P18": {
+     "vendor": "Segment",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "twilio"
+     },
+     "grade": null
+    },
+    "P19": {
+     "vendor": "Qualtrics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "silver"
+     },
+     "grade": null
+    },
+    "P20": {
+     "vendor": "Datadog",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "datadog"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 0.0
+  },
+  "D": {
+   "correct": 18,
+   "missed": 2,
+   "n": 20,
+   "per": {
+    "P01": {
+     "vendor": "Amazon Web Services",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": "registry"
+    },
+    "P02": {
+     "vendor": "Whole Foods Market",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": "verified"
+    },
+    "P03": {
+     "vendor": "Twitch Interactive",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": "corroborated"
+    },
+    "P04": {
+     "vendor": "LinkedIn Corporation",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": "corroborated"
+    },
+    "P05": {
+     "vendor": "GitHub",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": "corroborated"
+    },
+    "P06": {
+     "vendor": "Nuance Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "microsoft"
+     },
+     "grade": "verified"
+    },
+    "P07": {
+     "vendor": "Slack Technologies",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": "unproven"
+    },
+    "P08": {
+     "vendor": "Tableau Software",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": "unproven"
+    },
+    "P09": {
+     "vendor": "Informatica",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "salesforce"
+     },
+     "grade": "verified"
+    },
+    "P10": {
+     "vendor": "Red Hat",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": "corroborated"
+    },
+    "P11": {
+     "vendor": "HashiCorp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "ibm"
+     },
+     "grade": "verified"
+    },
+    "P12": {
+     "vendor": "VMware",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "broadcom"
+     },
+     "grade": "corroborated"
+    },
+    "P13": {
+     "vendor": "Splunk",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "cisco"
+     },
+     "grade": "corroborated"
+    },
+    "P14": {
+     "vendor": "Juniper Networks",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "hpe"
+     },
+     "grade": "verified"
+    },
+    "P15": {
+     "vendor": "Google Cloud",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "cited"
+    },
+    "P16": {
+     "vendor": "Mandiant",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "cited"
+    },
+    "P17": {
+     "vendor": "Twilio",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "twilio"
+     },
+     "grade": "independent_listed"
+    },
+    "P18": {
+     "vendor": "Segment",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "twilio"
+     },
+     "grade": "verified"
+    },
+    "P19": {
+     "vendor": "Qualtrics",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "silverlake"
+     },
+     "grade": "verified"
+    },
+    "P20": {
+     "vendor": "Datadog",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "datadog"
+     },
+     "grade": "independent_as_reported"
+    }
+   },
+   "primary_spend_share": 0.4196,
+   "exposure_error_usd": 800000.0
+  }
+ },
+ "decisions": {
+  "P01": {
+   "parent": "amazon",
+   "grade": "registry",
+   "path": "registry",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Amazon Web Services",
+    "contracting_entity": "AMAZON WEB SERVICES, INC.",
+    "contracting_lei": "2549000I2PRQGGIGCA75",
+    "direct_parent": "AMAZON.COM, INC.",
+    "ultimate_accounting_parent": "amazon",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P03": {
+   "parent": "amazon",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Twitch Interactive",
+    "contracting_entity": "Twitch Interactive, Inc.",
+    "contracting_lei": "254900S5FQVEIQC7G353",
+    "direct_parent": "AMAZON.COM, INC.",
+    "ultimate_accounting_parent": "amazon",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P04": {
+   "parent": "microsoft",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "LinkedIn Corporation",
+    "contracting_entity": "LINKEDIN CORPORATION",
+    "contracting_lei": "5493001S6ND3ULAKYF67",
+    "direct_parent": "MICROSOFT CORPORATION",
+    "ultimate_accounting_parent": "microsoft",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P05": {
+   "parent": "microsoft",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "GitHub",
+    "contracting_entity": "GITHUB INC",
+    "contracting_lei": "6354003LMZZAKOPXLX69",
+    "direct_parent": "MICROSOFT CORPORATION",
+    "ultimate_accounting_parent": "microsoft",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P12": {
+   "parent": "broadcom",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "VMware",
+    "contracting_entity": "VMWARE LLC",
+    "contracting_lei": "549300BUDHS3LRWBE814",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "broadcom",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P13": {
+   "parent": "cisco",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Splunk",
+    "contracting_entity": "SPLUNK LLC",
+    "contracting_lei": "549300XGDSGBP6UEI867",
+    "direct_parent": "CISCO SYSTEMS, INC.",
+    "ultimate_accounting_parent": "cisco",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P02": {
+   "parent": "amazon",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Whole Foods Market",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "amazon",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P06": {
+   "parent": "microsoft",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Nuance Communications",
+    "contracting_entity": "Nuance Communications, Inc.",
+    "contracting_lei": "AEMSOT3SS15TNMJCE605",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "microsoft",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P07": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Slack Technologies",
+    "contracting_entity": "SLACK TECHNOLOGIES, INC.",
+    "contracting_lei": "549300VIZRB02KN4IJ45",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P08": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Tableau Software",
+    "contracting_entity": "TABLEAU SOFTWARE, LLC",
+    "contracting_lei": "549300UGJZN4EZQWSE86",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P09": {
+   "parent": "salesforce",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Informatica",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "salesforce",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P10": {
+   "parent": "ibm",
+   "grade": "corroborated",
+   "path": "conflict:registry_vs_web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Red Hat",
+    "contracting_entity": "RED HAT, LLC",
+    "contracting_lei": "08C2IQ0VM1B2PBTVHC56",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "ibm",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P11": {
+   "parent": "ibm",
+   "grade": "verified",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "HashiCorp",
+    "contracting_entity": "HASHICORP, INC.",
+    "contracting_lei": "549300XGOB9ZFQHMIP56",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "ibm",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P14": {
+   "parent": "hpe",
+   "grade": "verified",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Juniper Networks",
+    "contracting_entity": "JUNIPER NETWORKS, INC.",
+    "contracting_lei": "AUHIXNGG7U2U7JEHM527",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "hpe",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P15": {
+   "parent": "alphabet",
+   "grade": "cited",
+   "path": "secondary_evidence_only",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Google Cloud",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P16": {
+   "parent": "alphabet",
+   "grade": "cited",
+   "path": "registry_exception_not_proof",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Mandiant",
+    "contracting_entity": "MANDIANT, INC.",
+    "contracting_lei": "549300E9D2UJUFLLY524",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P17": {
+   "parent": "twilio",
+   "grade": "independent_listed",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Twilio",
+    "contracting_entity": "TWILIO INC.",
+    "contracting_lei": "5493004W8TRGD63APX93",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "twilio",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "P18": {
+   "parent": "twilio",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Segment",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "twilio",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P19": {
+   "parent": "silverlake",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Qualtrics",
+    "contracting_entity": "QUALTRICS, LLC",
+    "contracting_lei": "254900BWTXMMDWCBEN22",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "silverlake",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P20": {
+   "parent": "datadog",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Datadog",
+    "contracting_entity": "DATADOG, INC.",
+    "contracting_lei": "549300F6JNO0KRPO1K63",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "datadog",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  }
+ },
+ "esc_c": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "esc_d": [
+  "P02",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ]
+}

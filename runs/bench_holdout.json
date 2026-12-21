@@ -1,9 +1,10 @@
 {
  "schema_version": 2,
  "split": "holdout",
+ "evidence_policy": "standard",
  "n": 24,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "25c3dc7",
+ "code_sha": "c4ac7f0",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -247,7 +248,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 5410000.0
+   "exposure_error_usd": 3990000.0
   },
   "B": {
    "correct": 17,
@@ -700,7 +701,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 4710000.0
+   "exposure_error_usd": 4510000.0
   },
   "D": {
    "missed": 1,
@@ -930,5 +931,477 @@
    "primary_spend_share": 0.0509,
    "exposure_error_usd": 810000.0
   }
- }
+ },
+ "decisions": {
+  "H03": {
+   "parent": "block",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Square, Inc.",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "block",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H08": {
+   "parent": "masco",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Delta Faucet Company",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "masco",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H11": {
+   "parent": "alphabet",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Looker",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H12": {
+   "parent": "alphabet",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Fitbit",
+    "contracting_entity": "FITBIT, INC.",
+    "contracting_lei": "549300GYQQ375BZPXK02",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H15": {
+   "parent": "meta",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Instagram",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "meta",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H17": {
+   "parent": "amazon",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Ring",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "amazon",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H18": {
+   "parent": "amazon",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Zappos.com",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "amazon",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H19": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "web_two_domains",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Pinnacle Solutions LLC",
+    "contracting_entity": "PINNACLE OZONE SOLUTIONS, LLC",
+    "contracting_lei": "254900SA11PLP4TLDH50",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H01": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "registry_exception_not_proof",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "ZoomInfo Technologies",
+    "contracting_entity": "ZOOMINFO TECHNOLOGIES INC.",
+    "contracting_lei": "2549008GSAHW4UWFEM58",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "H02": {
+   "parent": "zoom",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Zoom Video Communications",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "zoom",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H04": {
+   "parent": "meta",
+   "grade": "independent_as_reported",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Facebook, Inc.",
+    "contracting_entity": "FACEBOOK OVERSEAS, INC.",
+    "contracting_lei": "984500F92F40EB39F532",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "meta",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "H05": {
+   "parent": "alphabet",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "FireEye, Inc.",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H06": {
+   "parent": "apollo",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Apollo.io",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "apollo",
+    "sponsor": "apollo",
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H07": {
+   "parent": "apollo",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Apollo Global Management",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "apollo",
+    "sponsor": "apollo",
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H09": {
+   "parent": "delta",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Delta Air Lines",
+    "contracting_entity": "Delta Air Lines, Inc.",
+    "contracting_lei": "Q2CCMS6R0AS67HJMBN42",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "delta",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "H10": {
+   "parent": "box",
+   "grade": "independent_listed",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Box, Inc.",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "box",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H13": {
+   "parent": "alphabet",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "YouTube",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H14": {
+   "parent": "alphabet",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Waze",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H16": {
+   "parent": "meta",
+   "grade": "cited",
+   "path": "registry_exception_not_proof",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "WhatsApp",
+    "contracting_entity": "WHATSAPP LLC",
+    "contracting_lei": "984500DBD07752F00118",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "meta",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "H20": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Summit Technology Group",
+    "contracting_entity": "Summit Technology Consulting Group, LLC",
+    "contracting_lei": "254900EQYEPY9KVVWJ83",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "H21": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Keystone Data Services",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H22": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade unproven: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Horizon Analytics Inc",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H23": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Apex Software Partners",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "H24": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Northstar Systems LLC",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  }
+ },
+ "esc_c": [
+  "H01",
+  "H02",
+  "H05",
+  "H06",
+  "H07",
+  "H09",
+  "H10",
+  "H13",
+  "H14",
+  "H16",
+  "H21",
+  "H22",
+  "H23",
+  "H24"
+ ],
+ "esc_d": [
+  "H01",
+  "H02",
+  "H04",
+  "H05",
+  "H06",
+  "H07",
+  "H09",
+  "H10",
+  "H13",
+  "H14",
+  "H16",
+  "H20",
+  "H21",
+  "H22",
+  "H23",
+  "H24"
+ ]
 }

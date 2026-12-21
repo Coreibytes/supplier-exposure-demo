@@ -1,48 +1,27 @@
-# Who are we actually paying? (portfolio demo)
+# Supplier exposure: who are we actually paying?
 
-A supplier-concentration review built on Nimble's Search and Web Search Agent APIs. A fictional company, Harbor & Pine Ltd., pays 20 real vendors (invented invoices, $11.1M a year). Several of them belong to the same parent. The AP ledger shows the largest single payee at 11.7% of spend; once vendors are grouped by ultimate parent, Amazon is 16.4%.
+Portfolio demo. A fictional company pays 20 real vendors (240 synthetic invoices, $11.13M). Several vendors share a parent, so exposure to one owner is larger than any invoice list shows. The code finds each vendor's owner with the Nimble API and public registry data, grades how well each claim is proven, and shows when deeper research changes a spend decision.
 
-Live dashboard: https://coreibytes.github.io/supplier-exposure-demo/
+**Not a production system.** See `docs/governance.md` for what is built and what is design only.
 
-This is a portfolio demo I built to learn Nimble's APIs. It is not affiliated with Nimble, and no customer data is involved.
+## What the data says
+- At a 15% concentration limit, the Amazon group is flagged by every approach, including plain search. Deeper research improved attribution but did not change that decision. At other limits it does (try the slider in the Decision lab).
+- On a 60-vendor benchmark (36 development, 24 held out, answer key locked before the holdout ran), the research agent was the most accurate on vendors with a clear owner. On the first blind holdout every approach, including this pipeline, named a parent for most deliberately generic vendor names. An identity guard fixed that after the fact; it was added post-hoc, so the holdout is no longer blind, and it holds back some real vendors for review.
+- Whether selective research saves money depends on the evidence you accept. Requiring primary sources raises the cost; the pipeline is rerun under both policies, not modelled.
 
-## What I tested
-
-Three ways to find each vendor's ultimate parent, scored against one answer key:
-
-| Approach | Correct | Wrong | Missed | Cost | Time |
-|---|---|---|---|---|---|
-| Basic search (20 lite searches) | 18/20 | 0 | 2 | $0.022 | 72 s |
-| Research agent for every vendor (4 runs) | 20/20 | 0 | 0 | $2.00 | 412 s |
-| Search first, agent only where evidence is thin (20 searches + 2 runs) | 20/20 | 0 | 0 | $1.02 | 347 s |
-
-What I found, in plain terms:
-
-- Search was right for 18 of 20 and never gave a wrong parent. Its two failures (Segment, Qualtrics) were silent: no parent found, so the vendor was filed as independent. That understated Twilio's group by $450K.
-- The evidence rule (two independent domains agree, no rival) escalated 10 vendors and caught both misses. Eight of the ten escalations were vendors search already had right; the rule is conservative, and `min_domains` is the dial.
-- Selective verification halved the agent bill on this sample. At 10,000 vendors with 10% escalated the projection is about $111 against about $1,000 for agent-for-all (cost only; accuracy at scale is not claimed).
-
-## Limits
-
-One run each, 20 well-known vendors, a key written by me and corroborated (not independently built) by the agent's own primary-source citations. See `docs/adjudication.md`, including the first ledger that was too easy.
+All numbers come from `runs/bench_*.json` and `runs/scenarios.json` via `scripts/build_site_data.py`; none are typed by hand.
 
 ## Run it
-
-```bash
-pip install -e ".[dev]"
-python -m pytest                                # 16 offline tests
-python -m supplier_exposure run --replay        # re-score from cached Nimble responses, no key
-echo NIMBLE_API_KEY=... > .env                  # free plan: 5,000 calls, 30 agent runs a month
-python -m supplier_exposure run                 # live (A and C reuse any cached calls)
-python -m supplier_exposure report              # rebuilds site/data.js
 ```
+pip install -e .[dev]    # standard library only at runtime
+python -m pytest         # offline: no network, no key
+python -m supplier_exposure.scenarios      # nine failure scenarios, offline
+PYTHONPATH=src python scripts/run_bench.py dev|holdout|pilot [primary_required]   # needs NIMBLE_API_KEY in .env
+PYTHONPATH=src python scripts/build_site_data.py && open site/index.html
+```
+Modes: replay (cached responses only, free), fresh (live APIs, guarded by a spend budget), demo (the static page).
 
 ## Layout
+`src/supplier_exposure/`: `client.py` (retry, rate limit, spend guard), `registry.py` (GLEIF), `evidence.py` (re-open cited pages with Extract), `decision.py` (routing, grades, ownership roles), `ledger.py` (resume, review queue, overrides and rollback, hash-chained audit), `recovery.py` (schema validation, drift alerts), `bench.py` (scoring), `scenarios.py`. `docs/`: discovery guide, 12-week plan, governance, runbook, adjudication notes.
 
-- `src/supplier_exposure/client.py` auth, limiter, retries, 402/429 handling, cache, usage meter
-- `src/supplier_exposure/extract.py` ownership extraction and the evidence rule
-- `src/supplier_exposure/strategies.py` the three approaches, agent skill, goals and output schema
-- `src/supplier_exposure/evaluate.py` scoring, exposure grouping, cost from published prices
-- `sql/exposure.sql`, `warehouse.py` ownership as a reporting layer for BI
-- `docs/` discovery worksheet, solution design, answer-key adjudication
-- `runs/` cached Nimble responses and results, including the first ledger
+Vendor data is fictional. Results reflect the sources Nimble and GLEIF returned on the dates in the result files.

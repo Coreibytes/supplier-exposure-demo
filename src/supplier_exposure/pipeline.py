@@ -7,6 +7,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 from . import decision, evidence, extract, registry, strategies
+from . import recovery
+from .client import AllowanceExhausted, BudgetExceeded, NimbleError
 from .ledger import Ledger
 
 BATCH = strategies.BATCH
@@ -19,7 +21,7 @@ def web_view(client, payee):
     return f
 
 
-def agent_rows(client, payees, agent_log=None):
+def agent_rows(client, payees, agent_log=None, quarantine=None):
     """Return {payee_id: row} for the vendors, running agent batches of five. If `agent_log`
     (a dict of previously logged per-vendor agent rows) already has a vendor, reuse it; that is
     how policies are compared on identical agent outputs without paying twice."""
@@ -39,12 +41,15 @@ def agent_rows(client, payees, agent_log=None):
 
     with ThreadPoolExecutor(max_workers=4) as ex:
         for res in ex.map(one, batches):
-            for row in (res.get("output", {}).get("content") or []):
-                out[row.get("payee_id")] = row
+            clean, bad = recovery.validate_rows(res.get("output", {}).get("content") or [],
+                                                {p["payee_id"] for p in todo})
+            out.update(clean)
+            if quarantine is not None:
+                quarantine.extend(bad)
     return out
 
 
-def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry=False, evidence_policy="standard"):
+def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry=False, evidence_policy="standard", max_age_s=None):
     t0 = time.time()
     results, escalate = {}, []
     # stage 1: registry + web for everyone (cheap), recorded step by step so a crash resumes
@@ -54,9 +59,16 @@ def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry
         if reg is None:
             reg = decision.registry_view(registry.lookup(p["payee_name"], replay=replay_registry))
             ledger.record(pid, "registry", reg)
-        web = ledger.done(pid, "web")
+        web = ledger.done(pid, "web", max_age_s=max_age_s)
         if web is None:
-            web = web_view(client, p)
+            try:
+                web = web_view(client, p)
+            except (NimbleError, AllowanceExhausted) as e:  # API down: keep the work done so far, mark this one pending
+                ledger.record(pid, "web", {"error": str(e)[:160]}, status="failed")
+                results[pid] = {"payee": p["payee_name"], "path": "api_unavailable", "grade": "unproven", "parent": None,
+                                "needs_review": True, "review_reason": "Nimble unavailable; retry on resume", "escalated": False,
+                                "evidence": []}
+                continue
             ledger.record(pid, "web", web)
         accept, path, pk = decision.route(p["payee_name"], reg, web, evidence_policy)
         if accept:
@@ -85,4 +97,5 @@ def run(client, payees, aliases, ledger: Ledger, agent_log=None, replay_registry
         ledger.save_decision(pid, d)
     agent_runs_equiv = math.ceil(len(escalate) / BATCH)
     return {"decisions": results, "escalated": [e[0]["payee_id"] for e in escalate],
-            "agent_runs_equivalent": agent_runs_equiv, "seconds": round(time.time() - t0, 1)}
+            "agent_runs_equivalent": agent_runs_equiv, "seconds": round(time.time() - t0, 1),
+            "status": "partial" if any(d["path"] == "api_unavailable" for d in results.values()) else "complete"}

@@ -351,7 +351,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 4100000.0
+   "exposure_error_usd": 3140000.0
   },
   "B": {
    "correct": 36,
@@ -683,7 +683,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 870000.0
+   "exposure_error_usd": 0.0
   },
   "C": {
    "correct": 34,
@@ -1016,7 +1016,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 1640000.0
+   "exposure_error_usd": 770000.0
   },
   "D": {
    "correct": 34,
@@ -1349,7 +1349,7 @@
     }
    },
    "primary_spend_share": 0.5749,
-   "exposure_error_usd": 1220000.0
+   "exposure_error_usd": 770000.0
   }
  }
 }

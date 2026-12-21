@@ -1,0 +1,56 @@
+[
+ {
+  "scenario": "rate_limit",
+  "injected": "two 429 responses",
+  "behavior": "waited [2.0, 2] s then succeeded on call 3",
+  "passed": true
+ },
+ {
+  "scenario": "budget_exhausted",
+  "injected": "api_calls budget of 0",
+  "behavior": "refused before any network call (0 calls made)",
+  "passed": true
+ },
+ {
+  "scenario": "crash_and_resume",
+  "injected": "process killed during vendor 3",
+  "behavior": "resumed: 2 vendors already done were not re-fetched; 1 new call(s); 3 decisions, no duplicates",
+  "passed": true
+ },
+ {
+  "scenario": "duplicate_and_missing_agent_rows",
+  "injected": "conflicting duplicate, schema violation, unrequested vendor, one vendor never returned",
+  "behavior": "0 rows used, 4 quarantined for a person; a vendor with no row at all is sent to review by pipeline.run",
+  "passed": true
+ },
+ {
+  "scenario": "contradictory_evidence",
+  "injected": "registry says Alpha, two web sources say Beta",
+  "behavior": "not auto-accepted (conflict:registry_vs_web); both kept in the record ['agent_citation', 'registry', 'web_search']; needs_review=True",
+  "passed": true
+ },
+ {
+  "scenario": "stale_cache",
+  "injected": "evidence recorded 120 days ago, freshness policy 90 days",
+  "behavior": "within policy it is reused; past policy it is treated as not done and re-verified",
+  "passed": true
+ },
+ {
+  "scenario": "bad_override_rolled_back",
+  "injected": "second analyst overrides with the wrong parent",
+  "behavior": "rollback restored 'right-parent'; audit chain intact=True; history: ['decision', 'override', 'override', 'rollback']",
+  "passed": true
+ },
+ {
+  "scenario": "api_unavailable",
+  "injected": "Nimble returns 503 on every call",
+  "behavior": "run status 'partial', 3 vendors marked pending for review, nothing lost; a later run retries only those",
+  "passed": true
+ },
+ {
+  "scenario": "data_change_alert",
+  "injected": "same vendors, upstream sources changed between runs",
+  "behavior": "2 alerts: ['parent_changed', 'grade_lowered']",
+  "passed": true
+ }
+]

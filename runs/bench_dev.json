@@ -1,9 +1,10 @@
 {
  "schema_version": 2,
  "split": "dev",
+ "evidence_policy": "standard",
  "n": 36,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "25c3dc7",
+ "code_sha": "c4ac7f0",
  "date": "2026-12-21",
  "billed": {
   "agent_runs": 0,
@@ -351,7 +352,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 4100000.0
+   "exposure_error_usd": 3140000.0
   },
   "B": {
    "correct": 36,
@@ -683,7 +684,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 870000.0
+   "exposure_error_usd": 0.0
   },
   "C": {
    "correct": 34,
@@ -1016,7 +1017,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 1640000.0
+   "exposure_error_usd": 770000.0
   },
   "D": {
    "correct": 33,
@@ -1350,7 +1351,730 @@
     }
    },
    "primary_spend_share": 0.5749,
-   "exposure_error_usd": 1890000.0
+   "exposure_error_usd": 1440000.0
   }
- }
+ },
+ "decisions": {
+  "P21": {
+   "parent": "cisco",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Duo Security",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "cisco",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P22": {
+   "parent": "cisco",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "AppDynamics",
+    "contracting_entity": "AppDynamics, Inc.",
+    "contracting_lei": "549300UUKOD2HIPLQ272",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "cisco",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P23": {
+   "parent": "cisco",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "ThousandEyes",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "cisco",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P24": {
+   "parent": "oracle",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "NetSuite",
+    "contracting_entity": "NetSuite Inc.",
+    "contracting_lei": "549300GBY5VYCIKSRU87",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "oracle",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P27": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "web_two_domains",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Concur Technologies",
+    "contracting_entity": "Concur Technologies, Inc.",
+    "contracting_lei": "OO5F1NP112HF423F0445",
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P38": {
+   "parent": null,
+   "grade": "unproven",
+   "path": "web_two_domains",
+   "needs_review": true,
+   "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, no registry match",
+   "roles": {
+    "commercial_name": "Pivotal Software",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P39": {
+   "parent": "dell",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "SecureWorks",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "dell",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P41": {
+   "parent": "alphabet",
+   "grade": "registry",
+   "path": "registry",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Wiz",
+    "contracting_entity": "WIZ, INC.",
+    "contracting_lei": "6488C2T08TXT755U3P86",
+    "direct_parent": "GOOGLE LLC",
+    "ultimate_accounting_parent": "alphabet",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P42": {
+   "parent": "paloalto",
+   "grade": "corroborated",
+   "path": "registry+web",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "CyberArk",
+    "contracting_entity": "CyberArk Software, Inc.",
+    "contracting_lei": "2549006DYHAFRZEQD459",
+    "direct_parent": "PALO ALTO NETWORKS LTD",
+    "ultimate_accounting_parent": "paloalto",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P43": {
+   "parent": "ibm",
+   "grade": "registry",
+   "path": "registry",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Confluent",
+    "contracting_entity": "Confluent, Inc.",
+    "contracting_lei": "254900MRZ83YWUV7SN74",
+    "direct_parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+    "ultimate_accounting_parent": "ibm",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P44": {
+   "parent": "clearlake",
+   "grade": "corroborated",
+   "path": "web_two_domains",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Alteryx",
+    "contracting_entity": "ALTERYX, INC.",
+    "contracting_lei": "549300XWZG0JHL7I0827",
+    "direct_parent": "Azurite Intermediate Holdings, Inc.",
+    "ultimate_accounting_parent": "clearlake",
+    "sponsor": "clearlake",
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P59": {
+   "parent": "stripe",
+   "grade": "registry",
+   "path": "registry",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Stripe",
+    "contracting_entity": "STRIPE, LLC",
+    "contracting_lei": "549300CLHGIPTCYHQ143",
+    "direct_parent": "STRIPE GLOBAL HOLDINGS INC.",
+    "ultimate_accounting_parent": "stripe",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P25": {
+   "parent": "adobe",
+   "grade": "verified",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Marketo",
+    "contracting_entity": "Marketo, Inc.",
+    "contracting_lei": "5493000NL1CTWR351617",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "adobe",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P26": {
+   "parent": "adobe",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Workfront",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "adobe",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P28": {
+   "parent": "salesforce",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Heroku",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "salesforce",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P29": {
+   "parent": "atlassian",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Trello",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "atlassian",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P32": {
+   "parent": "paypal",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Venmo",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "paypal",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P37": {
+   "parent": "broadcom",
+   "grade": "cited",
+   "path": "thin_evidence",
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
+   "roles": {
+    "commercial_name": "Carbon Black",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "broadcom",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P40": {
+   "parent": "servicenow",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Moveworks",
+    "contracting_entity": "MOVEWORKS, INC.",
+    "contracting_lei": "984500F0FBB406QB7795",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "servicenow",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P55": {
+   "parent": "paychex",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Paycor",
+    "contracting_entity": null,
+    "contracting_lei": null,
+    "direct_parent": null,
+    "ultimate_accounting_parent": "paychex",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P56": {
+   "parent": "synopsys",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Ansys",
+    "contracting_entity": "ANSYS, INC.",
+    "contracting_lei": "549300VJV8H15Z5FJ571",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "synopsys",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P30": {
+   "parent": "ibm",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Apptio",
+    "contracting_entity": "Apptio, Inc.",
+    "contracting_lei": "254900GMAWP5ONT0MY51",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "ibm",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P45": {
+   "parent": "thoma",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Anaplan",
+    "contracting_entity": "ANAPLAN, INC.",
+    "contracting_lei": "98450078EF7F6877CC50",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "thoma",
+    "sponsor": "thoma",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P46": {
+   "parent": "hellman",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Zendesk",
+    "contracting_entity": "ZENDESK, INC.",
+    "contracting_lei": "549300SLI6BN94BKKO36",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "hellman",
+    "sponsor": "hellman",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P47": {
+   "parent": "blackstone",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Smartsheet",
+    "contracting_entity": "SMARTSHEET INC.",
+    "contracting_lei": "549300N9WF42OK9VL589",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "blackstone",
+    "sponsor": "blackstone",
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P48": {
+   "parent": "turn",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "SolarWinds",
+    "contracting_entity": "SOLARWINDS WORLDWIDE, LLC",
+    "contracting_lei": "54930030N5MKQ6DN3F48",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "turn",
+    "sponsor": null,
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P49": {
+   "parent": "blackstone",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Medallia",
+    "contracting_entity": "MEDALLIA, INC.",
+    "contracting_lei": "5493009P6W6C5BK60J60",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "blackstone",
+    "sponsor": "blackstone",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P50": {
+   "parent": "blackstone",
+   "grade": "verified",
+   "path": "thin_evidence",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Cvent",
+    "contracting_entity": "CVENT, INC.",
+    "contracting_lei": "254900Y2QZZH9TWNE619",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "blackstone",
+    "sponsor": "blackstone",
+    "status": "resolved",
+    "independence_note": null
+   },
+   "flags": null
+  },
+  "P51": {
+   "parent": "francisco",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Sumo Logic",
+    "contracting_entity": "SUMO LOGIC, INC.",
+    "contracting_lei": "549300L85NQSIULERR88",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "francisco",
+    "sponsor": "francisco",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P52": {
+   "parent": "thoma",
+   "grade": "verified",
+   "path": "conflict:registry_says_independent_web_names_parent",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Everbridge",
+    "contracting_entity": "EVERBRIDGE, INC.",
+    "contracting_lei": "549300WCY0UMR64ATW81",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "thoma",
+    "sponsor": "thoma",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P53": {
+   "parent": "thoma",
+   "grade": "verified",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Dayforce",
+    "contracting_entity": "DAYFORCE, INC.",
+    "contracting_lei": "549300T64GVCHFJ8L449",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "thoma",
+    "sponsor": "thoma",
+    "status": "resolved",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": [
+    "registry_lags_deal"
+   ]
+  },
+  "P60": {
+   "parent": "figma",
+   "grade": "independent_listed",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Figma",
+    "contracting_entity": "FIGMA, INC.",
+    "contracting_lei": "254900273Q0J4Z65HU28",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "figma",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "P61": {
+   "parent": "docusign",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "DocuSign",
+    "contracting_entity": "DOCUSIGN, INC.",
+    "contracting_lei": "549300Q7PVDWRZ39JG09",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "docusign",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "P62": {
+   "parent": "adobe",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Adobe",
+    "contracting_entity": "ADOBE INC.",
+    "contracting_lei": "FU4LY2G4933NH2E1CP29",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "adobe",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "P63": {
+   "parent": "plaid",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Plaid",
+    "contracting_entity": "PLAID INC.",
+    "contracting_lei": "98450079AA92C0CDB189",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "plaid",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  },
+  "P64": {
+   "parent": "atlassian",
+   "grade": "independent_as_reported",
+   "path": "registry_exception_not_proof",
+   "needs_review": false,
+   "review_reason": null,
+   "roles": {
+    "commercial_name": "Atlassian",
+    "contracting_entity": "ATLASSIAN CORPORATION",
+    "contracting_lei": "549300V7ZY5P02D2MY38",
+    "direct_parent": null,
+    "ultimate_accounting_parent": "atlassian",
+    "sponsor": null,
+    "status": "independent",
+    "independence_note": "registry reports no parent; that is not proof of independence"
+   },
+   "flags": null
+  }
+ },
+ "esc_c": [
+  "P26",
+  "P28",
+  "P29",
+  "P32",
+  "P37",
+  "P40",
+  "P41",
+  "P43",
+  "P55",
+  "P56",
+  "P30",
+  "P45",
+  "P46",
+  "P47",
+  "P48",
+  "P49",
+  "P50",
+  "P51",
+  "P53",
+  "P59",
+  "P60",
+  "P61",
+  "P62",
+  "P63",
+  "P64"
+ ],
+ "esc_d": [
+  "P25",
+  "P26",
+  "P28",
+  "P29",
+  "P32",
+  "P37",
+  "P40",
+  "P55",
+  "P56",
+  "P30",
+  "P45",
+  "P46",
+  "P47",
+  "P48",
+  "P49",
+  "P50",
+  "P51",
+  "P52",
+  "P53",
+  "P60",
+  "P61",
+  "P62",
+  "P63",
+  "P64"
+ ]
 }

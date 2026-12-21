@@ -17,11 +17,31 @@ def registry_view(rec):
     """What GLEIF says, reduced to one of: parent / no_parent / silent."""
     if not rec or not rec.get("entity"):
         return {"kind": "silent", "why": "no LEI found"}
+    base = {"entity": rec.get("entity"), "lei": rec.get("lei"), "direct_parent": rec.get("direct_parent")}
     if rec.get("parent"):
-        return {"kind": "parent", "parent": rec["parent"], "as_of": rec.get("last_update"), "status": rec.get("status")}
+        return {"kind": "parent", "parent": rec["parent"], "as_of": rec.get("last_update"), "status": rec.get("status"), **base}
     if rec.get("exception") in registry.NO_PARENT_REASONS:
-        return {"kind": "no_parent", "reason": rec["exception"], "as_of": rec.get("last_update"), "status": rec.get("status")}
-    return {"kind": "silent", "why": rec.get("exception") or "no relationship record"}
+        return {"kind": "no_parent", "reason": rec["exception"], "as_of": rec.get("last_update"), "status": rec.get("status"), **base}
+    return {"kind": "silent", "why": rec.get("exception") or "no relationship record", **base}
+
+
+SPONSORS = {"blackstone", "vista", "thoma", "silver", "permira", "hellman", "clearlake", "insight", "kkr", "carlyle",
+            "apollo", "tpg", "bain", "advent", "warburg", "francisco", "stg", "ta", "genstar", "veritas"}
+
+
+def roles(payee, d, reg):
+    """Ownership is not one field. Keep the roles apart so each can be wrong, or unknown, separately."""
+    parent = d.get("parent")
+    return {
+        "commercial_name": payee["payee_name"],
+        "contracting_entity": reg.get("entity"), "contracting_lei": reg.get("lei"),
+        "direct_parent": reg.get("direct_parent"),
+        "ultimate_accounting_parent": parent,
+        "sponsor": parent if parent in SPONSORS else None,
+        "status": "unresolved" if not parent else ("independent" if parent == extract.key(payee["payee_name"]) else "resolved"),
+        "independence_note": ("registry reports no parent; that is not proof of independence"
+                              if reg.get("kind") == "no_parent" else None),
+    }
 
 
 # Added after the blind holdout (see docs/adjudication.md): a vendor name made of an ordinary word plus a
@@ -115,6 +135,7 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
         reason = f"grade {d['grade']}: evidence does not prove the relationship"
     elif "registry_disagrees" in d.get("flags", []):
         reason = "registry and a verified source name different parents"
+    d["roles"] = roles(payee, d, reg)
     d["needs_review"] = bool(reason)
     d["review_reason"] = reason
     return d

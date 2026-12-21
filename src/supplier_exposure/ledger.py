@@ -14,6 +14,8 @@ CREATE TABLE IF NOT EXISTS step (vendor_id TEXT, step TEXT, status TEXT, payload
 CREATE TABLE IF NOT EXISTS decision (vendor_id TEXT PRIMARY KEY, payload TEXT, ts REAL);
 CREATE TABLE IF NOT EXISTS review (vendor_id TEXT PRIMARY KEY, reason TEXT, status TEXT,
   resolution TEXT, resolved_by TEXT, ts REAL);
+CREATE TABLE IF NOT EXISTS override_history (seq INTEGER PRIMARY KEY AUTOINCREMENT, vendor_id TEXT,
+  resolution TEXT, by TEXT, ts REAL, active INTEGER);
 CREATE TABLE IF NOT EXISTS audit (seq INTEGER PRIMARY KEY AUTOINCREMENT, ts REAL, actor TEXT,
   action TEXT, payload TEXT, prev_hash TEXT, hash TEXT);
 """
@@ -26,10 +28,16 @@ class Ledger:
         self.db.executescript(SCHEMA)
 
     # ---- steps (resume) -------------------------------------------
-    def done(self, vendor_id, step):
-        row = self.db.execute("SELECT payload FROM step WHERE vendor_id=? AND step=? AND status='ok'",
+    def done(self, vendor_id, step, max_age_s=None, now=None):
+        """Recorded result of a step, or None. With max_age_s, a result older than the freshness
+        policy counts as not done, so the step is re-verified."""
+        row = self.db.execute("SELECT payload, ts FROM step WHERE vendor_id=? AND step=? AND status='ok'",
                               (vendor_id, step)).fetchone()
-        return json.loads(row[0]) if row else None
+        if not row:
+            return None
+        if max_age_s is not None and (now or time.time()) - row[1] > max_age_s:
+            return None
+        return json.loads(row[0])
 
     def record(self, vendor_id, step, payload, status="ok"):
         self.db.execute("INSERT OR REPLACE INTO step VALUES (?,?,?,?,?)",
@@ -66,7 +74,40 @@ class Ledger:
                             "WHERE vendor_id=? AND status='open'", (json.dumps(res), by, time.time(), vendor_id)).rowcount
         if not n:
             raise KeyError(f"no open review for {vendor_id}")
+        self.db.execute("UPDATE override_history SET active=0 WHERE vendor_id=?", (vendor_id,))
+        self.db.execute("INSERT INTO override_history (vendor_id, resolution, by, ts, active) VALUES (?,?,?,?,1)",
+                        (vendor_id, json.dumps(res), by, time.time()))
         self.audit(by, "override", {"vendor_id": vendor_id, **res})
+        self.db.commit()
+
+    def override_again(self, vendor_id, parent, note, by):
+        """A later manual override of an already-resolved vendor; the earlier one stays in history."""
+        res = {"parent": parent, "note": note}
+        self.db.execute("UPDATE override_history SET active=0 WHERE vendor_id=?", (vendor_id,))
+        self.db.execute("INSERT INTO override_history (vendor_id, resolution, by, ts, active) VALUES (?,?,?,?,1)",
+                        (vendor_id, json.dumps(res), by, time.time()))
+        self.db.execute("UPDATE review SET resolution=?, resolved_by=? WHERE vendor_id=?", (json.dumps(res), by, vendor_id))
+        self.audit(by, "override", {"vendor_id": vendor_id, **res})
+        self.db.commit()
+
+    def rollback(self, vendor_id, by, reason):
+        """Undo the active override: restore the previous one, or the pipeline's own decision.
+        Nothing is deleted; the audit trail shows the override, the rollback and who did it."""
+        rows = self.db.execute("SELECT seq, resolution FROM override_history WHERE vendor_id=? ORDER BY seq",
+                               (vendor_id,)).fetchall()
+        active = self.db.execute("SELECT seq FROM override_history WHERE vendor_id=? AND active=1", (vendor_id,)).fetchone()
+        if not active:
+            raise KeyError(f"no active override for {vendor_id}")
+        prev = [r for r in rows if r[0] < active[0]]
+        self.db.execute("UPDATE override_history SET active=0 WHERE seq=?", (active[0],))
+        if prev:
+            self.db.execute("UPDATE override_history SET active=1 WHERE seq=?", (prev[-1][0],))
+            self.db.execute("UPDATE review SET resolution=? WHERE vendor_id=?", (prev[-1][1], vendor_id))
+            restored = json.loads(prev[-1][1])
+        else:
+            self.db.execute("UPDATE review SET status='open', resolution=NULL, resolved_by=NULL WHERE vendor_id=?", (vendor_id,))
+            restored = None
+        self.audit(by, "rollback", {"vendor_id": vendor_id, "reason": reason, "restored": restored})
         self.db.commit()
 
     # ---- hash-chained audit ----------------------------------------

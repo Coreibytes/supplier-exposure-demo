@@ -247,7 +247,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 5410000.0
+   "exposure_error_usd": 3990000.0
   },
   "B": {
    "correct": 17,
@@ -700,7 +700,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 4710000.0
+   "exposure_error_usd": 4510000.0
   },
   "D": {
    "correct": 16,

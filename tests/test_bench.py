@@ -40,3 +40,16 @@ def test_exposure_error_zero_when_perfect_and_positive_when_abstaining():
 def test_agent_claim_adapter_abstains_on_cannot_verify():
     assert bench.claim_from_agent({"relationship": "cannot_verify", "ultimate_parent": "X"})["claim"] == "abstain"
     assert bench.claim_from_agent(None)["claim"] == "abstain"
+
+
+def test_aws_parent_is_not_mistaken_for_own_holding():
+    d = {"payee": "Amazon Web Services", "parent": "amazon", "grade": "registry"}
+    assert bench.claim_from_decision(d)["claim"] == "parent"
+    d = {"payee": "Stripe", "parent": "stripe", "grade": "registry"}
+    assert bench.claim_from_decision(d)["claim"] == "independent"
+
+
+def test_accepted_alias_does_not_create_exposure_error():
+    v = [{"payee_id": "r", "payee_name": "Red Hat", "annual_spend_usd": 10}]
+    k = {"r": {"outcome": "resolved", "accept": ["ibm", "international"]}}
+    assert bench.exposure_error(v, k, {"r": {"claim": "parent", "parent": "international"}})[0] == 0
