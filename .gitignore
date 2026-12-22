@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 runs/*.db
+
+runs/*.log
+runs/*.pkl
+runs/*.done

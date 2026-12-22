@@ -1,24 +1,9 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "split": "dev",
  "evidence_policy": "primary_required",
  "n": 36,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "59e782e",
- "date": "2026-12-21",
- "billed": {
-  "agent_runs": 0,
-  "api_calls": 1
- },
- "usage": {
-  "search_calls": {
-   "lite": 72,
-   "standard": 0
-  },
-  "extract_calls": 31,
-  "agent_runs": {},
-  "cache_hits": 102
- },
  "policies": {
   "A": {
    "correct": 23,
@@ -352,7 +337,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 3140000.0
+   "exposure_error_usd": 6240000.0
   },
   "B": {
    "correct": 36,
@@ -684,7 +669,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 0.0
+   "exposure_error_usd": 290000.0
   },
   "C": {
    "correct": 36,
@@ -1016,11 +1001,11 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 0.0
+   "exposure_error_usd": 290000.0
   },
   "D": {
-   "correct": 32,
-   "missed": 4,
+   "correct": 19,
+   "missed": 17,
    "n": 36,
    "per": {
     "P21": {
@@ -1052,12 +1037,12 @@
     },
     "P24": {
      "vendor": "NetSuite",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "oracle"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P25": {
      "vendor": "Marketo",
@@ -1079,12 +1064,12 @@
     },
     "P27": {
      "vendor": "Concur Technologies",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "sap"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P28": {
      "vendor": "Heroku",
@@ -1097,12 +1082,12 @@
     },
     "P29": {
      "vendor": "Trello",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "atlassian"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P32": {
      "vendor": "Venmo",
@@ -1165,14 +1150,14 @@
       "claim": "parent",
       "parent": "palo"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P43": {
      "vendor": "Confluent",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "ibm"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "registry"
     },
@@ -1205,12 +1190,12 @@
     },
     "P44": {
      "vendor": "Alteryx",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "clearlake"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P45": {
      "vendor": "Anaplan",
@@ -1232,30 +1217,30 @@
     },
     "P47": {
      "vendor": "Smartsheet",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "blackstone"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P48": {
      "vendor": "SolarWinds",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "turn"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P49": {
      "vendor": "Medallia",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "blackstone"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "P50": {
      "vendor": "Cvent",
@@ -1304,72 +1289,106 @@
     },
     "P60": {
      "vendor": "Figma",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "figma"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_listed"
     },
     "P61": {
      "vendor": "DocuSign",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "docusign"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_as_reported"
     },
     "P62": {
      "vendor": "Adobe",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "adobe"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_as_reported"
     },
     "P63": {
      "vendor": "Plaid",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "plaid"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_as_reported"
     },
     "P64": {
      "vendor": "Atlassian",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "atlassian"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_as_reported"
     }
    },
-   "primary_spend_share": 0.7272,
-   "exposure_error_usd": 1590000.0
+   "primary_spend_share": 0.5,
+   "exposure_error_usd": 8210000.0
   }
  },
  "decisions": {
   "P24": {
    "parent": "oracle",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "registry record is not current",
    "roles": {
     "commercial_name": "NetSuite",
-    "contracting_entity": "NetSuite Inc.",
-    "contracting_lei": "549300GBY5VYCIKSRU87",
+    "registry_candidate": "NetSuite Inc.",
+    "candidate_lei": "549300GBY5VYCIKSRU87",
     "direct_parent": null,
-    "ultimate_accounting_parent": "oracle",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-08-05",
+     "status": "LAPSED",
+     "says": "ORACLE CORPORATION"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.whobrands.com/brands/net-suite",
+      "https://www.polaris7.io/who-owns/netsuite-inc"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "ORACLE CORPORATION",
+    "as_of": "2026-08-05",
+    "status": "LAPSED",
+    "entity": "NetSuite Inc.",
+    "lei": "549300GBY5VYCIKSRU87",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "oracle",
+    "top_domains": 3,
+    "urls": [
+     "https://www.whobrands.com/brands/net-suite",
+     "https://www.polaris7.io/who-owns/netsuite-inc",
+     "https://www.thecompanycheck.com/company/b/netsuite/5m4z9gd4l0hpam0z5"
+    ]
+   }
   },
   "P41": {
    "parent": "alphabet",
@@ -1379,51 +1398,148 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Wiz",
-    "contracting_entity": "WIZ, INC.",
-    "contracting_lei": "6488C2T08TXT755U3P86",
+    "registry_candidate": "WIZ, INC.",
+    "candidate_lei": "6488C2T08TXT755U3P86",
     "direct_parent": "GOOGLE LLC",
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": "ALPHABET INC.",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-10-13",
+     "status": "ISSUED",
+     "says": "ALPHABET INC."
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Wiz,_Inc.",
+      "https://www.whobrands.com/brands/wiz"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "ALPHABET INC.",
+    "as_of": "2026-10-13",
+    "status": "ISSUED",
+    "entity": "WIZ, INC.",
+    "lei": "6488C2T08TXT755U3P86",
+    "direct_parent": "GOOGLE LLC"
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 2,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Wiz,_Inc.",
+     "https://www.whobrands.com/brands/wiz"
+    ]
+   }
   },
   "P42": {
    "parent": "palo",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "CyberArk",
-    "contracting_entity": "CyberArk Software, Inc.",
-    "contracting_lei": "2549006DYHAFRZEQD459",
+    "registry_candidate": "CyberArk Software, Inc.",
+    "candidate_lei": "2549006DYHAFRZEQD459",
     "direct_parent": "PALO ALTO NETWORKS LTD",
-    "ultimate_accounting_parent": "palo",
+    "ultimate_accounting_parent": "PALO ALTO NETWORKS, INC.",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-06-22",
+     "status": "ISSUED",
+     "says": "PALO ALTO NETWORKS, INC."
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/CyberArk",
+      "https://mandos.io/data/companies/cyberark-software-ltd"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "PALO ALTO NETWORKS, INC.",
+    "as_of": "2026-06-22",
+    "status": "ISSUED",
+    "entity": "CyberArk Software, Inc.",
+    "lei": "2549006DYHAFRZEQD459",
+    "direct_parent": "PALO ALTO NETWORKS LTD"
+   },
+   "web": {
+    "top": "palo",
+    "top_domains": 2,
+    "urls": [
+     "https://en.wikipedia.org/wiki/CyberArk",
+     "https://mandos.io/data/companies/cyberark-software-ltd"
+    ]
+   }
   },
   "P43": {
    "parent": "ibm",
    "grade": "registry",
    "path": "registry",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "registry record is not current",
    "roles": {
     "commercial_name": "Confluent",
-    "contracting_entity": "Confluent, Inc.",
-    "contracting_lei": "254900MRZ83YWUV7SN74",
+    "registry_candidate": "Confluent, Inc.",
+    "candidate_lei": "254900MRZ83YWUV7SN74",
     "direct_parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
-    "ultimate_accounting_parent": "ibm",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-09-05",
+     "status": "LAPSED",
+     "says": "INTERNATIONAL BUSINESS MACHINES CORPORATION"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+    "as_of": "2026-09-05",
+    "status": "LAPSED",
+    "entity": "Confluent, Inc.",
+    "lei": "254900MRZ83YWUV7SN74",
+    "direct_parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION"
+   },
+   "web": {
+    "top": "ibm",
+    "top_domains": 1,
+    "urls": [
+     "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    ]
+   }
   },
   "P59": {
    "parent": "stripe",
@@ -1433,15 +1549,37 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Stripe",
-    "contracting_entity": "STRIPE, LLC",
-    "contracting_lei": "549300CLHGIPTCYHQ143",
+    "registry_candidate": "STRIPE, LLC",
+    "candidate_lei": "549300CLHGIPTCYHQ143",
     "direct_parent": "STRIPE GLOBAL HOLDINGS INC.",
-    "ultimate_accounting_parent": "stripe",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "independent",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-01-12",
+     "status": "ISSUED",
+     "says": "STRIPE GLOBAL HOLDINGS INC."
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "STRIPE GLOBAL HOLDINGS INC.",
+    "as_of": "2026-01-12",
+    "status": "ISSUED",
+    "entity": "STRIPE, LLC",
+    "lei": "549300CLHGIPTCYHQ143",
+    "direct_parent": "STRIPE GLOBAL HOLDINGS INC."
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P21": {
    "parent": "cisco",
@@ -1451,15 +1589,45 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Duo Security",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "cisco",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://investor.cisco.com/news/news-details/2018/Cisco-Completes-Acquisition-of-Duo-Security/default.aspx",
+     "status": "verified",
+     "quote": "01, 2018 (GLOBE NEWSWIRE) -- Cisco (NASDAQ: CSCO) today announced it has completed the acquisition of Duo Security, a privately-held company headquartered in Ann Arbor, Michigan.",
+     "year": 2018
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Jon_Oberheide",
+      "https://duo.com/about"
+     ],
+     "independent_domains": 5
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "cisco",
+    "top_domains": 5,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Jon_Oberheide",
+     "https://duo.com/about",
+     "https://www.gosoftclub.com/acquisitions/duo"
+    ]
+   }
   },
   "P22": {
    "parent": "cisco",
@@ -1469,15 +1637,47 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "AppDynamics",
-    "contracting_entity": "AppDynamics, Inc.",
-    "contracting_lei": "549300UUKOD2HIPLQ272",
+    "registry_candidate": "AppDynamics, Inc.",
+    "candidate_lei": "549300UUKOD2HIPLQ272",
     "direct_parent": null,
-    "ultimate_accounting_parent": "cisco",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html",
+     "status": "verified",
+     "quote": "\u2013 March 22, 2017 \u2013 Cisco (NASDAQ: CSCO) today announced that it has completed the acquisition of AppDynamics, a leader in application and business monitoring.",
+     "year": 2017
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.thecompanycheck.com/company/b/appdynamics/godga983fggytwk18",
+      "https://en.wikipedia.org/wiki/Jyoti_Bansal"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no_relationship_record",
+    "entity": "AppDynamics, Inc.",
+    "lei": "549300UUKOD2HIPLQ272",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "cisco",
+    "top_domains": 2,
+    "urls": [
+     "https://www.thecompanycheck.com/company/b/appdynamics/godga983fggytwk18",
+     "https://en.wikipedia.org/wiki/Jyoti_Bansal"
+    ]
+   }
   },
   "P23": {
    "parent": "cisco",
@@ -1487,15 +1687,44 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "ThousandEyes",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "cisco",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2020/m08/cisco-completes-acquisition-of-thousand-eyes.html",
+     "status": "verified",
+     "quote": "\u2013 August 7, 2020 \u2013 Cisco (NASDAQ: CSCO) today announced it completed the acquisition of ThousandEyes.",
+     "year": 2020
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/thousandeyes/index.html",
+      "https://www.crn.com/cisco-s-thousandeyes-goes-all-in-on-the-channel"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "cisco",
+    "top_domains": 2,
+    "urls": [
+     "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/thousandeyes/index.html",
+     "https://www.crn.com/cisco-s-thousandeyes-goes-all-in-on-the-channel"
+    ]
+   }
   },
   "P25": {
    "parent": "adobe",
@@ -1505,17 +1734,58 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Marketo",
-    "contracting_entity": "Marketo, Inc.",
-    "contracting_lei": "5493000NL1CTWR351617",
+    "registry_candidate": "Marketo, Inc.",
+    "candidate_lei": "5493000NL1CTWR351617",
     "direct_parent": null,
-    "ultimate_accounting_parent": "adobe",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://blog.adobe.com/en/publish/2018/10/31/adobe-to-acquire-marketo",
+     "status": "verified",
+     "quote": "With that, I\u2019m excited to announce that today, Adobe has completed the acquisition of Marketo, the market leader for B2B marketing engagement.",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-05-29",
+     "status": "LAPSED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.whobrands.com/brands/marketo",
+      "https://mergr.com/company/marketo/ownership"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-05-29",
+    "status": "LAPSED",
+    "entity": "Marketo, Inc.",
+    "lei": "5493000NL1CTWR351617",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "adobe",
+    "top_domains": 3,
+    "urls": [
+     "https://www.whobrands.com/brands/marketo",
+     "https://mergr.com/company/marketo/ownership",
+     "https://thehustle.co/marketo-adobe-vista-equity-acquisition"
+    ]
+   }
   },
   "P26": {
    "parent": "adobe",
@@ -1525,33 +1795,83 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Workfront",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "adobe",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://blog.adobe.com/en/publish/2020/12/07/adobe-completes-workfront-acquisition",
+     "status": "verified",
+     "quote": "Adobe completes Workfront acquisition, brings leading work management platform to Adobe Experience Cloud",
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P27": {
    "parent": "sap",
-   "grade": "verified",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Concur Technologies",
-    "contracting_entity": "Concur Technologies, Inc.",
-    "contracting_lei": "OO5F1NP112HF423F0445",
+    "registry_candidate": "Concur Technologies, Inc.",
+    "candidate_lei": "OO5F1NP112HF423F0445",
     "direct_parent": null,
-    "ultimate_accounting_parent": "sap",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1066026/000119312514433565/d833534d8k.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://mergr.com/company/concur-technologies/ownership",
+      "https://www.whobrands.com/brands/sap-concur"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no_relationship_record",
+    "entity": "Concur Technologies, Inc.",
+    "lei": "OO5F1NP112HF423F0445",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "sap",
+    "top_domains": 2,
+    "urls": [
+     "https://mergr.com/company/concur-technologies/ownership",
+     "https://www.whobrands.com/brands/sap-concur"
+    ]
+   }
   },
   "P28": {
    "parent": "salesforce",
@@ -1561,33 +1881,78 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Heroku",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "salesforce",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.salesforce.com/news/press-releases/2011/01/03/salesforce-com-completes-acquisition-of-heroku/",
+     "status": "verified",
+     "quote": "3, 2011 \u2013 Salesforce.com \\[NYSE: CRM\\], the enterprise cloud computing ( company, today announced it has completed its acquisition of Heroku, the privately held cloud platform for writing Ruby-based applications.",
+     "year": 2011
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P29": {
    "parent": "atlassian",
-   "grade": "verified",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Trello",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "atlassian",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000022/a20-f06302017.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.whobrands.com/brands/trello"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "atlassian",
+    "top_domains": 1,
+    "urls": [
+     "https://www.whobrands.com/brands/trello"
+    ]
+   }
   },
   "P32": {
    "parent": "paypal",
@@ -1597,15 +1962,45 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Venmo",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "paypal",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://venmo.com/about/us",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Venmo",
+      "https://www.digitalcitizen.life/venmo-vs-paypal-are-they-owned-by-the-same-company/"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "paypal",
+    "top_domains": 4,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Venmo",
+     "https://www.digitalcitizen.life/venmo-vs-paypal-are-they-owned-by-the-same-company/",
+     "https://brandtree.org/brand/venmo"
+    ]
+   }
   },
   "P37": {
    "parent": "broadcom",
@@ -1615,15 +2010,42 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Carbon Black",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "broadcom",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.goodwinlaw.com/en/news-and-events/news/2019/08/08_22-carbon-black-to-be-acquired-by-vmware"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "vmware",
+    "top_domains": 1,
+    "urls": [
+     "https://www.goodwinlaw.com/en/news-and-events/news/2019/08/08_22-carbon-black-to-be-acquired-by-vmware"
+    ]
+   }
   },
   "P38": {
    "parent": null,
@@ -1633,15 +2055,44 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Pivotal Software",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.thecompanycheck.com/company/b/pivotal-software/1ay99wqywqlp0teia",
+      "https://mergr.com/company/pivotal-software"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "vmware",
+    "top_domains": 2,
+    "urls": [
+     "https://www.thecompanycheck.com/company/b/pivotal-software/1ay99wqywqlp0teia",
+     "https://mergr.com/company/pivotal-software"
+    ]
+   }
   },
   "P39": {
    "parent": "thoma",
@@ -1651,15 +2102,44 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "SecureWorks",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "thoma",
-    "sponsor": "thoma",
-    "status": "resolved",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Secureworks",
+      "https://cyberscoop.com/sophos-secureworks-thoma-bravo-acquisition/"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "dell",
+    "top_domains": 2,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Secureworks",
+     "https://cyberscoop.com/sophos-secureworks-thoma-bravo-acquisition/"
+    ]
+   }
   },
   "P40": {
    "parent": "servicenow",
@@ -1669,17 +2149,55 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Moveworks",
-    "contracting_entity": "MOVEWORKS, INC.",
-    "contracting_lei": "984500F0FBB406QB7795",
+    "registry_candidate": "MOVEWORKS, INC.",
+    "candidate_lei": "984500F0FBB406QB7795",
     "direct_parent": null,
-    "ultimate_accounting_parent": "servicenow",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx",
+     "status": "verified",
+     "quote": "ServiceNow completes acquisition of Moveworks",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2025-04-08",
+     "status": "LAPSED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandtree.org/brand/moveworks"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2025-04-08",
+    "status": "LAPSED",
+    "entity": "MOVEWORKS, INC.",
+    "lei": "984500F0FBB406QB7795",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "servicenow",
+    "top_domains": 1,
+    "urls": [
+     "https://brandtree.org/brand/moveworks"
+    ]
+   }
   },
   "P55": {
    "parent": "paychex",
@@ -1689,15 +2207,42 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Paycor",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "paychex",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete",
+     "status": "verified",
+     "quote": "Paychex Completes Acquisition of Paycor",
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://multiples.vc/private-comps/paycor"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "paychex",
+    "top_domains": 1,
+    "urls": [
+     "https://multiples.vc/private-comps/paycor"
+    ]
+   }
   },
   "P56": {
    "parent": "synopsys",
@@ -1707,17 +2252,46 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Ansys",
-    "contracting_entity": "ANSYS, INC.",
-    "contracting_lei": "549300VJV8H15Z5FJ571",
+    "registry_candidate": "ANSYS, INC.",
+    "candidate_lei": "549300VJV8H15Z5FJ571",
     "direct_parent": null,
-    "ultimate_accounting_parent": "synopsys",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys",
+     "status": "verified",
+     "quote": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+     "year": 2025
+    },
+    {
+     "type": "registry",
+     "as_of": "2023-10-25",
+     "status": "LAPSED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2023-10-25",
+    "status": "LAPSED",
+    "entity": "ANSYS, INC.",
+    "lei": "549300VJV8H15Z5FJ571",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P30": {
    "parent": "ibm",
@@ -1727,35 +2301,96 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Apptio",
-    "contracting_entity": "Apptio, Inc.",
-    "contracting_lei": "254900GMAWP5ONT0MY51",
+    "registry_candidate": "Apptio, Inc.",
+    "candidate_lei": "254900GMAWP5ONT0MY51",
     "direct_parent": null,
-    "ultimate_accounting_parent": "ibm",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://newsroom.ibm.com/2023-08-10-IBM-Completes-Acquisition-of-Apptio-Inc",
+     "status": "verified",
+     "quote": "10, 2023 /PRNewswire/ -- IBM (NYSE: IBM) today announced it has completed its acquisition of Apptio Inc.",
+     "year": 2023
+    },
+    {
+     "type": "registry",
+     "as_of": "2022-03-14",
+     "status": "LAPSED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2022-03-14",
+    "status": "LAPSED",
+    "entity": "Apptio, Inc.",
+    "lei": "254900GMAWP5ONT0MY51",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P44": {
    "parent": "clearlake",
-   "grade": "verified",
+   "grade": "cited",
    "path": "secondary_evidence_only",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Alteryx",
-    "contracting_entity": "ALTERYX, INC.",
-    "contracting_lei": "549300XWZG0JHL7I0827",
+    "registry_candidate": "ALTERYX, INC.",
+    "candidate_lei": "549300XWZG0JHL7I0827",
     "direct_parent": "Azurite Intermediate Holdings, Inc.",
-    "ultimate_accounting_parent": "clearlake",
-    "sponsor": "clearlake",
-    "status": "resolved",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.prnewswire.com/news-releases/alteryx-enters-into-definitive-agreement-to-be-acquired-by-clearlake-capital-group-and-insight-partners-for-4-4-billion-302017836.html",
+      "https://medium.com/@gib.bassett/alteryx-after-private-equity-customers-shouldnt-panic-but-they-shouldn-t-be-passive-18744cbfef67"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NO_LEI",
+    "entity": "ALTERYX, INC.",
+    "lei": "549300XWZG0JHL7I0827",
+    "direct_parent": "Azurite Intermediate Holdings, Inc."
+   },
+   "web": {
+    "top": "clearlake",
+    "top_domains": 2,
+    "urls": [
+     "https://www.prnewswire.com/news-releases/alteryx-enters-into-definitive-agreement-to-be-acquired-by-clearlake-capital-group-and-insight-partners-for-4-4-billion-302017836.html",
+     "https://medium.com/@gib.bassett/alteryx-after-private-equity-customers-shouldnt-panic-but-they-shouldn-t-be-passive-18744cbfef67"
+    ]
+   }
   },
   "P45": {
    "parent": "thoma",
@@ -1765,17 +2400,55 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Anaplan",
-    "contracting_entity": "ANAPLAN, INC.",
-    "contracting_lei": "98450078EF7F6877CC50",
+    "registry_candidate": "ANAPLAN, INC.",
+    "candidate_lei": "98450078EF7F6877CC50",
     "direct_parent": null,
-    "ultimate_accounting_parent": "thoma",
+    "ultimate_accounting_parent": null,
     "sponsor": "thoma",
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan",
+     "status": "verified",
+     "quote": "Thoma Bravo Completes Acquisition of Anaplan",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-03-03",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.polaris7.io/who-owns/anaplan-com"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-03-03",
+    "status": "ISSUED",
+    "entity": "ANAPLAN, INC.",
+    "lei": "98450078EF7F6877CC50",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "thoma",
+    "top_domains": 1,
+    "urls": [
+     "https://www.polaris7.io/who-owns/anaplan-com"
+    ]
+   }
   },
   "P46": {
    "parent": "hellman",
@@ -1785,73 +2458,209 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Zendesk",
-    "contracting_entity": "ZENDESK, INC.",
-    "contracting_lei": "549300SLI6BN94BKKO36",
+    "registry_candidate": "ZENDESK, INC.",
+    "candidate_lei": "549300SLI6BN94BKKO36",
     "direct_parent": null,
-    "ultimate_accounting_parent": "hellman",
+    "ultimate_accounting_parent": null,
     "sponsor": "hellman",
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/",
+     "status": "verified",
+     "quote": "Consortium led by Hellman & Friedman and Permira completes acquisition of Zendesk",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-11-19",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.sec.gov/Archives/edgar/data/1463172/000114036122042681/brhc10044488_8k.htm"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-11-19",
+    "status": "ISSUED",
+    "entity": "ZENDESK, INC.",
+    "lei": "549300SLI6BN94BKKO36",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "permira",
+    "top_domains": 1,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1463172/000114036122042681/brhc10044488_8k.htm"
+    ]
+   }
   },
   "P47": {
    "parent": "blackstone",
-   "grade": "verified",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Smartsheet",
-    "contracting_entity": "SMARTSHEET INC.",
-    "contracting_lei": "549300N9WF42OK9VL589",
+    "registry_candidate": "SMARTSHEET INC.",
+    "candidate_lei": "549300N9WF42OK9VL589",
     "direct_parent": null,
-    "ultimate_accounting_parent": "blackstone",
-    "sponsor": "blackstone",
-    "status": "resolved",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.smartsheet.com/vista-equity-partners?srsltid=AY6E961n4mxKcKGnXPwMCEQY-KbWsGPsIGzjdSquNpcqsKJnjx4t4qnN"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NO_LEI",
+    "entity": "SMARTSHEET INC.",
+    "lei": "549300N9WF42OK9VL589",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "blackstone",
+    "top_domains": 1,
+    "urls": [
+     "https://www.smartsheet.com/vista-equity-partners?srsltid=AY6E961n4mxKcKGnXPwMCEQY-KbWsGPsIGzjdSquNpcqsKJnjx4t4qnN"
+    ]
+   }
   },
   "P48": {
    "parent": "turn",
-   "grade": "verified",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "SolarWinds",
-    "contracting_entity": "SOLARWINDS WORLDWIDE, LLC",
-    "contracting_lei": "54930030N5MKQ6DN3F48",
+    "registry_candidate": "SOLARWINDS WORLDWIDE, LLC",
+    "candidate_lei": "54930030N5MKQ6DN3F48",
     "direct_parent": null,
-    "ultimate_accounting_parent": "turn",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://mergr.com/company/solarwinds/ownership"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NO_LEI",
+    "entity": "SOLARWINDS WORLDWIDE, LLC",
+    "lei": "54930030N5MKQ6DN3F48",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "turn",
+    "top_domains": 1,
+    "urls": [
+     "https://mergr.com/company/solarwinds/ownership"
+    ]
+   }
   },
   "P49": {
    "parent": "blackstone",
-   "grade": "verified",
+   "grade": "cited",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Medallia",
-    "contracting_entity": "MEDALLIA, INC.",
-    "contracting_lei": "5493009P6W6C5BK60J60",
+    "registry_candidate": "MEDALLIA, INC.",
+    "candidate_lei": "5493009P6W6C5BK60J60",
     "direct_parent": null,
-    "ultimate_accounting_parent": "blackstone",
-    "sponsor": "blackstone",
-    "status": "resolved",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-03-05",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://privateequitymap.com/company/thoma-medallia"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-03-05",
+    "status": "ISSUED",
+    "entity": "MEDALLIA, INC.",
+    "lei": "5493009P6W6C5BK60J60",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "thoma",
+    "top_domains": 1,
+    "urls": [
+     "https://privateequitymap.com/company/thoma-medallia"
+    ]
+   }
   },
   "P50": {
    "parent": "blackstone",
@@ -1861,15 +2670,45 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Cvent",
-    "contracting_entity": "CVENT, INC.",
-    "contracting_lei": "254900Y2QZZH9TWNE619",
+    "registry_candidate": "CVENT, INC.",
+    "candidate_lei": "254900Y2QZZH9TWNE619",
     "direct_parent": null,
-    "ultimate_accounting_parent": "blackstone",
+    "ultimate_accounting_parent": null,
     "sponsor": "blackstone",
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent",
+     "status": "verified",
+     "quote": "Blackstone Completes Acquisition of Cvent",
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.thewarmchannel.com/guides/cvent-acquisitions-event-teams/"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NO_LEI",
+    "entity": "CVENT, INC.",
+    "lei": "254900Y2QZZH9TWNE619",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "blackstone",
+    "top_domains": 1,
+    "urls": [
+     "https://www.thewarmchannel.com/guides/cvent-acquisitions-event-teams/"
+    ]
+   }
   },
   "P51": {
    "parent": "francisco",
@@ -1879,17 +2718,55 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Sumo Logic",
-    "contracting_entity": "SUMO LOGIC, INC.",
-    "contracting_lei": "549300L85NQSIULERR88",
+    "registry_candidate": "SUMO LOGIC, INC.",
+    "candidate_lei": "549300L85NQSIULERR88",
     "direct_parent": null,
-    "ultimate_accounting_parent": "francisco",
+    "ultimate_accounting_parent": null,
     "sponsor": "francisco",
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic/",
+     "status": "verified",
+     "quote": "Pursuant to the terms of the definitive agreement announced on February 9, 2023, Francisco Partners has acquired all outstanding shares of Sumo Logic common stock for $12.05 per share in cash, valuing the company at an aggregate equity valuation of approximately $1.7 billion.",
+     "year": 2023
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-07-03",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://privateequitymap.com/company/francisco-sumo-logic"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-07-03",
+    "status": "ISSUED",
+    "entity": "SUMO LOGIC, INC.",
+    "lei": "549300L85NQSIULERR88",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "francisco",
+    "top_domains": 1,
+    "urls": [
+     "https://privateequitymap.com/company/francisco-sumo-logic"
+    ]
+   }
   },
   "P52": {
    "parent": "thoma",
@@ -1899,17 +2776,58 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Everbridge",
-    "contracting_entity": "EVERBRIDGE, INC.",
-    "contracting_lei": "549300WCY0UMR64ATW81",
+    "registry_candidate": "EVERBRIDGE, INC.",
+    "candidate_lei": "549300WCY0UMR64ATW81",
     "direct_parent": null,
-    "ultimate_accounting_parent": "thoma",
+    "ultimate_accounting_parent": null,
     "sponsor": "thoma",
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/",
+     "status": "verified",
+     "quote": "& MIAMI \u2013 July 2, 2024\u2013 Thoma Bravo, a leading software investment firm, today announced the completion of its acquisition of Everbridge, Inc.",
+     "year": 2024
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-04-08",
+     "status": "ISSUED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.everbridge.com/newsroom/article/everbridge-enters-into-definitive-agreement-to-be-acquired-by-thoma-bravo-for-1-5-billion/",
+      "https://mergr.com/company/everbridge/ownership"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2026-04-08",
+    "status": "ISSUED",
+    "entity": "EVERBRIDGE, INC.",
+    "lei": "549300WCY0UMR64ATW81",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "thoma",
+    "top_domains": 3,
+    "urls": [
+     "https://www.everbridge.com/newsroom/article/everbridge-enters-into-definitive-agreement-to-be-acquired-by-thoma-bravo-for-1-5-billion/",
+     "https://mergr.com/company/everbridge/ownership",
+     "https://privateequitymap.com/company/thoma-everbridge"
+    ]
+   }
   },
   "P53": {
    "parent": "thoma",
@@ -1919,107 +2837,290 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Dayforce",
-    "contracting_entity": "DAYFORCE, INC.",
-    "contracting_lei": "549300T64GVCHFJ8L449",
+    "registry_candidate": "DAYFORCE, INC.",
+    "candidate_lei": "549300T64GVCHFJ8L449",
     "direct_parent": null,
-    "ultimate_accounting_parent": "thoma",
+    "ultimate_accounting_parent": null,
     "sponsor": "thoma",
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.dayforce.com/who-we-are/newsroom/thoma-bravo-completes-acquisition-of-dayforce",
+     "status": "verified",
+     "quote": "Thoma Bravo Completes Acquisition of Dayforce",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-04-29",
+     "status": "ISSUED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.thecompanycheck.com/company/b/dayforce/67k2x22vwrnk6n36h"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2026-04-29",
+    "status": "ISSUED",
+    "entity": "DAYFORCE, INC.",
+    "lei": "549300T64GVCHFJ8L449",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "thoma",
+    "top_domains": 1,
+    "urls": [
+     "https://www.thecompanycheck.com/company/b/dayforce/67k2x22vwrnk6n36h"
+    ]
+   }
   },
   "P60": {
    "parent": "figma",
    "grade": "independent_listed",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Figma",
-    "contracting_entity": "FIGMA, INC.",
-    "contracting_lei": "254900273Q0J4Z65HU28",
+    "registry_candidate": "FIGMA, INC.",
+    "candidate_lei": "254900273Q0J4Z65HU28",
     "direct_parent": null,
-    "ultimate_accounting_parent": "figma",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+     "status": "listed",
+     "quote": "We have adopted insider trading policies and procedures governing the purchase, sale, and other dispositions of our securities by directors, officers, employees, and Figma itself that are designed to promote compliance with insider trading laws, rules, and regulations, and applicable NYSE listing standards, as well as procedures designed to further the foregoing purposes.",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-12-18",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-12-18",
+    "status": "ISSUED",
+    "entity": "FIGMA, INC.",
+    "lei": "254900273Q0J4Z65HU28",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P61": {
    "parent": "docusign",
    "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "DocuSign",
-    "contracting_entity": "DOCUSIGN, INC.",
-    "contracting_lei": "549300Q7PVDWRZ39JG09",
+    "registry_candidate": "DOCUSIGN, INC.",
+    "candidate_lei": "549300Q7PVDWRZ39JG09",
     "direct_parent": null,
-    "ultimate_accounting_parent": "docusign",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-12-08",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-12-08",
+    "status": "ISSUED",
+    "entity": "DOCUSIGN, INC.",
+    "lei": "549300Q7PVDWRZ39JG09",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P62": {
    "parent": "adobe",
    "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Adobe",
-    "contracting_entity": "ADOBE INC.",
-    "contracting_lei": "FU4LY2G4933NH2E1CP29",
+    "registry_candidate": "ADOBE INC.",
+    "candidate_lei": "FU4LY2G4933NH2E1CP29",
     "direct_parent": null,
-    "ultimate_accounting_parent": "adobe",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-06-16",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-06-16",
+    "status": "ISSUED",
+    "entity": "ADOBE INC.",
+    "lei": "FU4LY2G4933NH2E1CP29",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P63": {
    "parent": "plaid",
    "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Plaid",
-    "contracting_entity": "PLAID INC.",
-    "contracting_lei": "98450079AA92C0CDB189",
+    "registry_candidate": "PLAID INC.",
+    "candidate_lei": "98450079AA92C0CDB189",
     "direct_parent": null,
-    "ultimate_accounting_parent": "plaid",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://plaid.com/company/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-09-03",
+     "status": "ISSUED",
+     "says": "no parent (NATURAL_PERSONS)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2026-09-03",
+    "status": "ISSUED",
+    "entity": "PLAID INC.",
+    "lei": "98450079AA92C0CDB189",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P64": {
    "parent": "atlassian",
    "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Atlassian",
-    "contracting_entity": "ATLASSIAN CORPORATION",
-    "contracting_lei": "549300V7ZY5P02D2MY38",
+    "registry_candidate": "ATLASSIAN CORPORATION",
+    "candidate_lei": "549300V7ZY5P02D2MY38",
     "direct_parent": null,
-    "ultimate_accounting_parent": "atlassian",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/edgar/browse/?CIK=0001650372",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-01-27",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-01-27",
+    "status": "ISSUED",
+    "entity": "ATLASSIAN CORPORATION",
+    "lei": "549300V7ZY5P02D2MY38",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   }
  },
  "esc_c": [
@@ -2092,5 +3193,21 @@
   "P62",
   "P63",
   "P64"
- ]
+ ],
+ "date": "2026-12-21",
+ "recomputed_from_cache": true,
+ "code_sha": "",
+ "billed": {
+  "agent_runs": 0,
+  "api_calls": 0
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 72,
+   "standard": 0
+  },
+  "extract_calls": 31,
+  "agent_runs": {},
+  "cache_hits": 103
+ }
 }

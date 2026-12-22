@@ -2,13 +2,17 @@
 a request cache for replay, and a usage meter. Standard library only."""
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
+import math
 import os
+import tempfile
 import threading
 import time
 import urllib.error
 import urllib.request
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 BASE = "https://api.nimbleway.com"
@@ -30,18 +34,20 @@ class BudgetExceeded(Exception):
 
 
 class Budget:
-    """Caps on BILLED calls (cache hits are free). Checked before every live call, so a
-    bug or a runaway loop cannot burn the monthly allowance."""
+    """Reserve one unit per potentially billable POST, including retries.
+    The legacy billed counter is an upper bound, not a provider invoice."""
 
     def __init__(self, agent_runs=None, api_calls=None):
         self.limits = {"agent_runs": agent_runs, "api_calls": api_calls}
         self.billed = {"agent_runs": 0, "api_calls": 0}
+        self._lock = threading.Lock()
 
     def charge(self, kind, n=1):
-        lim = self.limits[kind]
-        if lim is not None and self.billed[kind] + n > lim:
-            raise BudgetExceeded(f"{kind} budget {lim} would be exceeded ({self.billed[kind]} already billed)")
-        self.billed[kind] += n
+        with self._lock:
+            lim = self.limits[kind]
+            if lim is not None and self.billed[kind] + n > lim:
+                raise BudgetExceeded(f"{kind} budget {lim} would be exceeded ({self.billed[kind]} already reserved)")
+            self.billed[kind] += n
 
 
 class Usage:
@@ -73,6 +79,21 @@ class Limiter:
             self.last = time.monotonic()
 
 
+def _retry_delay(headers, attempt):
+    value = next((v for k, v in headers.items() if k.lower() == "retry-after"), None)
+    if value is not None:
+        try:
+            seconds = float(value)
+            if math.isfinite(seconds) and seconds >= 0:
+                return seconds
+        except (TypeError, ValueError):
+            try:
+                return max(0, parsedate_to_datetime(value).timestamp() - time.time())
+            except (TypeError, ValueError, OverflowError):
+                pass
+    return 2 ** attempt
+
+
 class Nimble:
     def __init__(self, api_key=None, cache_dir="runs/cache", replay=False, transport=None,
                  sleep=time.sleep, budget=None):
@@ -84,6 +105,14 @@ class Nimble:
         self.limiter = Limiter()
         self.sleep = sleep
         self.usage = Usage()
+        self._exhausted = threading.Event()
+        self._max_age_s = None
+
+    def with_cache_age(self, max_age_s):
+        """Scope freshness to one run while sharing its budget, limiter and usage."""
+        client = copy.copy(self)
+        client._max_age_s = max_age_s
+        return client
 
     # ---- transport -------------------------------------------------
     def _http(self, method, path, body):
@@ -99,19 +128,24 @@ class Nimble:
             return 599, {}, f"network error: {e}"  # treated like a 5xx: retried with backoff, then surfaced
 
     def _call(self, method, path, body=None, retries=4):
-        """Retry 429 (honour Retry-After) and 5xx with backoff; 402 and 4xx fail fast."""
+        """Agent creation is non-idempotent. Only a definite rejection is safe to retry."""
+        creating = method == "POST" and path == "/v2/agents/runs"
         for attempt in range(retries + 1):
             self.limiter.wait()
+            if self._exhausted.is_set():
+                raise AllowanceExhausted(402, "allowance already exhausted")
+            if method == "POST":
+                self.budget.charge("agent_runs" if creating else "api_calls")
             status, headers, text = self.transport(method, path, body)
             if status < 300:
                 return json.loads(text) if text else {}
             if status == 402:
+                self._exhausted.set()
                 raise AllowanceExhausted(status, text)
-            if status == 429 or status >= 500:
+            if status == 429 or (status >= 500 and not creating):
                 if attempt == retries:
                     break
-                delay = float(headers.get("Retry-After", 0) or 0) or 2 ** attempt
-                self.sleep(delay)
+                self.sleep(_retry_delay(headers, attempt))
                 continue
             raise NimbleError(status, text)
         raise NimbleError(status, text)
@@ -123,15 +157,22 @@ class Nimble:
 
     def _cached(self, kind, payload, fn):
         path = self.cache_dir / f"{kind}-{self._key(kind, payload)}.json"
-        if path.exists():
+        if path.exists() and (self.replay or self._max_age_s is None or
+                              time.time() - path.stat().st_mtime < self._max_age_s):
             self.usage.cache_hits += 1
             return json.loads(path.read_text())
         if self.replay:
             raise FileNotFoundError(f"replay mode and no cached {kind} for {payload}")
-        self.budget.charge("agent_runs" if kind == "agent" else "api_calls")
         out = fn()
         self.cache_dir.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(out, indent=1, sort_keys=True))
+        # Readers should only see complete responses, including after an interrupted refresh.
+        with tempfile.NamedTemporaryFile(mode="w", dir=self.cache_dir, delete=False) as tmp:
+            try:
+                json.dump(out, tmp, indent=1, sort_keys=True)
+                tmp.close()
+                os.replace(tmp.name, path)
+            finally:
+                Path(tmp.name).unlink(missing_ok=True)
         return out
 
     # ---- Search ----------------------------------------------------
@@ -145,7 +186,7 @@ class Nimble:
             return out
 
         out = self._cached("search", payload, go)
-        self.usage.search_calls[depth] += 1  # counted per logical call, billed once when first made
+        self.usage.search_calls[depth] += 1  # logical calls, including cache hits
         return out
 
     # ---- Extract (used to re-open a cited page and check what it says) ----
@@ -157,7 +198,11 @@ class Nimble:
 
         try:
             out = self._cached("extract", payload, go)
+        except AllowanceExhausted:
+            raise
         except NimbleError as e:  # a page that cannot be read is a result, not a crash
+            if e.status == 429 or e.status >= 500:
+                raise
             out = {"status": "error", "error": str(e)[:200], "data": {}}
         self.usage.extract_calls += 1
         return out

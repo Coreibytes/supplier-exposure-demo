@@ -10,10 +10,15 @@ def validate_row(row):
     """Return a list of problems with one agent row (empty list = valid)."""
     if not isinstance(row, dict):
         return ["row is not an object"]
-    bad = [f"missing or wrong type: {k}" for k, t in REQUIRED.items() if not isinstance(row.get(k), t) or not row.get(k)]
-    if row.get("relationship") not in RELATIONSHIPS:
-        bad.append(f"relationship {row.get('relationship')!r} not in schema")
-    elif row["relationship"] != "cannot_verify" and not row.get("ultimate_parent"):
+    bad = [f"missing or wrong type: {k}" for k, t in REQUIRED.items()
+           if not isinstance(row.get(k), t) or not row[k].strip()]
+    for field, typ in (("ultimate_parent", str), ("source_url", str), ("ownership_since_year", int)):
+        if row.get(field) is not None and type(row[field]) is not typ:
+            bad.append(f"wrong type: {field}")
+    rel = row.get("relationship")
+    if not isinstance(rel, str) or rel not in RELATIONSHIPS:
+        bad.append(f"relationship {rel!r} not in schema")
+    elif rel != "cannot_verify" and not str(row.get("ultimate_parent") or "").strip():
         bad.append("relationship claims an answer but ultimate_parent is empty")
     return bad
 
@@ -22,6 +27,8 @@ def validate_rows(rows, expected_ids):
     """Split agent output into rows safe to use and rows held back.
     Held back: schema violations, vendors we did not ask about, and duplicates. An identical
     duplicate is dropped; conflicting duplicates are both quarantined for a person."""
+    if not isinstance(rows, list):
+        return {}, [{"row": rows, "why": "agent output is not an array"}]
     clean, quarantined, seen = {}, [], {}
     for row in rows:
         problems = validate_row(row)
@@ -30,12 +37,14 @@ def validate_rows(rows, expected_ids):
             quarantined.append({"row": row, "why": "; ".join(problems)})
         elif pid not in expected_ids:
             quarantined.append({"row": row, "why": "vendor was not in the request"})
+        elif isinstance(expected_ids, dict) and expected_ids[pid] != row["payee_name"]:
+            quarantined.append({"row": row, "why": "vendor name differs from the request"})
         elif pid in seen:
-            if (seen[pid].get("ultimate_parent"), seen[pid].get("relationship")) == (row.get("ultimate_parent"), row.get("relationship")):
+            if seen[pid] == row:
                 continue  # harmless repeat
-            clean.pop(pid, None)
+            if clean.pop(pid, None) is not None:
+                quarantined.append({"row": seen[pid], "why": "conflicting duplicate response"})
             quarantined.append({"row": row, "why": "conflicting duplicate response"})
-            quarantined.append({"row": seen[pid], "why": "conflicting duplicate response"})
         else:
             seen[pid] = row
             clean[pid] = row

@@ -1,36 +1,24 @@
-# Solution design
+# How the comparison works
 
-```
-ledger.csv ──> payee list ──> Search (lite) ──> evidence rule ──> sufficient? ──yes──> accepted, with URLs
-                                                               └──no──> Web Search Agent (5 vendors per run)
-                                                                          └──> cited answer + relationship
-                                       all answers ──> SQLite/warehouse ownership table ──> group_exposure view ──> BI
-                                       cannot_verify or no source ──> human review queue
-```
+[The benchmark](../src/supplier_exposure/bench.py) runs four policies on the same vendors. For a fair comparison, the harness obtains agent answers for every vendor and reuses those rows. An escalation count describes whom a policy would send for research. The demo estimates costs using [assumed unit rates](../src/supplier_exposure/impact.py) and batches of five. Replay incurs no API charges.
 
-## Choosing the Nimble tool
+| Policy | Standard | Strict (`primary_required`) |
+|---|---|---|
+| A · Search | Take the leading parent from search snippets | Same |
+| B · Agent | Use the agent's answer for every vendor | Same |
+| C · Selective | Use search if two domains agree and no rival appears. Otherwise use B. | Send everyone to B. C skips citation checks. |
+| D · Pipeline | Combine GLEIF, search, agent research and citation checks | Only the `registry` and `verified` grades can pass, subject to review rules |
 
-Following Nimble's own routing guidance: one closed fact goes to Search; a known URL goes to Extract or an Extract Template; synthesis across sources goes to a Web Search Agent. Here the cheap first pass is Search with `search_depth: lite`, and the agent (`use_case: enrichment`, `effort: high`, array output schema, five rows per run) handles only vendors where the search evidence is thin.
+## How D decides
 
-## Evidence rule (the part to challenge)
+1. Look up a candidate registry entity by name and collect search snippets. A registry parent usually passes unless at least two domains favor a different group. A registry exception sends the record to research. A noncurrent parent registration requires review.
+2. With no registry signal, standard mode accepts an uncontested answer from two domains unless the name looks generic. Strict mode sends web-only cases to research. Separate domains can repeat the same reporting.
+3. Validate the agent's batch against requested IDs, names and field types. Quarantine conflicting duplicates. For generic names without a registry parent, the agent's proposed owner must also match the leading web result.
+4. Inspect the cited page with Nimble Extract or its cached response. A pattern match for the two names and direction of ownership earns the internal grade `verified` when a URL and quote are present. The checker filters some planned and disputed deals. It can miss paraphrases or accept an outdated transaction and cannot authenticate the publisher.
+5. Hold unsupported or contradictory claims for review. In standard mode `corroborated` can reflect agreement between sources, and `rename_signal` handles a change of name. A registry exception plus an agent's independent classification can produce `independent_as_reported` or `independent_listed`. Even a stock listing cannot establish the absence of a controlling parent.
 
-Accept a search answer only when at least two independent domains name the same parent and no rival parent has two. Everything else escalates. It is deliberately conservative: on the 20-vendor pilot it escalated 10 vendors. Under the strict scorer, plain search misses 5 vendors (Amazon Web Services, Segment, Qualtrics, Twilio, Datadog), all inside those 10, so 5 of the escalations were unnecessary. A customer can trade review cost for risk by changing `min_domains` in `extract.sufficient`.
+## What the output represents
 
-## API behaviour the client handles (`src/supplier_exposure/client.py`)
+Search, aliases and scoring depend on the first meaningful name token in several places. Similar names can collide. GLEIF's entity and LEI are candidates until someone checks a legal identifier. The reported direct parent, ultimate accounting parent and possible sponsor are separate fields. Sponsor detection uses a small name list. Review status takes precedence over any candidate owner.
 
-- Bearer auth from `NIMBLE_API_KEY`.
-- Own limiter below Nimble's documented 10 QPS Search limit.
-- `429`: wait `Retry-After`, then backoff. `5xx`: backoff. Other `4xx`: fail with the body.
-- `402`: monthly allowance spent; fail fast, never retry (free plan: 5,000 calls and 30 agent runs a month).
-- Agent runs: create, poll while `is_active`, fetch result, treat `completed` as finished, not correct (rows returned are checked against rows sent).
-- Every response is cached on disk so a run replays without a key (`--replay`) and re-runs are free.
-
-## Data model
-
-Legal payees are never merged. Ownership is a separate table joined only in the reporting layer (`sql/exposure.sql`), so grouping cannot change who gets paid.
-
-## Decisions I would take to a customer
-
-- Where does the ownership table live, and who may override a row?
-- How often to re-verify (acquisitions change answers; Informatica, Juniper and HashiCorp all closed in 2025).
-- What the review queue looks like for procurement, not for engineers.
+[The pipeline](../src/supplier_exposure/pipeline.py) saves local decisions in SQLite. The site reads the benchmark JSON files. The separate [warehouse example](../sql/exposure.sql) uses the older A–C outputs. A customer deployment would need a reviewed export that applies overrides, reconciles totals and keeps payment instructions untouched.

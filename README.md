@@ -1,27 +1,45 @@
-# Supplier exposure: who are we actually paying?
+# Which supplier groups cross the renewal threshold?
 
-Portfolio demo. A fictional company pays 20 real vendors (240 synthetic invoices, $11.13M). Several vendors share a parent, so exposure to one owner is larger than any invoice list shows. The code finds each vendor's owner with the Nimble API and public registry data, grades how well each claim is proven, and shows when deeper research changes a spend decision.
+A fictional buyer spends **$11.13 million** across 20 real vendor names and 240 synthetic invoices. Amazon Web Services alone accounts for 11.7%. Add Whole Foods Market and Twitch Interactive and the Amazon group reaches **$1.82 million, or 16.4%**. At a 15% review threshold, plain search misses the group. The other three approaches flag it.
 
-**Not a production system.** See `docs/governance.md` for what is built and what is design only.
+Open the [interactive demo](https://coreibytes.github.io/supplier-exposure-demo/) and change the threshold. The demo uses recorded Nimble and GLEIF responses. All six current benchmark files were rescored offline. Treat them as a portfolio exercise with historical evidence.
 
-## What the data says
-- At a 15% concentration limit, the Amazon group is flagged by the research agent, the selective approach and the production pipeline, but **not** by plain search: it cannot tie Amazon Web Services (11.7% of spend on its own) to Amazon. Move the slider in the Decision lab to see where each approach goes wrong.
-- On a 60-vendor benchmark (36 development, 24 held out, answer key locked before the holdout ran), the research agent was the most accurate on vendors with a clear owner ("correct" means the right answer, not a proven one: the Engineering console shows how much spend has primary evidence). On the first blind holdout every approach, including this pipeline, named a parent for most deliberately generic vendor names. General rules were added afterwards (renames are not parents, contradictions force the agent, generic names need two channels to agree, unconfirmed citations are held for review). With them the production pipeline makes no wrong or unsupported claim on any of the 60 vendors, but holds 11 resolvable vendors for a person. They were tuned after seeing the holdout, so it is no longer blind and a fresh one is needed.
-- Whether selective research saves money depends on the evidence you accept. Requiring primary sources raises the cost; the pipeline is rerun under both policies, not modelled.
+## What the extra checks cost
 
-All numbers come from `runs/bench_*.json` and `runs/scenarios.json` via `scripts/build_site_data.py`; none are typed by hand.
+The separate 60-vendor benchmark contains 53 answerable records and seven that lack enough information. Research on every vendor matched all 53 expected answers and made six unsupported claims. Under its standard rule the pipeline matched 33, held the other 20 answerable records and abstained on all seven ambiguous ones. That leaves **27 of 60 for a person**. The rules changed after the holdout was inspected, so these results need a new blind test.
 
-## Run it
+| Pipeline run | Vendors | Sent to agent | Matched key | Held for review | Exposure error |
+|---|---:|---:|---:|---:|---:|
+| Pilot, standard | 20 | 12 | 19 | 1 | $390,000 |
+| Pilot, strict | 20 | 13 | 16 | 4 | $2,940,000 |
+| Development, standard | 36 | 27 | 25 | 11 | $5,870,000 |
+| Development, strict | 36 | 31 | 19 | 17 | $8,210,000 |
+| Holdout, standard | 24 | 20 | 8 | 16 | $5,300,000 |
+| Holdout, strict | 24 | 24 | 2 | 22 | $7,980,000 |
+
+Strict mode (`primary_required`) limits pipeline acceptance to a registry parent or a matching relationship quote, subject to review rules. A quote can be stale or come from a secondary source. Exposure error measures the difference between group totals, including unassigned spend. The dollar values represent allocation differences. See [scoring and caveats](docs/adjudication.md).
+
+Read the [pre-merge review](docs/release_review.md) for first-pass outcomes on unseen examples, separate from regression tests.
+
+## Reproduce the results
+
+From the repository root, use Python 3.10+ and a POSIX shell. Installing the development dependencies may need network access. The checks run offline without credentials.
+
+```sh
+python -m pip install -e ".[dev]"
+python -m pytest -q
+python -m supplier_exposure.scenarios
+for split in pilot dev holdout; do
+  python scripts/run_bench.py "$split" --replay
+  python scripts/run_bench.py "$split" primary_required --replay
+done
+python scripts/build_site_data.py
 ```
-pip install -e .[dev]    # standard library only at runtime
-python -m pytest         # offline: no network, no key
-python -m supplier_exposure.scenarios      # nine failure scenarios, offline
-PYTHONPATH=src python scripts/run_bench.py dev|holdout|pilot [primary_required]   # needs NIMBLE_API_KEY in .env
-PYTHONPATH=src python scripts/build_site_data.py && open site/index.html
-```
-Modes: replay (cached responses only, free), fresh (live APIs, guarded by a spend budget), demo (the static page).
 
-## Layout
-`src/supplier_exposure/`: `client.py` (retry, rate limit, spend guard), `registry.py` (GLEIF), `evidence.py` (re-open cited pages with Extract), `decision.py` (routing, grades, ownership roles), `ledger.py` (resume, review queue, overrides and rollback, hash-chained audit), `recovery.py` (schema validation, drift alerts), `bench.py` (scoring), `scenarios.py`. `docs/`: discovery guide, 12-week plan, governance, runbook, adjudication notes.
+Replay checks saved outputs without writing them. The scenario and site commands regenerate `runs/scenarios.json` and `site/data.js`. Running the benchmark without an offline flag can incur charges. See the [runbook](docs/runbook.md) before doing that.
 
-Vendor data is fictional. Results reflect the sources Nimble and GLEIF returned on the dates in the result files.
+## Explore the project
+
+- [Routing and evidence checks](docs/solution_architecture.md) and [data controls](docs/governance.md)
+- [Discovery guide](docs/discovery_guide.md), [first-call worksheet](docs/discovery_worksheet.md) and [proposed 12-week pilot](docs/engagement_plan.md)
+- [Pilot decisions and citations](runs/bench_pilot.json), [development results](runs/bench_dev.json), [holdout results](runs/bench_holdout.json) and [original holdout](runs/bench_holdout_blind_v1.json)

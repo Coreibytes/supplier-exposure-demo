@@ -72,12 +72,15 @@ def direct_parent_name(record):
 _LOCK = threading.Lock()
 
 
-def lookup(name, replay=False):
+def lookup(name, replay=False, max_age_s=None):
     """Cached on disk so a run can be replayed without network access."""
     with _LOCK:
         cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    if name in cache and (name in cache and "direct_parent" in cache[name] or not cache[name].get("entity")):
-        return cache[name]
+    entry = cache.get(name)
+    if entry and ("direct_parent" in entry or not entry.get("entity")):
+        # Legacy snapshots only have a date. Treat them as stale when a TTL is requested.
+        if replay or max_age_s is None or time.time() - entry.get("looked_up_at", 0) < max_age_s:
+            return entry
     if replay:
         raise FileNotFoundError(f"replay mode and no cached registry lookup for {name}")
     rec = find_entity(name)
@@ -85,6 +88,7 @@ def lookup(name, replay=False):
     if rec:
         out["direct_parent"] = direct_parent_name(rec)
     out["looked_up"] = time.strftime("%Y-%m-%d")
+    out["looked_up_at"] = time.time()
     with _LOCK:
         cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
         cache[name] = out

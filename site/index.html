@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Supplier exposure: who are we actually paying?</title>
+<title>Supplier exposure review</title>
 <style>
 :root{--ink:#14202b;--mut:#5b6b78;--line:#d9e0e6;--bg:#f6f8fa;--acc:#0b5cab;--ok:#1a7f4b;--bad:#b3261e;--warn:#9a6700}
 *{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
@@ -9,7 +9,7 @@ h1{font-size:19px;margin:0 0 2px}h2{font-size:17px;margin:22px 0 8px}h3{font-siz
 .sub{color:var(--mut);font-size:13px}
 nav{display:flex;gap:4px;padding:0 12px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}
 nav button{border:0;background:none;padding:11px 12px;font:inherit;color:var(--mut);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-nav button[aria-selected=true]{color:var(--acc);border-color:var(--acc);font-weight:600}
+nav button[aria-pressed=true]{color:var(--acc);border-color:var(--acc);font-weight:600}
 main{max-width:1020px;margin:0 auto;padding:12px 14px 60px}
 .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0}
 .big{font-size:20px;font-weight:650;line-height:1.3}
@@ -25,10 +25,30 @@ th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertic
 label{display:block;font-size:13px;color:var(--mut);margin:8px 0 2px}input[type=range]{width:100%}select,input[type=number]{font:inherit;padding:5px;max-width:100%}
 details summary{cursor:pointer}.hide{display:none}
 @media(max-width:600px){main{padding:8px}.big{font-size:18px}}
+header,nav{padding-inline:max(16px,calc((100% - 992px)/2))}
+header{padding-block:22px 16px}h1{font-size:clamp(20px,3.5vw,26px);letter-spacing:-.5px}
+.card{padding:18px;border-radius:12px}.card h3:first-child{margin-top:0}
+a{color:#075aa3}p{margin:.65em 0}.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:center;border-top:4px solid #086958}
+h2.big{font-size:clamp(22px,3vw,30px);margin:6px 0 10px;letter-spacing:-.6px;line-height:1.22}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;color:#086958;font-weight:750}
+.cta{display:inline-block;padding:9px 13px;background:#075f52;color:white;font-weight:600;border-radius:7px;text-decoration:none;margin:8px 15px 4px 0}
+.barline{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-top:12px}
+.bar{background:#eef2f5;height:12px;border-radius:3px;margin-top:5px;position:relative}
+.bar i{display:block;height:100%;background:#778da3;border-radius:3px}
+.bar:after{content:'';position:absolute;left:75%;top:-3px;bottom:-3px;border-left:2px solid #ad6300}
+.bar.current i{background:#087262}.trail{max-width:580px;line-height:1.5;overflow-wrap:anywhere}
+.trail p{font-size:13px}blockquote{margin:10px 0;border-left:3px solid #87b5ab;padding-left:12px}
+summary{color:#075aa3}summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #c77300}
+label input[type=number]{display:block;width:100%}select{font-size:14px}
+details.record{padding:12px 0;border-top:1px solid var(--line)}.record summary{font-weight:600}.record summary .b{margin-left:5px;font-weight:500}
+.record[open] .trail{margin:8px 0}.record .sub{margin-top:4px}
+@media(max-width:740px){nav{display:grid;grid-template-columns:1fr 1fr;padding-inline:4px;gap:0}
+nav button{padding:9px 2px;font-size:13px;white-space:normal}.hero{grid-template-columns:1fr;gap:5px}.hero a{display:inline-block;font-size:14px}.cta{padding:9px 10px;margin-right:10px}
+.card{padding:14px}header{padding:14px}.record summary .b{margin:3px 0}}
 </style></head><body>
-<header><h1>Supplier exposure: who are we actually paying?</h1>
-<div class="sub">Portfolio demo. A fictional company, 20 real vendors with synthetic invoices (240 invoices, one 12-month window), and live Nimble API results. Not a production system.</div></header>
-<nav role="tablist" id="tabs"></nav>
+<header><h1>Supplier exposure review</h1>
+<div class="sub">Fictional procurement pilot · 20 real vendors · synthetic invoices · recorded Nimble API responses</div></header>
+<nav aria-label="Dashboard sections" id="tabs"></nav>
 <main id="main"></main>
 <script src="data.js"></script>
 <script>
@@ -37,78 +57,104 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const money=n=>"$"+(n>=1e6?(n/1e6).toFixed(2)+"M":n>=1e3?Math.round(n/1e3)+"K":Math.round(n));
 const pct=x=>(x*100).toFixed(1)+"%";
 const TOTAL=D.meta.pilot_total, P=D.pilot;
-const POL={A:"Basic search",B:"Research agent for every vendor",C:"Selective (search, agent only when unsure)",D:"Production pipeline (registry, search, agent, re-check page)"};
+const POL={A:"Search + name parser",B:"Agent for every vendor",C:"Search + selective agent",D:"Registry + search + selective agent + citation check"};
 const cap=x=>x.length<=3?x.toUpperCase():x.charAt(0).toUpperCase()+x.slice(1);
-const gname=g=>g.startsWith("own:")?cap(g.slice(4))+" (unattributed)":cap(g);
-function groups(key){const m={};P.forEach(v=>{const g=key(v);m[g]=(m[g]||0)+v.spend});return m}
+const gname=g=>g.startsWith("own:")?(P.find(v=>v.id===g.slice(4))?.name||g.slice(4))+" (unassigned)":({silverlake:"Silver Lake",salesforce:"Salesforce",datadog:"Datadog"}[g]||cap(g));
+function groups(key){const m=Object.create(null);P.forEach(v=>{const g=key(v);m[g]=(m[g]||0)+v.spend});return m}
 const truthG=groups(v=>v.truth);
 function flagged(g,lim){return Object.keys(g).filter(k=>g[k]/TOTAL>=lim)}
 function wrongSpend(key){const t=truthG,p=groups(key);let s=0;new Set([...Object.keys(t),...Object.keys(p)]).forEach(k=>s+=Math.abs((t[k]||0)-(p[k]||0)));return s/2}
 const polKey=p=>v=>v.g[p];
 const tabs=[["ov","Executive overview"],["ev","Evidence explorer"],["lab","Decision lab"],["eng","Engineering console"]];
-function show(id){document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.id===id));
- $("#main").innerHTML="";views[id]();history.replaceState(null,"","#"+id)}
-$("#tabs").innerHTML=tabs.map(t=>`<button role="tab" data-id="${t[0]}">${t[1]}</button>`).join("");
+function show(id){document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===id));
+ window.scrollTo(0,0);$("#main").innerHTML="";views[id]();history.replaceState(null,"","#"+id)}
+$("#tabs").innerHTML=tabs.map(t=>`<button type="button" data-id="${t[0]}">${t[1]}</button>`).join("");
 $("#tabs").addEventListener("click",e=>{if(e.target.dataset.id)show(e.target.dataset.id)});
 const add=h=>{$("#main").insertAdjacentHTML("beforeend",h)};
-function diffRange(p){const out=[];for(let l=0.01;l<=0.301;l+=0.005){const a=flagged(truthG,l).sort().join(),b=flagged(groups(polKey(p)),l).sort().join();if(a!==b)out.push(+l.toFixed(3))}return out}
+function diffRange(p){const out=[];for(let i=2;i<=60;i++){const l=i/200;const a=flagged(truthG,l).sort().join(),b=flagged(groups(polKey(p)),l).sort().join();if(a!==b)out.push(+l.toFixed(3))}return out}
+const grade=g=>({verified:"Quote matched",registry:"Registry parent",corroborated:"Sources agree",independent_listed:"Listing + registry exception",independent_as_reported:"Reported independent",cited:"Citation inconclusive",unproven:"Unproven",rename_signal:"Name change"}[g]||"No grade");
+function source(url,title){
+ try{const u=new URL(url);if(u.protocol!=="https:"&&u.protocol!=="http:")return "";
+ return `<a target="_blank" rel="noopener noreferrer" href="${esc(u.href)}">${esc(title)} · ${esc(u.hostname)}</a>`}catch{return ""}
+}
+function trail(v){
+ const r=v.roles||{};
+ let body=`<div class="trail">${v.reason?`<p class="note">${esc(v.reason)}</p>`:""}`;
+ for(const e of v.sources||[]){
+  if(e.type==="registry")body+=`<p>${r.candidate_lei?source("https://api.gleif.org/api/v1/lei-records/"+encodeURIComponent(r.candidate_lei),"LEI record"):"Registry"} · ${esc(e.as_of||"Date unavailable")} · ${esc(e.status)}<br>${esc(r.registry_candidate)} → ${esc(e.says)}</p>`;
+  if(e.type==="agent_citation")body+=`<p>${source(e.url,"Agent citation")||"No citation URL"} · ${esc((e.status||"unavailable").replaceAll("_"," "))}</p>${e.quote?`<blockquote>${esc(e.quote)}</blockquote>`:""}`;
+  if(e.type==="web_search")body+=`<p>${e.urls.map(u=>source(u,"Search result")).filter(Boolean).join("<br>")}</p>`;
+ }
+ if(!(v.sources||[]).length)body+="<p>No link was recorded for this result.</p>";
+ return body+`<p class="sub">Direct parent · ${esc(r.direct_parent||"unknown")}<br>Accounting parent · ${esc(r.ultimate_accounting_parent||"unknown")}<br>Sponsor · ${esc(r.sponsor?gname(r.sponsor):"unknown")}${r.independence_note?"<br>"+esc(r.independence_note):""}</p></div>`;
+}
 const views={
 ov(){
- const tg=Object.entries(truthG).sort((a,b)=>b[1]-a[1]);const top=tg[0];
- const dr=diffRange("A"),dd=diffRange("D");
- const ranges=a=>a.length?`${pct(a[0])} to ${pct(a[a.length-1])}`:"none";
- add(`<div class="card"><div class="big">${esc(gname(top[0]))} is ${pct(top[1]/TOTAL)} of spend once its subsidiaries are added up. Largest single vendor line is ${pct(Math.max(...P.map(v=>v.spend))/TOTAL)}.</div>
- <p>The company pays 20 vendors ${money(TOTAL)} a year. Several of them belong to the same parent, so the exposure to one owner is larger than any invoice list shows.</p>
- <p><b>Recommended action:</b> flag every owner group above your concentration limit for a renewal review, and review the vendors the pipeline could not settle. Set your own limit in the Decision lab.</p></div>
- <div class="card"><h3>When did deeper research change the decision?</h3>
- ${(()=>{const L=0.15,tf=flagged(truthG,L).sort().join(),by=p=>flagged(groups(polKey(p)),L).sort().join();
-  const diff=["A","B","C","D"].filter(p=>by(p)!==tf);
-  const fl=p=>flagged(groups(polKey(p)),L).map(gname).join(", ")||"nobody";
-  const miss=P.filter(v=>v.verdict.A!=="correct"&&v.g.A!==v.truth).sort((x,y)=>y.spend-x.spend)[0];
-  return diff.length?`<p>At a 15% limit the true answer is <b>${flagged(truthG,L).map(gname).join(", ")||"nobody"}</b>. ${diff.map(p=>POL[p]+" flags "+fl(p)).join("; ")}. Here the extra research did change the decision${miss?`: plain search could not attribute ${esc(miss.name)} (${money(miss.spend)} on its own, ${pct(miss.spend/TOTAL)} of spend) to its owner`:""}.</p>`
-  :`<p>At a 15% limit every approach flags <b>${flagged(truthG,L).map(gname).join(", ")||"nobody"}</b>; the extra research did not change that decision.</p>`})()}
- <p>Across limits from 1% to 30%, plain search flags the wrong set at ${ranges(dr)} (${dr.length} of 59 limits tested) and the production pipeline at ${ranges(dd)} (${dd.length}, partly because it holds back vendors for a person to settle). Move the slider in the Decision lab to see where.</p></div>
- <div class="grid">${["A","B","C","D"].map(p=>`<div class="card"><div class="l">${POL[p]}</div><div class="k">${money(wrongSpend(polKey(p)))}</div><div class="l">of spend placed under the wrong owner · cost $${D.pilot_costs.std[p].toFixed(3)}</div></div>`).join("")}</div>
- <div class="note">The answer depends on what you accept as evidence. If you require a primary source (a registry record or a filing) for every ownership claim, the selected approaches change; see the Decision lab. Results for 24 vendors held out of development are in the Engineering console, including where the pipeline failed first.</div>`)},
+ const exposure=groups(polKey("D")), top=Object.keys(exposure).sort((a,b)=>exposure[b]-exposure[a])[0];
+ const members=P.filter(v=>v.g.D===top), hold=P.filter(v=>v.review), costs=D.pilot_costs.std;
+ const compare=[["Largest vendor",Math.max(...P.map(v=>v.spend))],["Search + parser",groups(polKey("A"))[top]||0],["Combined group",exposure[top]]];
+ add(`<section class="card hero"><div><div class="kicker">Renewal decision · 15% review limit</div>
+ <h2 class="big">${esc(gname(top))} crosses the review limit at ${pct(exposure[top]/TOTAL)} of spend.</h2>
+ <p>${members.map(v=>esc(v.name)+" ("+money(v.spend)+")").join(", ")} together represent <b>${money(exposure[top])}</b> of the ${money(TOTAL)} annual budget.</p>
+ <a class="cta" href="#lab">Test your limit →</a><a href="#ev">See evidence</a></div>
+ <div>${compare.map(([label,val],i)=>`<div class="barline"><span>${label}</span><b>${pct(val/TOTAL)}</b></div><div class="bar ${i===2?"current":""}"><i style="width:${Math.min(100,500*val/TOTAL)}%"></i></div>`).join("")}<p class="sub">Share of annual spend · marker at 15%</p></div></section>
+ <section class="card"><h3>What changed the decision?</h3>
+ <p>The search snippets mention Amazon. Our simple parser drops that name because AWS starts with the same word. A GLEIF record links AWS to Amazon, taking the group over 15%. Without the registry, sending ${costs.esc_C} uncertain matches to Nimble Agent also catches Amazon for $${(costs.C-costs.A).toFixed(2)} above the search cost.</p>
+ <p>The combined approach sends ${costs.esc_D} vendors to the agent. ${hold.map(v=>esc(v.name)+" ("+money(v.spend)+")").join(", ")} still needs review. The cited release names Google. Confirm the link to Alphabet before combining that spend.</p></section>
+ <h3>Which approach would you fund?</h3><div class="grid">${Object.keys(POL).map(p=>`<div class="card"><div class="sub">${POL[p]}</div>
+ <div class="k">${esc(flagged(groups(polKey(p)),.15).map(gname).join(", ")||"No flag")}</div>
+ <div>${money(wrongSpend(polKey(p)))} group difference</div><div class="sub">$${costs[p].toFixed(3)} modeled API cost<br>Flags differ from the reference at ${diffRange(p).length} of 59 limits</div></div>`).join("")}</div>
+ <p class="sub">Limits run from 1% through 30% in half-point steps. Group difference measures the net gap between predicted and reference allocations, including unassigned spend. Cost assumes five vendors per agent run and excludes staff time.</p>
+ <p class="sub">Recorded ${esc(D.meta.recorded)} · <a href="#eng">See the original blind results</a> · <a href="https://github.com/Coreibytes/supplier-exposure-demo">Source and runbook</a></p>`)},
 ev(){
- add(`<div class="card"><h3>Pilot company: ownership, evidence and roles</h3><div class="sub">Grade says how well the claim is proven. It is separate from who owns whom. A registry saying "no parent" is not proof of independence.</div>
- <div class="tw"><table><thead><tr><th>Vendor</th><th class="num">Spend</th><th>Owner (production)</th><th>Evidence grade</th><th>Roles</th></tr></thead><tbody>${P.map(v=>{const r=v.roles||{};
- return `<tr><td>${esc(v.name)}</td><td class="num">${money(v.spend)}</td><td>${esc(v.g.D.startsWith("own:")?(v.review?"Held for review":(v.roles&&v.roles.status==="independent"?"Independent (as reported)":"Not attributed")):gname(v.g.D))}</td><td><span class="b ${["verified","registry","independent_listed"].includes(v.grade)?"ok":v.grade==="unproven"?"bad":"warn"}">${esc(v.grade)}</span>${v.review?' <span class="b bad">review</span>':""}</td>
- <td><details><summary>show</summary><div class="sub">Commercial name: ${esc(r.commercial_name)}<br>Contracting entity: ${esc(r.contracting_entity||"not in registry")}<br>Direct parent: ${esc(r.direct_parent||"none reported")}<br>Ultimate parent: ${esc(r.ultimate_accounting_parent||"unresolved")}<br>Sponsor: ${esc(r.sponsor||"none identified")}<br>Status: ${esc(r.status)}${r.independence_note?"<br><i>"+esc(r.independence_note)+"</i>":""}</div></details></td></tr>`}).join("")}</tbody></table></div></div>
- <div class="card"><h3>Grades</h3><div class="sub">verified: the cited page was re-opened and names both companies · corroborated: registry and web agree · registry: registry record only · independent_listed: page shows a stock listing · independent_as_reported: private company, registry and agent agree (weaker) · cited: agent cited a source we could not confirm · unproven: held back for a person.</div></div>
- <div class="card"><h3>Benchmark vendors (60)</h3><label>Split <select id="sp"><option value="dev">Development (36)</option><option value="holdout">Holdout (24, after identity fix)</option></select></label><div class="tw" id="bt"></div></div>`);
- const draw=()=>{const s=D.splits[$("#sp").value];$("#bt").innerHTML=`<table><thead><tr><th>Vendor</th><th>Segment</th><th>Production result</th><th>Grade</th><th>Why a person looks</th></tr></thead><tbody>${s.vendors.map(v=>`<tr><td>${esc(v.name)}</td><td>${esc(v.segment)}</td><td><span class="b ${v.verdict.startsWith("correct")?"ok":"bad"}">${esc(v.verdict.replace("_"," "))}</span></td><td>${esc(v.grade)}</td><td>${esc(v.reason||"")}</td></tr>`).join("")}</tbody></table>`};
- $("#sp").onchange=draw;draw()},
+ add(`<div class="card"><h3>Review the ownership evidence</h3>
+ <div class="sub">Snapshot dated ${esc(D.meta.recorded)}. Open a vendor for the source and any matching quote. Registry dates refer to record updates. A matched sentence may describe a historical deal. Neither a listing nor a registry exception proves independence.</div>
+ <label>Evidence rule <select id="evrule"><option value="std">Standard screening</option><option value="pr">Registry parent or checked quote</option></select></label>
+ <label><input id="reviewOnly" type="checkbox"> Show only unresolved vendors</label>
+ <div id="records"></div></div>
+ <div class="card"><h3>Benchmark evidence · 60 vendors</h3><label>Split <select id="sp"><option value="dev">Development (36)</option><option value="holdout">Holdout replay (24)</option></select></label>
+ <p class="sub">Standard screening. The first blind run is preserved separately in the engineering console.</p><div id="bt"></div></div>`);
+ const draw=()=>{const strict=$("#evrule").value==="pr";
+ $("#records").innerHTML=P.map(v=>({...v,...(strict?v.strict:{}),group:v.g[strict?"D_pr":"D"]})).filter(v=>!$("#reviewOnly").checked||v.review).sort((a,b)=>Number(b.review)-Number(a.review)).map(v=>
+ `<details class="record"><summary>${esc(v.name)} · ${money(v.spend)} <span class="b ${v.review?"warn":""}">${v.review?"Held for review":esc(gname(v.group))}</span> <span class="sub">${esc(grade(v.grade))}</span></summary>${trail(v)}</details>`).join("")||"No open reviews."};
+ const bench=()=>{$("#bt").innerHTML=D.splits[$("#sp").value].vendors.map(v=>`<details class="record"><summary>${esc(v.name)} · ${esc(v.review?"Held":v.parent||"Unassigned")} <span class="sub">${esc(v.verdict.replaceAll("_"," "))} · ${esc(grade(v.grade))}</span></summary><p>${esc(v.segment)} · ${money(v.spend)}</p>${trail(v)}</details>`).join("")};
+ $("#evrule").onchange=draw;$("#reviewOnly").onchange=draw;$("#sp").onchange=bench;draw();bench()},
 lab(){
- add(`<div class="card"><h3>Your policy</h3><label>Concentration limit (share of spend per owner that triggers review): <b id="lv"></b></label><input type="range" id="lim" min="1" max="30" step="0.5" value="15">
- <label>Evidence required for the selective and production approaches <select id="ep"><option value="std">Standard: two independent web sources are enough</option><option value="pr">Primary source required (registry record or verified filing)</option></select></label>
- <label><input type="checkbox" id="rv"> Apply analyst decisions to the vendors the pipeline held back (assumes the analysts are right)</label></div>
+ add(`<div class="card"><h3>Your policy</h3><label for="lim">Review groups at or above <b id="lv"></b></label><input type="range" id="lim" min="1" max="30" step="0.5" value="15">
+ <label>Escalation rule <select id="ep"><option value="std">Standard screening</option><option value="pr">Escalate web-only matches</option></select></label>
+ <label><input type="checkbox" id="rv"> Simulate perfect analyst review for unresolved pipeline records using the reference answers</label></div>
  <div class="card tw" id="lt"></div>
+ <p class="sub">The stricter setting sends web-only matches to the agent. The combined pipeline also withholds answers without a registry parent or checked quote. Held spend stays in a separate bucket for each vendor, so an unassigned row can trigger review on its own.</p>
  <div class="card"><h3>Cost of reviewing, with your own assumptions</h3><div class="sub">These inputs are placeholders. Replace them with measured analyst time before quoting any saving.</div>
- <div class="grid"><div><label>Vendors per year<input type="number" id="nv" value="2000"></label></div><div><label>Analyst minutes per manual lookup (assumption)<input type="number" id="am" value="20"></label></div><div><label>Analyst cost per hour (assumption)<input type="number" id="ah" value="60"></label></div><div><label>Minutes per human review item (assumption)<input type="number" id="rm" value="10"></label></div></div><div id="roi"></div></div>`);
+ <div class="grid"><div><label>Vendors per year<input type="number" min="1" id="nv" value="2000"></label></div><div><label>Analyst minutes per manual lookup (assumption)<input type="number" min="0" id="am" value="20"></label></div><div><label>Analyst cost per hour (assumption)<input type="number" min="0" id="ah" value="60"></label></div><div><label>Minutes per human review item (assumption)<input type="number" min="0" id="rm" value="10"></label></div></div><div id="roi"></div></div>`);
  const run=()=>{const lim=$("#lim").value/100,ep=$("#ep").value;$("#lv").textContent=(lim*100).toFixed(1)+"%";
   const tf=flagged(truthG,lim).sort();
   const rows=["A","B","C","D"].map(p=>{const rvw=$("#rv").checked,rk=ep==="pr"?"review_pr":"review";const base=(p==="D"||p==="C")&&ep==="pr"?v=>v.g[p+"_pr"]:polKey(p);const key=p==="D"&&rvw?v=>v[rk]?v.truth:base(v):base;const f=flagged(groups(key),lim).sort();
    const costs=D.pilot_costs[(p==="D"||p==="C")?ep:"std"];const rev=p==="D"?P.filter(v=>ep==="pr"?v.review_pr:v.review).length:0;
-   return {p,f,missed:tf.filter(x=>!f.includes(x)),extra:f.filter(x=>!tf.includes(x)),wrong:wrongSpend(key),cost:costs[p],esc:p==="C"?costs.esc_C:p==="D"?costs.esc_D:p==="B"?20:0,rev}});
-  $("#lt").innerHTML=`<div class="sub">True flagged set at this limit: <b>${tf.map(gname).join(", ")||"none"}</b></div><table><thead><tr><th>Approach</th><th>Flagged</th><th>Decision wrong?</th><th class="num">Spend under wrong owner</th><th class="num">API cost</th><th class="num">Sent to agent</th><th class="num">Left for a person</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(POL[r.p])}</td><td>${esc(r.f.map(gname).join(", ")||"none")}</td><td>${r.missed.length||r.extra.length?`<span class="b bad">yes: ${r.missed.length?"missed "+esc(r.missed.map(gname).join(", ")):""} ${r.extra.length?"wrongly flagged "+esc(r.extra.map(gname).join(", ")):""}</span>`:'<span class="b ok">no</span>'}</td><td class="num">${money(r.wrong)}</td><td class="num">$${r.cost.toFixed(3)}</td><td class="num">${r.esc}</td><td class="num">${r.p==="D"?r.rev:"n/a"}</td></tr>`).join("")}</tbody></table>`;
-  const n=+$("#nv").value,am=+$("#am").value,ah=+$("#ah").value,rm=+$("#rm").value,d=rows[3],c=D.pilot_costs[ep],scale=n/20;
-  const manual=n*am/60*ah,api=c.D*scale,rev=d.rev/20*n*rm/60*ah;
-  $("#roi").innerHTML=`<p>Manual lookup of ${n} vendors: <b>${money(manual)}</b>. Production pipeline: API ${money(api)} + human review ${money(rev)} = <b>${money(api+rev)}</b> (review share taken from the 20-vendor pilot). This is arithmetic on your inputs, not a measured saving.</p>`};
+   return {p,f,missed:tf.filter(x=>!f.includes(x)),extra:f.filter(x=>!tf.includes(x)),wrong:wrongSpend(key),cost:costs[p],esc:p==="C"?costs.esc_C:p==="D"?costs.esc_D:p==="B"?P.length:0,rev}});
+  $("#lt").innerHTML=`<div class="sub">Reference groups at this limit · <b>${tf.map(gname).join(", ")||"none"}</b></div><table><thead><tr><th>Approach</th><th>Flagged</th><th>Decision wrong?</th><th class="num">Group difference</th><th class="num">Modeled API cost</th><th class="num">Sent to agent</th><th class="num">Analyst reviews</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(POL[r.p])}</td><td>${esc(r.f.map(gname).join(", ")||"none")}</td><td>${r.missed.length||r.extra.length?`<span class="b bad">yes: ${r.missed.length?"missed "+esc(r.missed.map(gname).join(", ")):""} ${r.extra.length?"wrongly flagged "+esc(r.extra.map(gname).join(", ")):""}</span>`:'<span class="b ok">no</span>'}</td><td class="num">${money(r.wrong)}</td><td class="num">$${r.cost.toFixed(3)}</td><td class="num">${r.esc}</td><td class="num">${r.p==="D"?r.rev:"n/a"}</td></tr>`).join("")}</tbody></table>`;
+  const read=id=>$("#"+id).valueAsNumber;
+  const n=read("nv"),am=read("am"),ah=read("ah"),rm=read("rm"),d=rows[3],c=D.pilot_costs[ep],prices=D.meta.prices;
+  if(!Number.isSafeInteger(n)||n<1||![am,ah,rm].every(v=>Number.isFinite(v)&&v>=0)){
+    $("#roi").textContent="Enter a positive whole vendor count and nonnegative times and rates.";return}
+  const sent=Math.ceil(c.esc_D*n/P.length),batches=Math.ceil(sent/5);
+  const manual=n*am/60*ah,api=n*prices.search_lite+batches*prices.agent_high+sent*prices.extract,rev=Math.ceil(d.rev*n/P.length)*rm/60*ah;
+  const usd=x=>x.toLocaleString("en-US",{style:"currency",currency:"USD"});
+  $("#roi").innerHTML=`<p>Manual lookup for ${n} vendors costs <b>${usd(manual)}</b>. The combined pipeline costs <b>${usd(api+rev)}</b> including ${usd(api)} for API calls and ${usd(rev)} for review.</p><p class="sub">Assumes ${batches} agent runs, one extract per escalation and the pilot review rate. Excludes integration, monitoring and the cost of errors.</p>`};
  $("#lim").oninput=run;$("#ep").onchange=run;$("#rv").onchange=run;["nv","am","ah","rm"].forEach(i=>$("#"+i).oninput=run);run()},
 eng(){
- const tab=(s,title,extra)=>`<div class="card"><h3>${title}</h3>${extra||""}<div class="tw"><table><thead><tr><th>Approach</th><th class="num">Correct</th><th class="num">Wrong parent</th><th class="num">Missed</th><th class="num">Correct abstentions</th><th class="num">Unsupported claims</th><th class="num">Exposure error</th><th class="num">Correct and primary-evidenced</th><th class="num">Spend with primary evidence</th></tr></thead><tbody>${["A","B","C","D"].map(p=>{const x=s[p];return `<tr><td>${esc(POL[p])}</td><td class="num">${x.correct||0} / ${x.n}</td><td class="num">${x.false_assignment||0}</td><td class="num">${x.missed||0}</td><td class="num">${x.correct_abstention||0}</td><td class="num">${x.unsupported_claim||0}</td><td class="num">${money(x.exposure_error_usd)}</td><td class="num">${p==="D"?x.correct_with_primary+" / "+x.n:"not checked"}</td><td class="num">${p==="D"?pct(x.primary_spend_share):"not checked"}</td></tr>`}).join("")}</tbody></table></div></div>`;
+ const tab=(s,title,extra)=>`<div class="card"><h3>${title}</h3>${extra||""}<div class="tw"><table><thead><tr><th>Approach</th><th class="num">Correct</th><th class="num">Wrong parent</th><th class="num">Missed</th><th class="num">Correct abstentions</th><th class="num">Unsupported claims</th><th class="num">Group difference</th><th class="num">Matched with quote or registry</th><th class="num">Matching spend with quote or registry</th></tr></thead><tbody>${["A","B","C","D"].map(p=>{const x=s[p];return `<tr><td>${esc(POL[p])}</td><td class="num">${x.correct||0} / ${x.n}</td><td class="num">${x.false_assignment||0}</td><td class="num">${x.missed||0}</td><td class="num">${x.correct_abstention||0}</td><td class="num">${x.unsupported_claim||0}</td><td class="num">${money(x.exposure_error_usd)}</td><td class="num">${p==="D"&&s!==D.splits.holdout_blind_v1.std?x.correct_with_primary+" / "+x.n:"not checked"}</td><td class="num">${p==="D"&&s!==D.splits.holdout_blind_v1.std?pct(x.primary_spend_share):"not checked"}</td></tr>`}).join("")}</tbody></table></div></div>`;
  const S=D.splits;
- add(`<div class="note">Scoring: an abstention is never counted correct unless the vendor is genuinely unresolvable, and an empty set of predictions scores zero correct (tested). The answer key was locked (sha256 ${esc(D.meta.key_sha256.slice(0,12))}…) before the holdout ran.</div>`);
- const bl=s=>s.baselines?`<div class="sub">Trivial baselines on this split: always abstain scores ${s.baselines.always_abstain.correct||0} correct; always say independent scores ${s.baselines.always_independent.correct||0} correct (${s.baselines.always_independent.false_assignment||0} wrong). “Correct” means the right answer; only the primary-evidence columns say it was proven.</div>`:"";
+ add(`<div class="note">A correct answer matches the reference. Abstentions on ambiguous names are counted separately. Repository history places the benchmark key (SHA-256 ${esc(D.meta.key_sha256.slice(0,12))}…) before the first holdout run.</div>`);
+ const bl=s=>s.baselines?`<div class="sub">Always abstaining scores ${s.baselines.always_abstain.correct||0} correct. Always choosing independent scores ${s.baselines.always_independent.correct||0} correct (${s.baselines.always_independent.false_assignment||0} wrong). Quote and registry checks measure evidence coverage. They do not establish current legal control.</div>`:"";
  add(tab(S.dev.std,"Development set (36 vendors, seen while building)",bl(S.dev)));
- add(tab(S.holdout_blind_v1.std,"Holdout, first run (24 vendors held out of development, run once)","<div class='sub'>This is the honest first result. Every approach named a parent for most of the six deliberately generic names (such as “Pinnacle Solutions LLC”), because a page that mentions two companies does not show it is the right one.</div>"));
- add(tab(S.holdout.std,"Holdout after the post-hoc rules (not blind any more)","<div class='sub'>The holdout is adversarial by construction (generic invented names, similar names, multi-level owners), so these are not expected accuracy on a normal vendor list. Rules were added after seeing the first result (renames are not parents; any contradicting source forces the agent; generic names need two channels to agree; unconfirmed citations are held, not asserted), so a fresh holdout is needed before claiming they generalise. Cost: the pipeline now asserts nothing it cannot prove, so resolvable vendors with unconfirmed citations are held for a person (the “Left for a person” and “Why a person looks” columns show which).</div>"));
- if(S.dev.pr)add(`<div class="card"><h3>Primary-source requirement, measured by rerunning the pipeline</h3><div class="sub">Production pipeline correct / sent to agent, standard vs primary required: pilot ${D.pilot_costs.std.esc_D} vs ${D.pilot_costs.pr.esc_D} sent to the agent (cost $${D.pilot_costs.std.D.toFixed(3)} vs $${D.pilot_costs.pr.D.toFixed(3)}); dev ${S.dev.std.D.correct} vs ${S.dev.pr.D.correct} correct, ${S.dev.esc_d} vs ${S.dev.esc_d_pr} escalated; holdout ${S.holdout.std.D.correct} vs ${S.holdout.pr.D.correct} correct.</div></div>`);
- add(`<div class="card"><h3>Failure scenarios (failure injected at the network edge; each runs the real client, ledger and pipeline code, with the Nimble and GLEIF endpoints faked)</h3><div class="tw"><table><thead><tr><th>Scenario</th><th>What was injected</th><th>What the system did</th><th>Result</th></tr></thead><tbody>${D.scenarios.map(s=>`<tr><td>${esc(s.scenario.replace(/_/g," "))}</td><td>${esc(s.injected)}</td><td>${esc(s.behavior)}</td><td><span class="b ${s.passed?"ok":"bad"}">${s.passed?"pass":"fail"}</span></td></tr>`).join("")}</tbody></table></div></div>`);
- add(`<div class="card"><h3>Latency of live calls</h3><div class="sub">Median and 95th percentile seconds from the recorded calls.</div><div class="tw"><table><thead><tr><th>Call</th><th class="num">n</th><th class="num">Median s</th><th class="num">P95 s</th></tr></thead><tbody>${Object.entries(D.latency).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="num">${v.n}</td><td class="num">${v.median_s}</td><td class="num">${v.p95_s}</td></tr>`).join("")}</tbody></table></div></div>
- <div class="card"><h3>What is and is not built</h3><div class="sub">Built: client with retry, backoff and spend guard; durable run ledger with resume; hash-chained audit trail; review queue with override and rollback; schema validation of agent output; evidence re-check through Nimble Extract; GLEIF registry lookups. Design only, not built: role-based access control, encryption at rest, a hosted deployment, a hybrid or on-prem option, SSO. Data: vendor names and synthetic invoices only; cached API responses are stored locally and carry no keys; no personal data. Version: schema ${D.meta.schema_version}, code ${esc(D.meta.code_sha)}.</div></div>`)}
+ add(tab(S.holdout_blind_v1.std,"Original blind run · 24 vendors","<p class='sub'>Frozen with the original scorer and ownership rules. Generic names caused unsupported claims. Historical group differences use the original grouping rules.</p>"));
+ add(tab(S.holdout.std,"Same 24 vendors after tuning","<p class='sub'>The team reviewed these cases before changing identity, citation and grouping logic. A new unseen sample is required to estimate how well the changes transfer.</p>"));
+ if(S.dev.pr)add(`<div class="card"><h3>Escalating web-only matches</h3><div class="sub">Recorded inputs, standard vs stricter screening · pilot ${D.pilot_costs.std.esc_D} vs ${D.pilot_costs.pr.esc_D} sent to the agent (cost $${D.pilot_costs.std.D.toFixed(3)} vs $${D.pilot_costs.pr.D.toFixed(3)}); dev ${S.dev.std.D.correct} vs ${S.dev.pr.D.correct} correct, ${S.dev.esc_d} vs ${S.dev.esc_d_pr} escalated; holdout ${S.holdout.std.D.correct} vs ${S.holdout.pr.D.correct} correct.</div></div>`);
+ add(`<div class="card"><h3>Failure simulations with local Nimble and GLEIF substitutes</h3><div class="tw"><table><thead><tr><th>Scenario</th><th>What was injected</th><th>What the system did</th><th>Result</th></tr></thead><tbody>${D.scenarios.map(s=>`<tr><td>${esc(s.scenario.replace(/_/g," "))}</td><td>${esc(s.injected)}</td><td>${esc(s.behavior)}</td><td><span class="b ${s.passed?"ok":"bad"}">${s.passed?"pass":"fail"}</span></td></tr>`).join("")}</tbody></table></div></div>`);
+ add(`<div class="card"><h3>Recorded API latency</h3><div class="sub">Median and 95th percentile seconds from the recorded calls.</div><div class="tw"><table><thead><tr><th>Call</th><th class="num">n</th><th class="num">Median s</th><th class="num">P95 s</th></tr></thead><tbody>${Object.entries(D.latency).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="num">${v.n}</td><td class="num">${v.median_s}</td><td class="num">${v.p95_s}</td></tr>`).join("")}</tbody></table></div></div>
+ <div class="card"><h3>Deployment limits</h3><div class="sub">The Python workflow includes budget guards, a resumable ledger, a review queue, rollback and a hash-chained audit history. This static demo uses recorded responses. Production deployment still needs identity controls, protected storage and operational monitoring. Source checks use sentence patterns and can miss complex ownership chains. Schema ${D.meta.schema_version}. <a href="https://github.com/Coreibytes/supplier-exposure-demo/blob/main/docs/runbook.md">Read the runbook</a>.</div></div>`)}
 };
-window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h in views)show(h)});
-show((location.hash||"#ov").slice(1) in views?(location.hash||"#ov").slice(1):"ov");
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(Object.hasOwn(views,h))show(h)});
+show(Object.hasOwn(views,(location.hash||"#ov").slice(1))?(location.hash||"#ov").slice(1):"ov");
 </script></body></html>

@@ -71,13 +71,14 @@ def findings(payee: str, results: list[dict]) -> dict:
         renamed |= {key(x) for x in renames(text, payee) if key(x) and key(x) != key(payee)}
     for r in results:
         text = f"{r.get('title', '')}. {r.get('description', '')}"
-        for raw in set(candidates(text, payee)):
+        for raw in sorted(set(candidates(text, payee))):
             if key(raw) in renamed:
                 continue
             v = votes[key(raw)]
             v["domains"].add(domain(r["url"]))
             v["raw"][raw] += 1
-            v["urls"].append(r["url"])
+            if r["url"] not in v["urls"]:
+                v["urls"].append(r["url"])
     ranked = sorted(votes.items(), key=lambda kv: (-len(kv[1]["domains"]), -sum(kv[1]["raw"].values())))
     out = {"top": None, "top_domains": 0, "rivals": {}, "urls": [], "renamed_to": sorted(renamed)}
     if ranked:

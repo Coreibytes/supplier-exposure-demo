@@ -1,0 +1,74 @@
+[
+  {
+    "payee": "Thistle Bay Pumps",
+    "parent": "Oriole Basin Group",
+    "text": "Oriole Basin Group completed its acquisition of Thistle Bay Pumps on Friday.",
+    "supports": true
+  },
+  {
+    "payee": "Rillbank Medical",
+    "parent": "Rillbank Holdings",
+    "text": "Rillbank Holdings acquired Rillbank Medical Transport. Rillbank Medical remains an independent equipment supplier.",
+    "supports": false
+  },
+  {
+    "payee": "Fallow Gate Freight",
+    "parent": "Juniper Sound Logistics",
+    "text": "Fallow Gate Freight has agreed to be acquired by Juniper Sound Logistics, subject to regulatory clearance.",
+    "supports": false
+  },
+  {
+    "payee": "Maple Axle Services",
+    "parent": "Maple Axle Industries",
+    "text": "Maple Axle Services is a wholly owned subsidiary of Maple Axle Industries.",
+    "supports": true
+  },
+  {
+    "payee": "Larch Channel Glass",
+    "parent": "Cinder Wharf Partners",
+    "text": "Cinder Wharf Partners acquired the kiln and warehouse of Larch Channel Glass. The founders retained all shares in the company.",
+    "supports": false
+  },
+  {
+    "payee": "Sable Ridge Controls",
+    "parent": "Mallow Brook Capital",
+    "text": "The current share register of Sable Ridge Controls lists Mallow Brook Capital as its sole shareholder.",
+    "supports": true
+  },
+  {
+    "payee": "Blue Kiln Ceramics",
+    "parent": "Saltmere Manufacturing",
+    "text": "Blue Kiln Ceramics was acquired by Saltmere Manufacturing yesterday. The studio will keep its existing name.",
+    "supports": true
+  },
+  {
+    "payee": "Brass Fen Audio",
+    "parent": "Brass Fen Group",
+    "text": "Brass Fen Audio now owns Brass Fen Group following a reverse takeover.",
+    "supports": false
+  },
+  {
+    "payee": "Granite Loom Textiles",
+    "parent": "Kestrel Mill Holdings",
+    "text": "Kestrel Mill Holdings acquired Granite Loom Textiles in 2018 but sold its entire stake to the employees last year.",
+    "supports": false
+  },
+  {
+    "payee": "Hearthwell Marine",
+    "parent": "Hearthwell Group",
+    "text": "Hearthwell Group owns 100% of Hearthwell Marine and operates it as a separate company.",
+    "supports": true
+  },
+  {
+    "payee": "Tern Orchard Foods",
+    "parent": "Rowan Weir Brands",
+    "text": "The founders of Tern Orchard Foods sold all their shares to Rowan Weir Brands at closing this morning. Rowan Weir Brands now owns the company outright.",
+    "supports": true
+  },
+  {
+    "payee": "Clove Point Labs",
+    "parent": "Alder Sound Health",
+    "text": "Alder Sound Health is the parent company of Clove Point Imaging. Clove Point Labs supplies reagents to both companies.",
+    "supports": false
+  }
+]

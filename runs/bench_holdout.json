@@ -1,26 +1,9 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "split": "holdout",
  "evidence_policy": "standard",
  "n": 24,
  "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "59e782e",
- "date": "2026-12-21",
- "billed": {
-  "agent_runs": 0,
-  "api_calls": 0
- },
- "usage": {
-  "search_calls": {
-   "lite": 48,
-   "standard": 0
-  },
-  "extract_calls": 19,
-  "agent_runs": {
-   "high": 5
-  },
-  "cache_hits": 72
- },
  "policies": {
   "A": {
    "missed": 7,
@@ -248,7 +231,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 3660000.0
+   "exposure_error_usd": 6800000.0
   },
   "B": {
    "correct": 17,
@@ -703,8 +686,8 @@
    "exposure_error_usd": 3430000.0
   },
   "D": {
-   "missed": 7,
-   "correct": 10,
+   "missed": 9,
+   "correct": 8,
    "correct_abstention": 7,
    "n": 24,
    "per": {
@@ -733,7 +716,7 @@
       "claim": "independent",
       "parent": "square"
      },
-     "grade": "corroborated"
+     "grade": "rename_signal"
     },
     "H04": {
      "vendor": "Facebook, Inc.",
@@ -773,12 +756,12 @@
     },
     "H08": {
      "vendor": "Delta Faucet Company",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "parent",
-      "parent": "masco"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "verified"
+     "grade": "cited"
     },
     "H09": {
      "vendor": "Delta Air Lines",
@@ -791,12 +774,12 @@
     },
     "H10": {
      "vendor": "Box, Inc.",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "box"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "independent_listed"
+     "grade": "cited"
     },
     "H11": {
      "vendor": "Looker",
@@ -925,8 +908,8 @@
      "grade": "unproven"
     }
    },
-   "primary_spend_share": 0.1297,
-   "exposure_error_usd": 1790000.0
+   "primary_spend_share": 0.0199,
+   "exposure_error_usd": 5300000.0
   }
  },
  "decisions": {
@@ -938,15 +921,37 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Looker",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Looker_(company)",
+      "https://www.polaris7.io/who-owns/looker"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 2,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Looker_(company)",
+     "https://www.polaris7.io/who-owns/looker"
+    ]
+   }
   },
   "H12": {
    "parent": "alphabet",
@@ -956,15 +961,41 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Fitbit",
-    "contracting_entity": "FITBIT, INC.",
-    "contracting_lei": "549300GYQQ375BZPXK02",
+    "registry_candidate": "FITBIT, INC.",
+    "candidate_lei": "549300GYQQ375BZPXK02",
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Fitbit",
+      "https://www.facebook.com/newshour/posts/fitbit-is-being-acquired-by-googles-parent-company-for-about-21-billion-this-dea/10157877108688675/"
+     ],
+     "independent_domains": 6
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NON_PUBLIC",
+    "entity": "FITBIT, INC.",
+    "lei": "549300GYQQ375BZPXK02",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 6,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Fitbit",
+     "https://www.facebook.com/newshour/posts/fitbit-is-being-acquired-by-googles-parent-company-for-about-21-billion-this-dea/10157877108688675/",
+     "https://www.reddit.com/r/fitbit/comments/17ago9h/honest_question_why_does_google_want_fitbit_to/"
+    ]
+   }
   },
   "H15": {
    "parent": "meta",
@@ -974,15 +1005,38 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Instagram",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "meta",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "web_search",
+     "urls": [
+      "https://thebrandhopper.com/brand/who-owns-instagram-metas-ownership-explained/",
+      "https://en.wikipedia.org/wiki/Instagram"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "meta",
+    "top_domains": 3,
+    "urls": [
+     "https://thebrandhopper.com/brand/who-owns-instagram-metas-ownership-explained/",
+     "https://en.wikipedia.org/wiki/Instagram",
+     "https://brandtree.org/brand/instagram"
+    ]
+   }
   },
   "H18": {
    "parent": "amazon",
@@ -992,15 +1046,38 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Zappos.com",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "amazon",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandtree.org/brand/zappos",
+      "https://fourweekmba.com/who-owns-zappos/"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "amazon",
+    "top_domains": 4,
+    "urls": [
+     "https://brandtree.org/brand/zappos",
+     "https://fourweekmba.com/who-owns-zappos/",
+     "https://www.whobrands.com/brands/zappos"
+    ]
+   }
   },
   "H01": {
    "parent": null,
@@ -1010,15 +1087,44 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "ZoomInfo Technologies",
-    "contracting_entity": "ZOOMINFO TECHNOLOGIES INC.",
-    "contracting_lei": "2549008GSAHW4UWFEM58",
+    "registry_candidate": "ZOOMINFO TECHNOLOGIES INC.",
+    "candidate_lei": "2549008GSAHW4UWFEM58",
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/zi-20251231.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-07-30",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-07-30",
+    "status": "ISSUED",
+    "entity": "ZOOMINFO TECHNOLOGIES INC.",
+    "lei": "2549008GSAHW4UWFEM58",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H02": {
    "parent": "zoom",
@@ -1028,33 +1134,69 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Zoom Video Communications",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "zoom",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H03": {
    "parent": "square",
-   "grade": "corroborated",
+   "grade": "rename_signal",
    "path": "thin_evidence",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "Square, Inc.",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "square",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "independent",
     "independence_note": "renamed: now block"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312521354007/d270905d8k-ht.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H04": {
    "parent": "meta",
@@ -1064,15 +1206,56 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Facebook, Inc.",
-    "contracting_entity": "FACEBOOK OVERSEAS, INC.",
-    "contracting_lei": "984500F92F40EB39F532",
+    "registry_candidate": "FACEBOOK OVERSEAS, INC.",
+    "candidate_lei": "984500F92F40EB39F532",
     "direct_parent": null,
-    "ultimate_accounting_parent": "meta",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "independent",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000071/fb-20211028.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-10-12",
+     "status": "ISSUED",
+     "says": "no parent (NO_KNOWN_PERSON)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.facebook.com/fb-answers/facebook-ownership-structure/",
+      "https://www.facebook.com/fb-answers/facebook-owned-companies-list/"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NO_KNOWN_PERSON",
+    "as_of": "2026-10-12",
+    "status": "ISSUED",
+    "entity": "FACEBOOK OVERSEAS, INC.",
+    "lei": "984500F92F40EB39F532",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "meta",
+    "top_domains": 3,
+    "urls": [
+     "https://www.facebook.com/fb-answers/facebook-ownership-structure/",
+     "https://www.facebook.com/fb-answers/facebook-owned-companies-list/",
+     "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    ]
+   }
   },
   "H05": {
    "parent": "alphabet",
@@ -1082,15 +1265,42 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "FireEye, Inc.",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://abc.xyz/investor/news/news-details/2022/Google-Completes-Acquisition-of-Mandiant-09-12-2022/default.aspx",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Mandiant"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 1,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Mandiant"
+    ]
+   }
   },
   "H06": {
    "parent": "apollo",
@@ -1100,15 +1310,33 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Apollo.io",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "apollo",
-    "sponsor": "apollo",
-    "status": "independent",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.apollo.io/about",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H07": {
    "parent": "apollo",
@@ -1118,33 +1346,81 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Apollo Global Management",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "apollo",
-    "sponsor": "apollo",
-    "status": "independent",
+    "ultimate_accounting_parent": null,
+    "sponsor": null,
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H08": {
    "parent": "masco",
-   "grade": "verified",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Delta Faucet Company",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "masco",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://jobs.masco.com/deltafaucet/us/en/our-brands",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Delta_Faucet_Company",
+      "https://jobs.masco.com/deltafaucet/us/en/our-brands"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "masco",
+    "top_domains": 3,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Delta_Faucet_Company",
+     "https://jobs.masco.com/deltafaucet/us/en/our-brands",
+     "https://www.whobrands.com/brands/delta-faucets"
+    ]
+   }
   },
   "H09": {
    "parent": "delta",
@@ -1154,33 +1430,80 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Delta Air Lines",
-    "contracting_entity": "Delta Air Lines, Inc.",
-    "contracting_lei": "Q2CCMS6R0AS67HJMBN42",
+    "registry_candidate": "Delta Air Lines, Inc.",
+    "candidate_lei": "Q2CCMS6R0AS67HJMBN42",
     "direct_parent": null,
-    "ultimate_accounting_parent": "delta",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "independent",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://data.sec.gov/submissions/CIK0000027904.json",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-01-08",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-01-08",
+    "status": "ISSUED",
+    "entity": "Delta Air Lines, Inc.",
+    "lei": "Q2CCMS6R0AS67HJMBN42",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H10": {
    "parent": "box",
-   "grade": "independent_listed",
+   "grade": "cited",
    "path": "thin_evidence",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Box, Inc.",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "box",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm",
+     "status": "listed",
+     "quote": "| Class A Common Stock, $0.0001 par value <br>per share | | BOX | | New York Stock Exchange |",
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H13": {
    "parent": "alphabet",
@@ -1190,15 +1513,45 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "YouTube",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.fool.com/investing/how-to-invest/stocks/who-owns-youtube/",
+      "https://money.howstuffworks.com/who-owns-youtube.htm"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "alphabet",
+    "top_domains": 3,
+    "urls": [
+     "https://www.fool.com/investing/how-to-invest/stocks/who-owns-youtube/",
+     "https://money.howstuffworks.com/who-owns-youtube.htm",
+     "https://thebrandhopper.com/brand/who-owns-youtube/"
+    ]
+   }
   },
   "H14": {
    "parent": "alphabet",
@@ -1208,15 +1561,45 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Waze",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://aifundingtracker.com/who-owns-waze/",
+      "https://whoistheownerof.com/who-owns-waze-the-complete-ownership/"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 3,
+    "urls": [
+     "https://aifundingtracker.com/who-owns-waze/",
+     "https://whoistheownerof.com/who-owns-waze-the-complete-ownership/",
+     "https://en.wikipedia.org/wiki/Waze"
+    ]
+   }
   },
   "H16": {
    "parent": "meta",
@@ -1226,17 +1609,55 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "WhatsApp",
-    "contracting_entity": "WHATSAPP LLC",
-    "contracting_lei": "984500DBD07752F00118",
+    "registry_candidate": "WHATSAPP LLC",
+    "candidate_lei": "984500DBD07752F00118",
     "direct_parent": null,
-    "ultimate_accounting_parent": "meta",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-07-15",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://money.howstuffworks.com/who-owns-whatsapp.htm"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-07-15",
+    "status": "ISSUED",
+    "entity": "WHATSAPP LLC",
+    "lei": "984500DBD07752F00118",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "facebook",
+    "top_domains": 1,
+    "urls": [
+     "https://money.howstuffworks.com/who-owns-whatsapp.htm"
+    ]
+   }
   },
   "H17": {
    "parent": "amazon",
@@ -1246,15 +1667,45 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Ring",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "amazon",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods",
+     "status": "verified",
+     "quote": "12, 2018-- (NASDAQ: AMZN)\u2014Amazon and Ring today announced that Amazon\u2019s acquisition of Ring is complete.",
+     "year": 2018
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandrootmap.com/brand/ring",
+      "https://en.wikipedia.org/wiki/Ring_(company)"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "amazon",
+    "top_domains": 3,
+    "urls": [
+     "https://brandrootmap.com/brand/ring",
+     "https://en.wikipedia.org/wiki/Ring_(company)",
+     "https://www.whobrands.com/brands/ring"
+    ]
+   }
   },
   "H19": {
    "parent": null,
@@ -1264,15 +1715,48 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Pinnacle Solutions LLC",
-    "contracting_entity": "PINNACLE OZONE SOLUTIONS, LLC",
-    "contracting_lei": "254900SA11PLP4TLDH50",
+    "registry_candidate": "PINNACLE OZONE SOLUTIONS, LLC",
+    "candidate_lei": "254900SA11PLP4TLDH50",
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.prnewswire.com/news-releases/akima-completes-acquisition-of-pinnacle-solutions-301868489.html",
+      "https://www.linkedin.com/company/pinnacle-solutions-inc."
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NO_LEI",
+    "entity": "PINNACLE OZONE SOLUTIONS, LLC",
+    "lei": "254900SA11PLP4TLDH50",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "akima",
+    "top_domains": 3,
+    "urls": [
+     "https://www.prnewswire.com/news-releases/akima-completes-acquisition-of-pinnacle-solutions-301868489.html",
+     "https://www.linkedin.com/company/pinnacle-solutions-inc.",
+     "https://256today.com/akima-completes-acquisition-of-pinnacle-solutions/"
+    ]
+   }
   },
   "H20": {
    "parent": "enlightenment",
@@ -1282,17 +1766,58 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Summit Technology Group",
-    "contracting_entity": "Summit Technology Consulting Group, LLC",
-    "contracting_lei": "254900EQYEPY9KVVWJ83",
+    "registry_candidate": "Summit Technology Consulting Group, LLC",
+    "candidate_lei": "254900EQYEPY9KVVWJ83",
     "direct_parent": null,
-    "ultimate_accounting_parent": "enlightenment",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2022-03-14",
+     "status": "LAPSED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/",
+      "https://allocore.com/insights/press-release-summit-technology-group-stg-is-now-allocore/"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2022-03-14",
+    "status": "LAPSED",
+    "entity": "Summit Technology Consulting Group, LLC",
+    "lei": "254900EQYEPY9KVVWJ83",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "enlightenment",
+    "top_domains": 3,
+    "urls": [
+     "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/",
+     "https://allocore.com/insights/press-release-summit-technology-group-stg-is-now-allocore/",
+     "https://orangeslices.ai/summit-technology-group-stg-is-now-allocore/"
+    ]
+   }
   },
   "H21": {
    "parent": null,
@@ -1302,15 +1827,33 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Keystone Data Services",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H22": {
    "parent": null,
@@ -1320,15 +1863,33 @@
    "review_reason": "grade unproven: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Horizon Analytics Inc",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": null,
+     "status": "no_url",
+     "quote": null,
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "H23": {
    "parent": null,
@@ -1338,15 +1899,42 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Apex Software Partners",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://mergr.com/company/apex/ownership"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "imco",
+    "top_domains": 1,
+    "urls": [
+     "https://mergr.com/company/apex/ownership"
+    ]
+   }
   },
   "H24": {
    "parent": null,
@@ -1356,15 +1944,42 @@
    "review_reason": "ambiguous identity: generic name, no tax ID/domain/address on the record, and web search and agent do not agree",
    "roles": {
     "commercial_name": "Northstar Systems LLC",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
     "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.sec.gov/Archives/edgar/data/201533/000081115623000014/cms10k20221231_ex21-1.htm"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "cms",
+    "top_domains": 1,
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/201533/000081115623000014/cms10k20221231_ex21-1.htm"
+    ]
+   }
   }
  },
  "esc_c": [
@@ -1408,5 +2023,21 @@
   "H22",
   "H23",
   "H24"
- ]
+ ],
+ "date": "2026-12-21",
+ "recomputed_from_cache": true,
+ "code_sha": "",
+ "billed": {
+  "agent_runs": 0,
+  "api_calls": 0
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 48,
+   "standard": 0
+  },
+  "extract_calls": 19,
+  "agent_runs": {},
+  "cache_hits": 67
+ }
 }

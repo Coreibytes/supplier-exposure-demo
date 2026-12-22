@@ -19,8 +19,8 @@ from pathlib import Path
 
 from . import decision, evidence, extract, impact, pipeline
 
-SCHEMA_VERSION = 2
-PRIMARY_GRADES = {"verified", "registry", "independent_listed"}
+SCHEMA_VERSION = 3
+PRIMARY_GRADES = {"verified", "registry"}
 
 
 def load_vendors(root="."):
@@ -76,12 +76,12 @@ def _tokens(name):
 
 def claim_from_decision(d):
     # "cited" means the agent named a source we could not confirm: the pipeline holds it for review, it does not assert it
-    if d.get("grade") in ("unproven", "cited") or not d.get("parent"):
+    if d.get("needs_review") or d.get("grade") in ("unproven", "cited") or not d.get("parent"):
         return {"claim": "abstain", "parent": None}
     if d.get("parent") == extract.key(d.get("payee", "")) and len(_tokens(d.get("payee", ""))) == 1:
         # a one-word company whose registry "parent" is its own holding entity (Stripe -> Stripe Global Holdings)
         return {"claim": "independent", "parent": d["parent"]}
-    if d.get("agent_relationship") == "independent" or d.get("grade", "").startswith("independent"):
+    if d.get("renamed_to") or d.get("agent_relationship") == "independent" or d.get("grade", "").startswith("independent"):
         return {"claim": "independent", "parent": d["parent"]}
     return {"claim": "parent", "parent": d["parent"]}
 
@@ -103,17 +103,21 @@ def _accepted(parent, accept):
     return parent in set(accept)
 
 
-def group_of(vendor, c, k):
-    """Which exposure group does the vendor's spend land in under this claim?"""
-    if c["claim"] == "parent":
-        return c["parent"]
-    return "own:" + extract.key(vendor["payee_name"])  # independent or abstained: its own bucket
+def group_of(vendor, c, k=None):
+    """Keep unassigned spend separate by ID, with no access to reference labels."""
+    if c["claim"] == "parent" and c.get("parent"):
+        return decision.owner_group(c["parent"])
+    if c["claim"] == "independent":
+        name = "-".join(_tokens(vendor["payee_name"]))
+        if name:
+            return decision.owner_group(name)
+    return "own:" + vendor["payee_id"]
 
 
 def truth_group(vendor, k):
     if k["outcome"] == "resolved":
-        return k["accept"][0]
-    return "own:" + extract.key(vendor["payee_name"])
+        return decision.owner_group(k["accept"][0])
+    return group_of(vendor, {"claim": k["outcome"]})
 
 
 def score(vendors, key, claims, decisions=None):
@@ -142,9 +146,7 @@ def exposure_error(vendors, key, claims):
     for v in vendors:
         c = claims.get(v["payee_id"], {"claim": "abstain", "parent": None})
         t[truth_group(v, key[v["payee_id"]])] += v["annual_spend_usd"]
-        k = key[v["payee_id"]]
-        # an accepted answer lands in the true group even when it spells the parent differently ('international' for IBM)
-        p[truth_group(v, k) if verdict(c, k) == "correct" else group_of(v, c, k)] += v["annual_spend_usd"]
+        p[group_of(v, c)] += v["annual_spend_usd"]
     keys = set(t) | set(p)
     return sum(abs(t.get(k, 0) - p.get(k, 0)) for k in keys) / 2, dict(t), dict(p)
 

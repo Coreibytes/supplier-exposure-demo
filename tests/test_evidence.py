@@ -28,6 +28,29 @@ def test_missing_url_is_a_distinct_status():
     assert evidence.verify(FakeClient("x"), None, "A", "B")["status"] == "no_url"
 
 
-def test_parent_name_inside_payee_name_counts_as_name_evidence():
+def test_shared_token_does_not_establish_parentage():
     md = "Amazon Web Services is a segment of the Company and offers cloud computing services to customers."
-    assert evidence.verify(FakeClient(md), "https://x", "Amazon Web Services", "Amazon.com, Inc.")["status"] == "verified_by_name"
+    assert evidence.verify(FakeClient(md), "https://x", "Amazon Web Services", "Amazon.com, Inc.")["status"] == "no_supporting_quote"
+
+
+def test_prior_unseen_challenges_now_regressions():
+    import json
+    from pathlib import Path
+    rows = []
+    for fixture in ("evidence_a.json", "evidence_b.json", "evidence_c.json"):
+        rows += json.loads((Path(__file__).parent / "fixtures" / fixture).read_text())
+    assert len(rows) == 34
+    for row in rows:
+        result = evidence.verify(FakeClient(row["text"]), "https://example.org", row["payee"], row["parent"])
+        assert (result["status"] == "verified") == row["supports"], row
+
+
+def test_subject_direction_and_deal_status():
+    for sentence in (
+        "Meridian did not acquire Riverton at any point.",
+        "Riverton acquired Meridian in March 2026.",
+        "Meridian's acquisition of Riverton was terminated.",
+        "Riverton will become a subsidiary of Meridian after closing.",
+        "Meridian and Riverton have completed a sales conference.",
+    ):
+        assert evidence.verify(FakeClient(sentence), "https://example.org", "Riverton", "Meridian")["status"] == "no_supporting_quote"

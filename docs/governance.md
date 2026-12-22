@@ -1,10 +1,17 @@
-# Data, access and retention
+# Data and access boundaries
 
-Status: **design plus what the code does today**. Nothing here is an audited control.
+The demo uses public company names, synthetic transactions and recorded responses. It has no customer data integration or audited controls.
 
-- **Data handled:** vendor legal names, categories, annual spend. No personal data. Invoices in the demo are synthetic.
-- **What leaves the network:** vendor names go to Nimble (search, extract, agent runs) and GLEIF (public registry). Spend amounts are not sent.
-- **Credentials:** the Nimble key is read from the environment (`NIMBLE_API_KEY`), never written to disk by the code, and the cache holds responses only. The key was shared for this demo and should be rotated.
-- **Retention:** `runs/cache` holds API responses. Default policy proposed: delete after 90 days; evidence older than the freshness policy is re-verified, not reused.
-- **Audit:** every decision and override is recorded in a hash-chained table; tampering is detected by `verify_audit`. Overrides can be rolled back; history is kept.
-- **Not built:** user roles, encryption at rest, SSO, hosted deployment, hybrid or on-prem option, SOC 2 work. Do not describe the demo as enterprise-ready until these are validated.
+| Boundary | Current behavior |
+|---|---|
+| Offline replay | Reads recorded inputs and checks results with an in-memory ledger. No key is required. |
+| Network-enabled mode | Search sends a vendor name to Nimble. Agent input includes payee ID, name and category. Extract receives the cited URL. GLEIF gets the name. Spend and invoice amounts stay local. |
+| Credentials | One `NIMBLE_API_KEY` supplies all Nimble calls in the process. An optional local `.env` is ignored by Git. Rotate the previously shared demo key before reuse. There is no per-user authorization. |
+| Records | Cache files can contain full web pages, names, URLs and other third-party content. JSON results include source excerpts. Local SQLite holds resumable steps, decisions, reviews, analyst names and override history. |
+| Publication | The static site can expose any data included in its generated files. Keep customer inputs, evidence and ledgers out of this repository and deployment. |
+
+The audit chain checks the sequence of recorded audit events. A person with database write access could replace the chain or truncate its tail. It provides no independent protection for the other tables. Analyst identities are supplied by the caller.
+
+The library supports age-based refresh. The benchmark runner reuses recorded responses by default, and saved agent logs have no automatic expiry. There is no retention job. Agree deletion periods for responses, exports and backups before a pilot.
+
+Before using real data, approve the fields sent to each provider, check redistribution rights, restrict access, protect stored data and define a separate audit destination. Customer authentication, managed secrets, encryption at rest and a hosted application remain design work.

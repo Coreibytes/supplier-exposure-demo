@@ -1,24 +1,9 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "split": "pilot",
  "evidence_policy": "primary_required",
  "n": 20,
- "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
- "code_sha": "59e782e",
- "date": "2026-12-21",
- "billed": {
-  "agent_runs": 0,
-  "api_calls": 0
- },
- "usage": {
-  "search_calls": {
-   "lite": 40,
-   "standard": 0
-  },
-  "extract_calls": 13,
-  "agent_runs": {},
-  "cache_hits": 53
- },
+ "key_sha256": "f520d7ba759b4a83184fa3dbe254e599de44841e28db8e88039a89d9b2223b84",
  "policies": {
   "A": {
    "missed": 5,
@@ -207,7 +192,7 @@
     }
    },
    "primary_spend_share": 0.0,
-   "exposure_error_usd": 2050000.0
+   "exposure_error_usd": 3450000.0
   },
   "B": {
    "correct": 20,
@@ -586,8 +571,8 @@
    "exposure_error_usd": 0.0
   },
   "D": {
-   "correct": 18,
-   "missed": 2,
+   "correct": 16,
+   "missed": 4,
    "n": 20,
    "per": {
     "P01": {
@@ -615,7 +600,7 @@
       "claim": "parent",
       "parent": "amazon"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P04": {
      "vendor": "LinkedIn Corporation",
@@ -624,7 +609,7 @@
       "claim": "parent",
       "parent": "microsoft"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P05": {
      "vendor": "GitHub",
@@ -633,7 +618,7 @@
       "claim": "parent",
       "parent": "microsoft"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P06": {
      "vendor": "Nuance Communications",
@@ -696,7 +681,7 @@
       "claim": "parent",
       "parent": "broadcom"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P13": {
      "vendor": "Splunk",
@@ -705,7 +690,7 @@
       "claim": "parent",
       "parent": "cisco"
      },
-     "grade": "corroborated"
+     "grade": "registry"
     },
     "P14": {
      "vendor": "Juniper Networks",
@@ -736,12 +721,12 @@
     },
     "P17": {
      "vendor": "Twilio",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "twilio"
+      "claim": "abstain",
+      "parent": null
      },
-     "grade": "independent_listed"
+     "grade": "independent_as_reported"
     },
     "P18": {
      "vendor": "Segment",
@@ -763,16 +748,16 @@
     },
     "P20": {
      "vendor": "Datadog",
-     "verdict": "correct",
+     "verdict": "missed",
      "claim": {
-      "claim": "independent",
-      "parent": "datadog"
+      "claim": "abstain",
+      "parent": null
      },
      "grade": "independent_as_reported"
     }
    },
-   "primary_spend_share": 0.5382,
-   "exposure_error_usd": 1540000.0
+   "primary_spend_share": 0.7358,
+   "exposure_error_usd": 2940000.0
   }
  },
  "decisions": {
@@ -784,69 +769,189 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Amazon Web Services",
-    "contracting_entity": "AMAZON WEB SERVICES, INC.",
-    "contracting_lei": "2549000I2PRQGGIGCA75",
+    "registry_candidate": "AMAZON WEB SERVICES, INC.",
+    "candidate_lei": "2549000I2PRQGGIGCA75",
     "direct_parent": "AMAZON.COM, INC.",
-    "ultimate_accounting_parent": "amazon",
+    "ultimate_accounting_parent": "AMAZON.COM, INC.",
     "sponsor": null,
-    "status": "independent",
+    "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-09-16",
+     "status": "ISSUED",
+     "says": "AMAZON.COM, INC."
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "AMAZON.COM, INC.",
+    "as_of": "2026-09-16",
+    "status": "ISSUED",
+    "entity": "AMAZON WEB SERVICES, INC.",
+    "lei": "2549000I2PRQGGIGCA75",
+    "direct_parent": "AMAZON.COM, INC."
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P03": {
    "parent": "amazon",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "Twitch Interactive",
-    "contracting_entity": "Twitch Interactive, Inc.",
-    "contracting_lei": "254900S5FQVEIQC7G353",
+    "registry_candidate": "Twitch Interactive, Inc.",
+    "candidate_lei": "254900S5FQVEIQC7G353",
     "direct_parent": "AMAZON.COM, INC.",
-    "ultimate_accounting_parent": "amazon",
+    "ultimate_accounting_parent": "AMAZON.COM, INC.",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-06-16",
+     "status": "ISSUED",
+     "says": "AMAZON.COM, INC."
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.polaris7.io/who-owns/twitch"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "AMAZON.COM, INC.",
+    "as_of": "2026-06-16",
+    "status": "ISSUED",
+    "entity": "Twitch Interactive, Inc.",
+    "lei": "254900S5FQVEIQC7G353",
+    "direct_parent": "AMAZON.COM, INC."
+   },
+   "web": {
+    "top": "amazon",
+    "top_domains": 1,
+    "urls": [
+     "https://www.polaris7.io/who-owns/twitch"
+    ]
+   }
   },
   "P04": {
    "parent": "microsoft",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "LinkedIn Corporation",
-    "contracting_entity": "LINKEDIN CORPORATION",
-    "contracting_lei": "5493001S6ND3ULAKYF67",
+    "registry_candidate": "LINKEDIN CORPORATION",
+    "candidate_lei": "5493001S6ND3ULAKYF67",
     "direct_parent": "MICROSOFT CORPORATION",
-    "ultimate_accounting_parent": "microsoft",
+    "ultimate_accounting_parent": "MICROSOFT CORPORATION",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-08-11",
+     "status": "ISSUED",
+     "says": "MICROSOFT CORPORATION"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/LinkedIn",
+      "https://www.whobrands.com/brands/linkedin"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "MICROSOFT CORPORATION",
+    "as_of": "2026-08-11",
+    "status": "ISSUED",
+    "entity": "LINKEDIN CORPORATION",
+    "lei": "5493001S6ND3ULAKYF67",
+    "direct_parent": "MICROSOFT CORPORATION"
+   },
+   "web": {
+    "top": "microsoft",
+    "top_domains": 3,
+    "urls": [
+     "https://en.wikipedia.org/wiki/LinkedIn",
+     "https://www.whobrands.com/brands/linkedin",
+     "https://www.linkedin.com/pulse/who-owns-linkedin-ms-quickspace-ltd-5nwuf"
+    ]
+   }
   },
   "P05": {
    "parent": "microsoft",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "GitHub",
-    "contracting_entity": "GITHUB INC",
-    "contracting_lei": "6354003LMZZAKOPXLX69",
+    "registry_candidate": "GITHUB INC",
+    "candidate_lei": "6354003LMZZAKOPXLX69",
     "direct_parent": "MICROSOFT CORPORATION",
-    "ultimate_accounting_parent": "microsoft",
+    "ultimate_accounting_parent": "MICROSOFT CORPORATION",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-02-06",
+     "status": "ISSUED",
+     "says": "MICROSOFT CORPORATION"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://whoistheownerof.com/who-owns-github-complete-story-2026/",
+      "https://brandtree.org/brand/github"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "MICROSOFT CORPORATION",
+    "as_of": "2026-02-06",
+    "status": "ISSUED",
+    "entity": "GITHUB INC",
+    "lei": "6354003LMZZAKOPXLX69",
+    "direct_parent": "MICROSOFT CORPORATION"
+   },
+   "web": {
+    "top": "microsoft",
+    "top_domains": 2,
+    "urls": [
+     "https://whoistheownerof.com/who-owns-github-complete-story-2026/",
+     "https://brandtree.org/brand/github"
+    ]
+   }
   },
   "P10": {
    "parent": "ibm",
@@ -856,51 +961,153 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Red Hat",
-    "contracting_entity": "RED HAT, LLC",
-    "contracting_lei": "08C2IQ0VM1B2PBTVHC56",
+    "registry_candidate": "RED HAT, LLC",
+    "candidate_lei": "08C2IQ0VM1B2PBTVHC56",
     "direct_parent": null,
-    "ultimate_accounting_parent": "ibm",
+    "ultimate_accounting_parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-02-06",
+     "status": "ISSUED",
+     "says": "INTERNATIONAL BUSINESS MACHINES CORPORATION"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Red_Hat",
+      "https://www.redhat.com/en/ibm"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+    "as_of": "2026-02-06",
+    "status": "ISSUED",
+    "entity": "RED HAT, LLC",
+    "lei": "08C2IQ0VM1B2PBTVHC56",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "ibm",
+    "top_domains": 4,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Red_Hat",
+     "https://www.redhat.com/en/ibm",
+     "https://www.investopedia.com/companies-owned-by-ibm-5092453"
+    ]
+   }
   },
   "P12": {
    "parent": "broadcom",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "VMware",
-    "contracting_entity": "VMWARE LLC",
-    "contracting_lei": "549300BUDHS3LRWBE814",
+    "registry_candidate": "VMWARE LLC",
+    "candidate_lei": "549300BUDHS3LRWBE814",
     "direct_parent": null,
-    "ultimate_accounting_parent": "broadcom",
+    "ultimate_accounting_parent": "BROADCOM INC.",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-08-17",
+     "status": "ISSUED",
+     "says": "BROADCOM INC."
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/VMware",
+      "https://brandtree.org/brand/vmware"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "BROADCOM INC.",
+    "as_of": "2026-08-17",
+    "status": "ISSUED",
+    "entity": "VMWARE LLC",
+    "lei": "549300BUDHS3LRWBE814",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "broadcom",
+    "top_domains": 3,
+    "urls": [
+     "https://en.wikipedia.org/wiki/VMware",
+     "https://brandtree.org/brand/vmware",
+     "https://www.whobrands.com/brands/vmware"
+    ]
+   }
   },
   "P13": {
    "parent": "cisco",
-   "grade": "corroborated",
+   "grade": "registry",
    "path": "registry+web",
    "needs_review": false,
    "review_reason": null,
    "roles": {
     "commercial_name": "Splunk",
-    "contracting_entity": "SPLUNK LLC",
-    "contracting_lei": "549300XGDSGBP6UEI867",
+    "registry_candidate": "SPLUNK LLC",
+    "candidate_lei": "549300XGDSGBP6UEI867",
     "direct_parent": "CISCO SYSTEMS, INC.",
-    "ultimate_accounting_parent": "cisco",
+    "ultimate_accounting_parent": "CISCO SYSTEMS, INC.",
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "registry",
+     "as_of": "2026-02-11",
+     "status": "ISSUED",
+     "says": "CISCO SYSTEMS, INC."
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Splunk",
+      "https://www.whobrands.com/brands/splunk"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "parent",
+    "parent": "CISCO SYSTEMS, INC.",
+    "as_of": "2026-02-11",
+    "status": "ISSUED",
+    "entity": "SPLUNK LLC",
+    "lei": "549300XGDSGBP6UEI867",
+    "direct_parent": "CISCO SYSTEMS, INC."
+   },
+   "web": {
+    "top": "cisco",
+    "top_domains": 4,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Splunk",
+     "https://www.whobrands.com/brands/splunk",
+     "https://brandtree.org/brand/splunk"
+    ]
+   }
   },
   "P02": {
    "parent": "amazon",
@@ -910,15 +1117,42 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Whole Foods Market",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "amazon",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000143/amzn-201711138ka.htm",
+     "status": "verified",
+     "quote": "(\u201cAmazon\u201d) filed with the Securities and Exchange Commission a Current Report on Form 8-K (the \u201cInitial 8-K\u201d) to disclose that it had completed its previously announced acquisition of Whole Foods Market, Inc.",
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.whobrands.com/brands/whole-foods"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "amazon",
+    "top_domains": 1,
+    "urls": [
+     "https://www.whobrands.com/brands/whole-foods"
+    ]
+   }
   },
   "P06": {
    "parent": "microsoft",
@@ -928,15 +1162,45 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Nuance Communications",
-    "contracting_entity": "Nuance Communications, Inc.",
-    "contracting_lei": "AEMSOT3SS15TNMJCE605",
+    "registry_candidate": "Nuance Communications, Inc.",
+    "candidate_lei": "AEMSOT3SS15TNMJCE605",
     "direct_parent": null,
-    "ultimate_accounting_parent": "microsoft",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://news.microsoft.com/source/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/",
+     "status": "verified",
+     "quote": "REDMOND, Wash. \u2014 March 4, 2022 \u2014 Microsoft Corp (Nasdaq: MSFT) on Friday announced the completion of its acquisition of Nuance Communications Inc. (Nasdaq: NUAN), a leader in conversational AI and ambient intelligence across industries including healthcare, financial services, retail and telecommunications.",
+     "year": 2022
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.sri.com/press/press-release/sri-international-spinoff-nuance-communications-acquired-by-microsoft-for-19-7-billion/"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no_relationship_record",
+    "entity": "Nuance Communications, Inc.",
+    "lei": "AEMSOT3SS15TNMJCE605",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "microsoft",
+    "top_domains": 1,
+    "urls": [
+     "https://www.sri.com/press/press-release/sri-international-spinoff-nuance-communications-acquired-by-microsoft-for-19-7-billion/"
+    ]
+   }
   },
   "P07": {
    "parent": "salesforce",
@@ -946,17 +1210,58 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Slack Technologies",
-    "contracting_entity": "SLACK TECHNOLOGIES, INC.",
-    "contracting_lei": "549300VIZRB02KN4IJ45",
+    "registry_candidate": "SLACK TECHNOLOGIES, INC.",
+    "candidate_lei": "549300VIZRB02KN4IJ45",
     "direct_parent": null,
-    "ultimate_accounting_parent": "salesforce",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/",
+     "status": "verified",
+     "quote": "SAN FRANCISCO, July 21, 2021\u2014Salesforce (NYSE: CRM), the global leader in CRM, today announced it has completed its acquisition of Slack Technologies, Inc.",
+     "year": 2021
+    },
+    {
+     "type": "registry",
+     "as_of": "2023-08-04",
+     "status": "LAPSED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Slack_(software)",
+      "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2023-08-04",
+    "status": "LAPSED",
+    "entity": "SLACK TECHNOLOGIES, INC.",
+    "lei": "549300VIZRB02KN4IJ45",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "salesforce",
+    "top_domains": 4,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Slack_(software)",
+     "https://slack.com/blog/news/salesforce-completes-acquisition-of-slack",
+     "https://www.sec.gov/Archives/edgar/data/1764925/000119312521220234/d171429d8k.htm"
+    ]
+   }
   },
   "P08": {
    "parent": "salesforce",
@@ -966,17 +1271,58 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Tableau Software",
-    "contracting_entity": "TABLEAU SOFTWARE, LLC",
-    "contracting_lei": "549300UGJZN4EZQWSE86",
+    "registry_candidate": "TABLEAU SOFTWARE, LLC",
+    "candidate_lei": "549300UGJZN4EZQWSE86",
     "direct_parent": null,
-    "ultimate_accounting_parent": "salesforce",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://investor.salesforce.com/news/news-details/2019/Salesforce-Completes-Acquisition-of-Tableau/default.aspx",
+     "status": "verified",
+     "quote": "1, 2019 /PRNewswire/ -- Salesforce (NYSE: CRM), the global leader in CRM, today announced it has completed its acquisition of Tableau Software, bringing together the world's 1 CRM with the world's 1 analytics platform.",
+     "year": 2019
+    },
+    {
+     "type": "registry",
+     "as_of": "2024-09-25",
+     "status": "LAPSED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandtree.org/brand/tableau",
+      "https://www.whobrands.com/brands/tableau"
+     ],
+     "independent_domains": 4
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2024-09-25",
+    "status": "LAPSED",
+    "entity": "TABLEAU SOFTWARE, LLC",
+    "lei": "549300UGJZN4EZQWSE86",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "salesforce",
+    "top_domains": 4,
+    "urls": [
+     "https://brandtree.org/brand/tableau",
+     "https://www.whobrands.com/brands/tableau",
+     "https://fourweekmba.com/who-owns-tableau/"
+    ]
+   }
   },
   "P09": {
    "parent": "salesforce",
@@ -986,15 +1332,42 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Informatica",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "salesforce",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-Completes-Acquisition-of-Informatica/default.aspx",
+     "status": "verified",
+     "quote": "Salesforce Completes Acquisition of Informatica",
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandtree.org/brand/informatica"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "salesforce",
+    "top_domains": 1,
+    "urls": [
+     "https://brandtree.org/brand/informatica"
+    ]
+   }
   },
   "P11": {
    "parent": "ibm",
@@ -1004,17 +1377,58 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "HashiCorp",
-    "contracting_entity": "HASHICORP, INC.",
-    "contracting_lei": "549300XGOB9ZFQHMIP56",
+    "registry_candidate": "HASHICORP, INC.",
+    "candidate_lei": "549300XGOB9ZFQHMIP56",
     "direct_parent": null,
-    "ultimate_accounting_parent": "ibm",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform",
+     "status": "verified",
+     "quote": "27, 2025 /PRNewswire/ -- IBM (NYSE: IBM) today announced it has completed its acquisition of HashiCorp, whose products automate and secure the infrastructure that underpins hybrid cloud applications and generative AI.",
+     "year": 2025
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-01-29",
+     "status": "LAPSED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/HashiCorp",
+      "https://www.polaris7.io/who-owns/hashicorp-inc"
+     ],
+     "independent_domains": 3
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2026-01-29",
+    "status": "LAPSED",
+    "entity": "HASHICORP, INC.",
+    "lei": "549300XGOB9ZFQHMIP56",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "ibm",
+    "top_domains": 3,
+    "urls": [
+     "https://en.wikipedia.org/wiki/HashiCorp",
+     "https://www.polaris7.io/who-owns/hashicorp-inc",
+     "https://mergr.com/company/hashicorp/ownership"
+    ]
+   }
   },
   "P14": {
    "parent": "hpe",
@@ -1024,17 +1438,57 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Juniper Networks",
-    "contracting_entity": "JUNIPER NETWORKS, INC.",
-    "contracting_lei": "AUHIXNGG7U2U7JEHM527",
+    "registry_candidate": "JUNIPER NETWORKS, INC.",
+    "candidate_lei": "AUHIXNGG7U2U7JEHM527",
     "direct_parent": null,
-    "ultimate_accounting_parent": "hpe",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.hpe.com/us/en/newsroom/press-release/2025/07/hewlett-packard-enterprise-closes-acquisition-of-juniper-networks-to-offer-industry-leading-comprehensive-cloud-native-ai-driven-portfolio.html",
+     "status": "verified",
+     "quote": "Hewlett Packard Enterprise closes acquisition of Juniper Networks to offer industry-leading comprehensive, cloud-native, AI-driven portfolio",
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-09-04",
+     "status": "ISSUED",
+     "says": "no parent (NATURAL_PERSONS)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://www.whobrands.com/brands/juniper",
+      "https://mergr.com/company/juniper-networks/ownership"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NATURAL_PERSONS",
+    "as_of": "2026-09-04",
+    "status": "ISSUED",
+    "entity": "JUNIPER NETWORKS, INC.",
+    "lei": "AUHIXNGG7U2U7JEHM527",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "hewlett",
+    "top_domains": 2,
+    "urls": [
+     "https://www.whobrands.com/brands/juniper",
+     "https://mergr.com/company/juniper-networks/ownership"
+    ]
+   }
   },
   "P15": {
    "parent": "alphabet",
@@ -1044,15 +1498,44 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Google Cloud",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://abc.xyz/investor/faqs-and-general-information/",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://brandtree.org/brand/google-cloud",
+      "https://www.whobrands.com/brands/google-cloud"
+     ],
+     "independent_domains": 2
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": "alphabet",
+    "top_domains": 2,
+    "urls": [
+     "https://brandtree.org/brand/google-cloud",
+     "https://www.whobrands.com/brands/google-cloud"
+    ]
+   }
   },
   "P16": {
    "parent": "alphabet",
@@ -1062,35 +1545,102 @@
    "review_reason": "grade cited: evidence does not prove the relationship",
    "roles": {
     "commercial_name": "Mandiant",
-    "contracting_entity": "MANDIANT, INC.",
-    "contracting_lei": "549300E9D2UJUFLLY524",
+    "registry_candidate": "MANDIANT, INC.",
+    "candidate_lei": "549300E9D2UJUFLLY524",
     "direct_parent": null,
-    "ultimate_accounting_parent": "alphabet",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "resolved",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
    "flags": [
     "registry_lags_deal"
-   ]
+   ],
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.googlecloudpresscorner.com/2022-09-12-Google-Completes-Acquisition-of-Mandiant",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-07-31",
+     "status": "LAPSED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    },
+    {
+     "type": "web_search",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Mandiant"
+     ],
+     "independent_domains": 1
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-07-31",
+    "status": "LAPSED",
+    "entity": "MANDIANT, INC.",
+    "lei": "549300E9D2UJUFLLY524",
+    "direct_parent": null
+   },
+   "web": {
+    "top": "google",
+    "top_domains": 1,
+    "urls": [
+     "https://en.wikipedia.org/wiki/Mandiant"
+    ]
+   }
   },
   "P17": {
    "parent": "twilio",
-   "grade": "independent_listed",
+   "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Twilio",
-    "contracting_entity": "TWILIO INC.",
-    "contracting_lei": "5493004W8TRGD63APX93",
+    "registry_candidate": "TWILIO INC.",
+    "candidate_lei": "5493004W8TRGD63APX93",
     "direct_parent": null,
-    "ultimate_accounting_parent": "twilio",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-03-04",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-03-04",
+    "status": "ISSUED",
+    "entity": "TWILIO INC.",
+    "lei": "5493004W8TRGD63APX93",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P18": {
    "parent": "twilio",
@@ -1100,15 +1650,33 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Segment",
-    "contracting_entity": null,
-    "contracting_lei": null,
+    "registry_candidate": null,
+    "candidate_lei": null,
     "direct_parent": null,
-    "ultimate_accounting_parent": "twilio",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-segment-market-leading-customer-data-platform",
+     "status": "verified",
+     "quote": "Twilio Completes Acquisition of Segment, the Market-leading Customer Data Platform",
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "no LEI found"
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P19": {
    "parent": "silverlake",
@@ -1118,33 +1686,83 @@
    "review_reason": null,
    "roles": {
     "commercial_name": "Qualtrics",
-    "contracting_entity": "QUALTRICS, LLC",
-    "contracting_lei": "254900BWTXMMDWCBEN22",
+    "registry_candidate": "QUALTRICS, LLC",
+    "candidate_lei": "254900BWTXMMDWCBEN22",
     "direct_parent": null,
-    "ultimate_accounting_parent": "silverlake",
-    "sponsor": null,
+    "ultimate_accounting_parent": null,
+    "sponsor": "silverlake",
     "status": "resolved",
     "independence_note": null
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.cppinvestments.com/newsroom/silver-lake-and-cpp-investments-complete-acquisition-of-qualtrics/",
+     "status": "verified",
+     "quote": "Silver Lake and CPP Investments Complete Acquisition of Qualtrics",
+     "year": null
+    }
+   ],
+   "registry": {
+    "kind": "silent",
+    "why": "NON_PUBLIC",
+    "entity": "QUALTRICS, LLC",
+    "lei": "254900BWTXMMDWCBEN22",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   },
   "P20": {
    "parent": "datadog",
    "grade": "independent_as_reported",
    "path": "registry_exception_not_proof",
-   "needs_review": false,
-   "review_reason": null,
+   "needs_review": true,
+   "review_reason": "requires a registry parent or a checked relationship quote",
    "roles": {
     "commercial_name": "Datadog",
-    "contracting_entity": "DATADOG, INC.",
-    "contracting_lei": "549300F6JNO0KRPO1K63",
+    "registry_candidate": "DATADOG, INC.",
+    "candidate_lei": "549300F6JNO0KRPO1K63",
     "direct_parent": null,
-    "ultimate_accounting_parent": "datadog",
+    "ultimate_accounting_parent": null,
     "sponsor": null,
-    "status": "independent",
+    "status": "unresolved",
     "independence_note": "registry reports no parent; that is not proof of independence"
    },
-   "flags": null
+   "flags": null,
+   "evidence": [
+    {
+     "type": "agent_citation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+     "status": "no_supporting_quote",
+     "quote": null,
+     "year": null
+    },
+    {
+     "type": "registry",
+     "as_of": "2026-12-16",
+     "status": "ISSUED",
+     "says": "no parent (NON_CONSOLIDATING)"
+    }
+   ],
+   "registry": {
+    "kind": "no_parent",
+    "reason": "NON_CONSOLIDATING",
+    "as_of": "2026-12-16",
+    "status": "ISSUED",
+    "entity": "DATADOG, INC.",
+    "lei": "549300F6JNO0KRPO1K63",
+    "direct_parent": null
+   },
+   "web": {
+    "top": null,
+    "top_domains": 0,
+    "urls": []
+   }
   }
  },
  "esc_c": [
@@ -1183,5 +1801,21 @@
   "P18",
   "P19",
   "P20"
- ]
+ ],
+ "date": "2026-12-21",
+ "recomputed_from_cache": true,
+ "code_sha": "",
+ "billed": {
+  "agent_runs": 0,
+  "api_calls": 0
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 40,
+   "standard": 0
+  },
+  "extract_calls": 13,
+  "agent_runs": {},
+  "cache_hits": 53
+ }
 }

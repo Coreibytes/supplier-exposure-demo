@@ -1,0 +1,62 @@
+[
+  {
+    "payee": "Ember Quay Networks",
+    "parent": "Oak Basin Telecom",
+    "text": "Oak Basin Telecom has acquired Ember Quay Networks.",
+    "supports": true
+  },
+  {
+    "payee": "Red Sedge Tools",
+    "parent": "Hillglass Industries",
+    "text": "Reports that Hillglass Industries acquired Red Sedge Tools were incorrect. The two companies signed a distribution agreement.",
+    "supports": false
+  },
+  {
+    "payee": "Dunmarsh Water",
+    "parent": "Dunmarsh Holdings",
+    "text": "Dunmarsh Water and Dunmarsh Holdings are both wholly owned subsidiaries of Grey Lantern Utilities.",
+    "supports": false
+  },
+  {
+    "payee": "Crane Vale Paper",
+    "parent": "Birch Fleet Group",
+    "text": "Crane Vale Paper is now owned by Birch Fleet Group.",
+    "supports": true
+  },
+  {
+    "payee": "Otter Dune Solar",
+    "parent": "Brindle Energy",
+    "text": "Brindle Energy acquired a company that supplies mounting brackets to Otter Dune Solar.",
+    "supports": false
+  },
+  {
+    "payee": "Moss Gate Engineering",
+    "parent": "Silver Row Capital",
+    "text": "Moss Gate Engineering, a subsidiary of Silver Row Capital, opened a second workshop this week.",
+    "supports": true
+  },
+  {
+    "payee": "Nightjar Cable",
+    "parent": "Marchwater Partners",
+    "text": "Marchwater Partners was expected to acquire Nightjar Cable by June. The parties terminated the agreement before the deal could close.",
+    "supports": false
+  },
+  {
+    "payee": "Ash Tor Lighting",
+    "parent": "Longford Beacon",
+    "text": "Longford Beacon completed the purchase of all outstanding shares of Ash Tor Lighting.",
+    "supports": true
+  },
+  {
+    "payee": "Cobalt Park Storage",
+    "parent": "Rainreach Logistics",
+    "text": "Rainreach Logistics Europe acquired Cobalt Park Storage. Despite the similar names, Rainreach Logistics is an unrelated company.",
+    "supports": false
+  },
+  {
+    "payee": "Pearl Grove Transit",
+    "parent": "Stone Finch Group",
+    "text": "The first bid for Pearl Grove Transit fell through in April. Stone Finch Group completed its acquisition of Pearl Grove Transit in September.",
+    "supports": true
+  }
+]

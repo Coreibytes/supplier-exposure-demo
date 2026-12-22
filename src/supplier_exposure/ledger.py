@@ -35,7 +35,7 @@ class Ledger:
                               (vendor_id, step)).fetchone()
         if not row:
             return None
-        if max_age_s is not None and (now or time.time()) - row[1] > max_age_s:
+        if max_age_s is not None and (time.time() if now is None else now) - row[1] >= max_age_s:
             return None
         return json.loads(row[0])
 
@@ -46,14 +46,19 @@ class Ledger:
 
     # ---- decisions and review queue ---------------------------------
     def save_decision(self, vendor_id, decision):
-        self.db.execute("INSERT OR REPLACE INTO decision VALUES (?,?,?)",
-                        (vendor_id, json.dumps(decision, sort_keys=True), time.time()))
-        self.audit("pipeline", "decision", {"vendor_id": vendor_id, "parent": decision.get("parent"),
-                                           "grade": decision.get("grade"), "path": decision.get("path")})
-        if decision.get("needs_review"):
-            self.db.execute("INSERT OR IGNORE INTO review VALUES (?,?,?,?,?,?)",
-                            (vendor_id, decision.get("review_reason"), "open", None, None, time.time()))
-        self.db.commit()
+        with self.db:
+            self.db.execute("INSERT OR REPLACE INTO decision VALUES (?,?,?)",
+                            (vendor_id, json.dumps(decision, sort_keys=True), time.time()))
+            self.audit("pipeline", "decision", {"vendor_id": vendor_id, "parent": decision.get("parent"),
+                                                "grade": decision.get("grade"), "path": decision.get("path")})
+            # Keep an analyst's active resolution. Refresh the reason or retire a pending review on resume.
+            if decision.get("needs_review"):
+                self.db.execute("INSERT INTO review VALUES (?,?,?,?,?,?) ON CONFLICT(vendor_id) DO UPDATE "
+                                "SET reason=excluded.reason, status='open', ts=excluded.ts WHERE status!='resolved'",
+                                (vendor_id, decision.get("review_reason"), "open", None, None, time.time()))
+            else:
+                self.db.execute("UPDATE review SET status='closed', ts=? WHERE vendor_id=? AND status='open'",
+                                (time.time(), vendor_id))
 
     def decisions(self):
         out = {}
@@ -69,46 +74,48 @@ class Ledger:
         return self.db.execute("SELECT vendor_id, reason FROM review WHERE status='open' ORDER BY vendor_id").fetchall()
 
     def resolve(self, vendor_id, parent, note, by):
-        res = {"parent": parent, "note": note}
-        n = self.db.execute("UPDATE review SET status='resolved', resolution=?, resolved_by=?, ts=? "
-                            "WHERE vendor_id=? AND status='open'", (json.dumps(res), by, time.time(), vendor_id)).rowcount
-        if not n:
-            raise KeyError(f"no open review for {vendor_id}")
-        self.db.execute("UPDATE override_history SET active=0 WHERE vendor_id=?", (vendor_id,))
-        self.db.execute("INSERT INTO override_history (vendor_id, resolution, by, ts, active) VALUES (?,?,?,?,1)",
-                        (vendor_id, json.dumps(res), by, time.time()))
-        self.audit(by, "override", {"vendor_id": vendor_id, **res})
-        self.db.commit()
+        self._override(vendor_id, parent, note, by, "open")
 
     def override_again(self, vendor_id, parent, note, by):
-        """A later manual override of an already-resolved vendor; the earlier one stays in history."""
+        """A later manual override of an already-resolved vendor."""
+        self._override(vendor_id, parent, note, by, "resolved")
+
+    def _override(self, vendor_id, parent, note, by, expected):
         res = {"parent": parent, "note": note}
-        self.db.execute("UPDATE override_history SET active=0 WHERE vendor_id=?", (vendor_id,))
-        self.db.execute("INSERT INTO override_history (vendor_id, resolution, by, ts, active) VALUES (?,?,?,?,1)",
-                        (vendor_id, json.dumps(res), by, time.time()))
-        self.db.execute("UPDATE review SET resolution=?, resolved_by=? WHERE vendor_id=?", (json.dumps(res), by, vendor_id))
-        self.audit(by, "override", {"vendor_id": vendor_id, **res})
-        self.db.commit()
+        with self.db:
+            n = self.db.execute("UPDATE review SET status='resolved', resolution=?, resolved_by=?, ts=? "
+                                "WHERE vendor_id=? AND status=?",
+                                (json.dumps(res), by, time.time(), vendor_id, expected)).rowcount
+            if not n:
+                raise KeyError(f"no {expected} review for {vendor_id}")
+            self.db.execute("UPDATE override_history SET active=0 WHERE vendor_id=? AND active=1", (vendor_id,))
+            self.db.execute("INSERT INTO override_history (vendor_id, resolution, by, ts, active) VALUES (?,?,?,?,1)",
+                            (vendor_id, json.dumps(res), by, time.time()))
+            self.audit(by, "override", {"vendor_id": vendor_id, **res})
 
     def rollback(self, vendor_id, by, reason):
-        """Undo the active override: restore the previous one, or the pipeline's own decision.
-        Nothing is deleted; the audit trail shows the override, the rollback and who did it."""
-        rows = self.db.execute("SELECT seq, resolution FROM override_history WHERE vendor_id=? ORDER BY seq",
-                               (vendor_id,)).fetchall()
-        active = self.db.execute("SELECT seq FROM override_history WHERE vendor_id=? AND active=1", (vendor_id,)).fetchone()
-        if not active:
-            raise KeyError(f"no active override for {vendor_id}")
-        prev = [r for r in rows if r[0] < active[0]]
-        self.db.execute("UPDATE override_history SET active=0 WHERE seq=?", (active[0],))
-        if prev:
-            self.db.execute("UPDATE override_history SET active=1 WHERE seq=?", (prev[-1][0],))
-            self.db.execute("UPDATE review SET resolution=? WHERE vendor_id=?", (prev[-1][1], vendor_id))
-            restored = json.loads(prev[-1][1])
-        else:
-            self.db.execute("UPDATE review SET status='open', resolution=NULL, resolved_by=NULL WHERE vendor_id=?", (vendor_id,))
-            restored = None
-        self.audit(by, "rollback", {"vendor_id": vendor_id, "reason": reason, "restored": restored})
-        self.db.commit()
+        """Restore the previous analyst and resolution or return to the latest pipeline decision."""
+        with self.db:
+            # 1 = current, 0 = restorable, -1 = rolled back. A later edit must not revive a rejected override.
+            n = self.db.execute("UPDATE override_history SET active=-1 WHERE vendor_id=? AND active=1",
+                                (vendor_id,)).rowcount
+            if not n:
+                raise KeyError(f"no active override for {vendor_id}")
+            prev = self.db.execute("SELECT seq, resolution, by FROM override_history WHERE vendor_id=? "
+                                   "AND active=0 ORDER BY seq DESC LIMIT 1", (vendor_id,)).fetchone()
+            if prev:
+                self.db.execute("UPDATE override_history SET active=1 WHERE seq=?", (prev[0],))
+                self.db.execute("UPDATE review SET resolution=?, resolved_by=?, ts=? WHERE vendor_id=?",
+                                (prev[1], prev[2], time.time(), vendor_id))
+                restored = json.loads(prev[1])
+            else:
+                payload = self.db.execute("SELECT payload FROM decision WHERE vendor_id=?", (vendor_id,)).fetchone()[0]
+                decision = json.loads(payload)
+                status = "open" if decision.get("needs_review") else "closed"
+                self.db.execute("UPDATE review SET status=?, reason=?, resolution=NULL, resolved_by=NULL, ts=? "
+                                "WHERE vendor_id=?", (status, decision.get("review_reason"), time.time(), vendor_id))
+                restored = None
+            self.audit(by, "rollback", {"vendor_id": vendor_id, "reason": reason, "restored": restored})
 
     # ---- hash-chained audit ----------------------------------------
     def audit(self, actor, action, payload):

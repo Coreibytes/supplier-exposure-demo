@@ -25,20 +25,22 @@ def registry_view(rec):
     return {"kind": "silent", "why": rec.get("exception") or "no relationship record", **base}
 
 
-SPONSORS = {"blackstone", "vista", "thoma", "silver", "permira", "hellman", "clearlake", "insight", "kkr", "carlyle",
+SPONSORS = {"silverlake", "turn", "blackstone", "vista", "thoma", "silver", "permira", "hellman", "clearlake", "insight", "kkr", "carlyle",
             "apollo", "tpg", "bain", "advent", "warburg", "francisco", "stg", "ta", "genstar", "veritas"}
 
 
 def roles(payee, d, reg):
     """Ownership is not one field. Keep the roles apart so each can be wrong, or unknown, separately."""
-    parent = d.get("parent")
+    parent = None if d.get("needs_review") else d.get("parent")
+    independent = d.get("agent_relationship") == "independent" or d.get("renamed_to") or (
+        parent == extract.key(payee["payee_name"]) and len(payee["payee_name"].split()) == 1)
     return {
         "commercial_name": payee["payee_name"],
-        "contracting_entity": reg.get("entity"), "contracting_lei": reg.get("lei"),
+        "registry_candidate": reg.get("entity"), "candidate_lei": reg.get("lei"),
         "direct_parent": reg.get("direct_parent"),
-        "ultimate_accounting_parent": parent,
-        "sponsor": parent if parent in SPONSORS else None,
-        "status": "unresolved" if not parent else ("independent" if parent == extract.key(payee["payee_name"]) else "resolved"),
+        "ultimate_accounting_parent": reg.get("parent") if parent and not independent else None,
+        "sponsor": parent if not independent and parent in SPONSORS else None,
+        "status": "unresolved" if not parent else ("independent" if independent else "resolved"),
         "independence_note": ("registry reports no parent; that is not proof of independence"
                               if reg.get("kind") == "no_parent" else (f"renamed: now {d['renamed_to']}" if d.get("renamed_to") else None)),
     }
@@ -56,6 +58,12 @@ def identity_ambiguous(payee_name, reg):
     return len(toks) <= 3 and any(t in DESCRIPTORS for t in toks) and reg.get("kind") != "parent"
 
 
+def owner_group(token):
+    # Display aliases shared across policies, independent of any vendor verdict.
+    return {"international": "ibm", "google": "alphabet", "facebook": "meta",
+            "hewlett": "hpe", "silver": "silverlake"}.get(token, token)
+
+
 def route(payee_name, reg, web, evidence_policy="standard"):
     """Decide whether cheap evidence is enough or the agent is needed.
     Returns (accept: bool, path: str, parent_key: str|None)."""
@@ -64,7 +72,7 @@ def route(payee_name, reg, web, evidence_policy="standard"):
     web_ok = bool(web) and web.get("sufficient", False)
     if reg["kind"] == "parent":
         rk = extract.key(reg["parent"])
-        if wk and wk != rk and web_ok:
+        if wk and owner_group(wk) != owner_group(rk) and (web_ok or web.get("top_domains", 0) >= 2):
             return False, "conflict:registry_vs_web", None
         return True, "registry+web" if wk == rk else "registry", rk
     if reg["kind"] == "no_parent":
@@ -81,7 +89,7 @@ def route(payee_name, reg, web, evidence_policy="standard"):
     return False, "thin_evidence", None
 
 
-def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verification=None):
+def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verification=None, evidence_policy="standard"):
     """Build the decision record and its grade."""
     d = {"payee": payee["payee_name"], "path": path, "registry": reg, "web": {k: web.get(k) for k in ("top", "top_domains", "urls")} if web else None}
     d["evidence"] = []
@@ -93,12 +101,12 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
                  agent_relationship=rel)
         v = verification or {}
         d["evidence"].append({"type": "agent_citation", **v})
-        ok = v.get("status") in ("verified", "verified_by_name")
+        ok = v.get("status") == "verified" and v.get("quote") and v.get("url")
         if parent and ok:
             d["grade"] = "verified"
         elif parent and reg["kind"] == "parent" and extract.key(reg["parent"]) == parent:
             d["grade"] = "corroborated"
-        elif parent and rel == "independent" and v.get("status") == "listed":
+        elif parent and rel == "independent" and reg["kind"] == "no_parent" and v.get("status") == "listed":
             d["grade"] = "independent_listed"
         elif parent and rel == "independent" and reg["kind"] == "no_parent":
             d["grade"] = "independent_as_reported"
@@ -114,9 +122,7 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
         d["escalated"] = True
     else:
         d.update(parent=canon(parent_key, aliases) if parent_key else None, escalated=False)
-        if path.startswith("registry+web"):
-            d["grade"] = "corroborated"
-        elif path == "registry":
+        if path in ("registry+web", "registry"):
             d["grade"] = "registry"
         elif path == "web_two_domains":
             d["grade"] = "corroborated"
@@ -128,8 +134,8 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
     if web and web.get("urls"):
         d["evidence"].append({"type": "web_search", "urls": web["urls"][:2], "independent_domains": web.get("top_domains")})
     renamed = (web or {}).get("renamed_to") or []
-    if d.get("parent") in renamed:  # the "parent" is the vendor's own new name
-        d.update(parent=extract.key(payee["payee_name"]), renamed_to=d["parent"], grade=d["grade"] if d["grade"] != "cited" else "corroborated")
+    if d.get("parent") in renamed and d.get("grade") != "unproven":  # the "parent" is the vendor's own new name
+        d.update(parent=extract.key(payee["payee_name"]), renamed_to=d["parent"], grade="rename_signal")
     # a generic name matches many companies; accept an answer only when two channels (web search and agent) agree
     if identity_ambiguous(payee["payee_name"], reg) and d.get("parent") and d.get("parent") != (web or {}).get("top"):
         d.update(grade="unproven", ambiguous_identity=True, parent_claimed=d["parent"], parent=None)
@@ -141,7 +147,11 @@ def finalize(payee, aliases, reg, web, path, parent_key, agent_row=None, verific
         reason = f"grade {d['grade']}: evidence does not prove the relationship"
     elif "registry_disagrees" in d.get("flags", []):
         reason = "registry and a verified source name different parents"
-    d["roles"] = roles(payee, d, reg)
+    elif reg.get("kind") == "parent" and reg.get("status") not in (None, "ISSUED"):
+        reason = "registry record is not current"
+    elif evidence_policy == "primary_required" and d["grade"] not in ("registry", "verified"):
+        reason = "requires a registry parent or a checked relationship quote"
     d["needs_review"] = bool(reason)
+    d["roles"] = roles(payee, d, reg)
     d["review_reason"] = reason
     return d

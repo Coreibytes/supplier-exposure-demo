@@ -144,14 +144,14 @@ def stale_cache():
     with tempfile.TemporaryDirectory() as t:
         led = Ledger(str(Path(t) / "l.db"))
         calls = []
-        def run(cache, max_age):
-            c = Nimble(api_key="k", cache_dir=Path(t) / cache, transport=fake_api(counter=calls), sleep=lambda s: None)
+        def run(max_age):
+            c = Nimble(api_key="k", cache_dir=Path(t) / "cache", transport=fake_api(counter=calls), sleep=lambda s: None)
             with mock.patch("supplier_exposure.registry.lookup", return_value=None):
                 pipeline.run(c, PAYEES, {}, led, agent_log={}, max_age_s=max_age)
             n = len([x for x in calls if x[1] == "/v2/search"]); calls.clear(); return n
-        first = run("c1", None)
-        within = run("c2", 90 * 86400)       # evidence is minutes old, policy is 90 days: reused
-        expired = run("c3", 0)               # policy says everything older than 0 s is stale: re-fetched
+        first = run(None)
+        within = run(90 * 86400)       # same disk cache, evidence within policy
+        expired = run(0)               # expire both the ledger steps and disk responses
         return {"injected": "freshness policy applied to evidence already on file", "behavior": f"first run {first} searches; within policy {within}; past policy {expired} (re-verified, not reused)",
                 "passed": first == 3 and within == 0 and expired == 3}
 
@@ -163,11 +163,13 @@ def bad_override_rolled_back():
         led.resolve("V1", "right-parent", "checked filing", "analyst_a")
         led.override_again("V1", "wrong-parent", "typo", "analyst_b")
         led.rollback("V1", "lead", "wrong entity")
-        cur = led.decisions()["V1"]["override"]["parent"]
+        decision_row = led.decisions()["V1"]
+        cur = decision_row["override"]["parent"]
         ok, _ = led.verify_audit()
         actions = [r[0] for r in led.db.execute("SELECT action FROM audit ORDER BY seq")]
         return {"injected": "second analyst overrides with the wrong parent", "behavior": f"rollback restored '{cur}'; audit chain intact={ok}; "
-                f"history: {actions}", "passed": cur == "right-parent" and ok and actions.count("override") == 2 and "rollback" in actions}
+                f"history: {actions}", "passed": cur == "right-parent" and decision_row["resolved_by"] == "analyst_a"
+                and ok and actions.count("override") == 2 and "rollback" in actions}
 
 
 def api_unavailable():
@@ -181,7 +183,8 @@ def api_unavailable():
             r2 = pipeline.run(c2, PAYEES, {}, led, agent_log={})
         retried = [x[2] for x in calls if x[1] == "/v2/search"]
         return {"injected": "Nimble returns 503 for one vendor's searches, then recovers", "behavior": f"first run status '{r1['status']}' (that vendor held for review, other work kept); resume made {len(retried)} search call(s), only for the failed vendor; final status '{r2['status']}'",
-                "passed": r1["status"] == "partial" and len(retried) == 1 and "Borealis" in retried[0] and r2["status"] == "complete"}
+                "passed": r1["status"] == "partial" and len(retried) == 1 and "Borealis" in retried[0]
+                and r2["status"] == "complete" and not led.open_reviews()}
 
 
 def data_change_alert():
@@ -216,3 +219,5 @@ if __name__ == "__main__":
     Path("runs/scenarios.json").write_text(json.dumps(res, indent=1))
     for r in res:
         print(("PASS " if r["passed"] else "FAIL ") + r["scenario"], "-", r["injected"], "=>", r["behavior"])
+    if not all(r["passed"] for r in res):
+        raise SystemExit(1)
