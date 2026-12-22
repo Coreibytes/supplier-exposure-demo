@@ -14,7 +14,7 @@ PRICES = {  # USD, from Nimble's public pricing page (checked 2026-12-21)
 }
 
 
-def load(data_dir="data"):
+def load(data_dir="data/pilot"):
     d = Path(data_dir)
     payees = list(csv.DictReader(open(d / "ledger.csv")))
     for p in payees:
@@ -45,13 +45,13 @@ def score(payees, key, result, usage=None):
     for p in payees:
         pid = p["payee_id"]
         pred = result["predictions"].get(pid, {})
-        pk = pred.get("parent") or extract.key(p["payee_name"])
-        canon = canonical(pk, aliases)
+        pk = pred.get("parent") if pred.get("claimed") else None
+        canon = canonical(pk, aliases) if pk else "own:" + pid
         want = truth[pid]["parent"]
         if canon == want:
             verdict = "correct"
             correct += 1
-        elif not pred.get("claimed"):
+        elif not pk:
             verdict = "missed"
             missed += 1
         else:

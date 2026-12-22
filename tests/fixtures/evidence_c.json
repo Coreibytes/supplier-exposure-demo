@@ -1,0 +1,74 @@
+[
+  {
+    "payee": "Wrenwick Industrial",
+    "parent": "Halberd Forge Group",
+    "text": "Wrenwick Industrial today announced that it has acquired Halberd Forge Group, adding two casting facilities to its Midwest operations.",
+    "supports": false
+  },
+  {
+    "payee": "Orchid Spur Logistics",
+    "parent": "Larchhaven Holdings",
+    "text": "Larchhaven Holdings completes acquisition of Orchid Spur Logistics",
+    "supports": true
+  },
+  {
+    "payee": "Rillmark Medical",
+    "parent": "Calveroak Health",
+    "text": "Calveroak Health has agreed to acquire Rillmark Medical in a cash transaction expected to close in the fourth quarter, subject to regulatory clearance.",
+    "supports": false
+  },
+  {
+    "payee": "Mallowstone Packaging",
+    "parent": "Finchrow Industries",
+    "text": "Mallowstone Packaging, a wholly owned subsidiary of Finchrow Industries, opened its new carton plant on Monday.",
+    "supports": true
+  },
+  {
+    "payee": "Driftvale Analytics",
+    "parent": "Cairnwell Systems",
+    "text": "Cairnwell Systems acquired Driftvale Analytics Europe, a regional distributor that operates independently of Driftvale Analytics.",
+    "supports": false
+  },
+  {
+    "payee": "Kestrelfen Foods",
+    "parent": "Briarwharf Brands",
+    "text": "Briarwharf Brands Acquires Kestrelfen Foods to Expand Its Frozen Breakfast Line",
+    "supports": true
+  },
+  {
+    "payee": "Silverrook Transit",
+    "parent": "Thornbay Mobility",
+    "text": "Shares of Silverrook Transit rose on speculation that Thornbay Mobility had acquired the company, a rumor both companies denied.",
+    "supports": false
+  },
+  {
+    "payee": "Maplequay Instruments",
+    "parent": "Sorrelgate Scientific",
+    "text": "Maplequay Instruments was acquired by Sorrelgate Scientific on September 18, the two companies confirmed in a joint statement.",
+    "supports": true
+  },
+  {
+    "payee": "Fallowcrest Networks",
+    "parent": "Pineharrow Telecom",
+    "text": "Pineharrow Telecom announced the purchase of Fallowcrest Networks’ fiber routes in three coastal counties.",
+    "supports": false
+  },
+  {
+    "payee": "Cloverheath Furnishings",
+    "parent": "Eastmere Housewares",
+    "text": "Eastmere Housewares now owns all outstanding shares of Cloverheath Furnishings following the close of its tender offer.",
+    "supports": true
+  },
+  {
+    "payee": "Emberwick Pumps",
+    "parent": "Quillport Engineering",
+    "text": "Quillport Engineering acquired an exclusive license to sell Emberwick Pumps products across the Nordic region.",
+    "supports": false
+  },
+  {
+    "payee": "Alderflint Software",
+    "parent": "Westbarrow Digital",
+    "text": "Westbarrow Digital announced today that it has acquired Alderflint Software, a provider of dispatch tools for field service teams.",
+    "supports": true
+  }
+]

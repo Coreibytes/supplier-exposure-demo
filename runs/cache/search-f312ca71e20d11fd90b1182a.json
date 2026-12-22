@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 6.67,
+ "request_id": "198c8cc8-3337-466d-bfb0-f6fe0a3b1c28",
+ "results": [
+  {
+   "content": "",
+   "description": "Sumo Logic today announced that Francisco Partners, a leading global investment firm that specializes in partnering with technology businesses, has completed its acquisition of the company.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Francisco Partners Completes Acquisition of Sumo Logic",
+   "url": "https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic"
+  },
+  {
+   "content": "",
+   "description": "Sumo Logic, Inc. is a cloud-based data analytics company, focusing on cybersecurity, security analytics and observability. [2] It provides log management and analytics services based on artificial intelligence.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Sumo Logic - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sumo_Logic"
+  },
+  {
+   "content": "",
+   "description": "Sumo Logic, Inc. empowers the people who power modern, digital business. Through its SaaS analytics platform, Sumo Logic enables customers to deliver reliable and secure cloud-native applications. The Sumo Logic Continuous Intelligence Platform\u2122 helps practitioners and developers ensure application reliability, secure and protect against modern security threats, and gain insights into their ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Sumo Logic | Investments | Francisco Partners",
+   "url": "https://www.franciscopartners.com/investments/sumo-logic"
+  },
+  {
+   "content": "",
+   "description": "REDWOOD CITY, Calif. & SAN FRANCISCO - Sumo Logic (Nasdaq: SUMO), the SaaS analytics platform to enable reliable and secure cloud-native applications, today announced that it has entered into a definitive agreement (the \"Agreement\") to be acquired by affiliates of Francisco Partners, a leading global investment firm that specializes in partnering with technology businesses, for $12.05 per ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Sumo Logic to be Acquired by Francisco Partners for $1.7 Billion",
+   "url": "https://www.franciscopartners.com/media/sumo-logic-to-be-acquired-by-francisco-partners-for-17-billion"
+  },
+  {
+   "content": "",
+   "description": "On May 12, 2023, Francisco Partners completed its $1.7 billion acquisition of Cross Creek portfolio company, Sumo Logic, the SaaS analytics platform focusing on security, operations, and BI use cases. Sumo Logic provides log management and analytics services that use machine-generated big data. The Sumo Logic Continuous Intelligence Platform\u2122 helps practitioners and developers ensure ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Francisco Partners completes acquisition of Sumo Logic",
+   "url": "https://www.crosscreek.vc/newsposts/francisco-partners-completes-acquisition-of-sumo-logic"
+  },
+  {
+   "content": "",
+   "description": "Kim brings more than 30 years of post-sales leadership experience. Before joining Sumo Logic, she was a managing operating partner at Francisco Partners Consulting, where she worked with portfolio company executives to improve operating models across customer success, professional services, support, and renewals.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Our leadership team - Sumo Logic",
+   "url": "https://www.sumologic.com/company/leadership"
+  },
+  {
+   "content": "",
+   "description": "Sumo Logic is a Technology company based in Redwood City, United States. Cloud-based log management and security analytics solutions are delivered.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Sumo Logic - 2026 Company Profile, Funding & Investors - The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/sumo-logic/0an4o0ruvdt143gld"
+  },
+  {
+   "content": "",
+   "description": "Sumo Logic has been owned by Francisco Partners since May 2023. Software & IT \u00b7 Data & Analytics. Deal value $1.7B.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Who owns Sumo Logic? - Private Equity Map",
+   "url": "https://privateequitymap.com/company/francisco-sumo-logic"
+  }
+ ],
+ "total_results": 8
+}

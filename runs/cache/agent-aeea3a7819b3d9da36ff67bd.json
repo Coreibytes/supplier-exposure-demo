@@ -1,0 +1,541 @@
+{
+ "_elapsed_s": 229.2,
+ "_run_id": "task_run_fa06028e4d744d0fa2879d3f6c2bf795",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P56",
+    "payee_name": "Ansys",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys",
+    "ultimate_parent": "Synopsys, Inc."
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P57",
+    "payee_name": "Dun & Bradstreet",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/",
+    "ultimate_parent": "Clearlake Capital Group, L.P."
+   },
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "P58",
+    "payee_name": "Instructure",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure",
+    "ultimate_parent": "Investment funds managed by KKR (with Dragoneer Investment Group)"
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P59",
+    "payee_name": "Stripe",
+    "relationship": "independent",
+    "source_url": "https://stripe.com/about",
+    "ultimate_parent": "Stripe, LLC"
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P60",
+    "payee_name": "Figma",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+    "ultimate_parent": "Figma, Inc."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+    "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+   },
+   {
+    "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+    "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+   },
+   {
+    "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+    "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+   },
+   {
+    "title": "https://stripe.com/about",
+    "url": "https://stripe.com/about"
+   },
+   {
+    "title": "fig-20251231 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026on Synopsys management estimates About Synopsys Synopsys, Inc. (Nasdaq: SNPS) is the leader in engineering\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "Synopsys Completes Acquisition of Ansys - Jul 17, 2025 https://www.synopsys.com/ * Why Synopsys *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+       "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+       "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Monica, CA and Jacksonville, FL \u2013 August 26, 2025 Clearlake Capital Group, L.P. (together with certain of its affiliates,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+       "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026transaction was previously announced on March 24, 2025, and approved by Dun & Bradstreet stockholders on\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+       "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+       "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+       "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+       "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026worldwide growth SALT LAKE CITY \u2014 November 13, 2024 \u2014 Instructure Holdings, Inc. (\u201cInstructure\u201d), a\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+       "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://stripe.com/about",
+       "url": "https://stripe.com/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://stripe.com/about",
+       "url": "https://stripe.com/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026View open roles United States(English) \u00a9 2026 Stripe, LLC."
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://stripe.com/about",
+       "url": "https://stripe.com/about"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "fig-20251231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "fig-20251231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to \\\\\\\\\\\\\\\\ Commission File Number 001-42761 FIGMA, INC. (Exact name of registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "fig-20251231 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 93% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Synopsys Completes Acquisition of Ansys - Jul 17, 2025",
+     "type": "primary",
+     "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Clearlake Completes Acquisition of Dun & Bradstreet",
+     "type": "primary",
+     "url": "https://clearlake.com/news/clearlake-completes-acquisition-of-dun-bradstreet/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "KKR and Dragoneer Complete Acquisition of Instructure",
+     "type": "primary",
+     "url": "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://stripe.com/about",
+     "type": "primary",
+     "url": "https://stripe.com/about"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "fig-20251231 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:45:05.247335Z",
+  "created_at": "2026-12-21T17:41:27.192792Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_fa06028e4d744d0fa2879d3f6c2bf795",
+  "interaction_id": "task_run_fa06028e4d744d0fa2879d3f6c2bf795",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {
+     "ownership_since_year": 2
+    },
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 217.9,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:41:27.317225Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 103,
+  "page_reads": 12,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

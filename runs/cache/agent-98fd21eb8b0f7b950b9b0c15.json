@@ -1,0 +1,490 @@
+{
+ "_elapsed_s": 702.8,
+ "_run_id": "task_run_60b4c8d7d37b4446a7393a3884294b54",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "H21",
+    "payee_name": "Keystone Data Services",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions",
+    "ultimate_parent": "Valsoft Corporation Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "H22",
+    "payee_name": "Horizon Analytics Inc",
+    "relationship": "cannot_verify",
+    "source_url": null,
+    "ultimate_parent": null
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "H23",
+    "payee_name": "Apex Software Partners",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html",
+    "ultimate_parent": "Hale Capital Partners (Hale Capital Management)"
+   },
+   {
+    "ownership_since_year": 2012,
+    "payee_id": "H24",
+    "payee_name": "Northstar Systems LLC",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology",
+    "ultimate_parent": "SEI Investments Company"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+    "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+   },
+   {
+    "title": "Horizon Analytics - 2026 Company Profile - Tracxn",
+    "url": "https://tracxn.com/d/companies/horizon-analytics/__HMO0mbT04XCy8ewlxUrydkZR8ovxpiI3QOoI4Idoaj4"
+   },
+   {
+    "title": "About Horizon | Horizon",
+    "url": "https://www.horizonanalyticslabs.com/company"
+   },
+   {
+    "title": "Horizon Analytics",
+    "url": "https://horizonanalyticsllc.com/"
+   },
+   {
+    "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+    "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+   },
+   {
+    "title": "iLOOKABOUT Closes Acquisition of Apex Software\u00a0and Expands Credit Facilities with the Bank of Montreal | ILATF Stock News",
+    "url": "https://www.stocktitan.net/news/ILATF/i-lookabout-closes-acquisition-of-apex-software-and-expands-credit-nzzniat80kr1.html"
+   },
+   {
+    "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+    "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+       "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+       "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Comms Back Montreal, Canada, December 20, 2024 \u2013 Valsoft Corporation Inc. (\u201cValsoft\u201d) a Canadian company specializing in\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+       "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Systems and Cott Systems Acquisitions Dec 20, 2024 Valsoft Comms Back Montreal, Canada, December 20,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+       "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "aggregator",
+       "source_intent": "official",
+       "source_type": "secondary",
+       "title": "Horizon Analytics - 2026 Company Profile - Tracxn",
+       "url": "https://tracxn.com/d/companies/horizon-analytics/__HMO0mbT04XCy8ewlxUrydkZR8ovxpiI3QOoI4Idoaj4"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Horizon | Horizon",
+       "url": "https://www.horizonanalyticslabs.com/company"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Horizon Analytics",
+       "url": "https://horizonanalyticsllc.com/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+       "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+       "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "iLOOKABOUT Closes Acquisition of Apex Software\u00a0and Expands Credit Facilities with the Bank of Montreal | ILATF Stock News",
+       "url": "https://www.stocktitan.net/news/ILATF/i-lookabout-closes-acquisition-of-apex-software-and-expands-credit-nzzniat80kr1.html"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Supported by 2 independent sources"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+       "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a secondary source (other)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026published 2026-03-13T18:17:00.000Z; author Hale Capital\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "other",
+       "source_intent": "other",
+       "source_type": "secondary",
+       "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+       "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+      }
+     ],
+     "confidence": "medium",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a secondary source (other). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+       "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+       "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026* Email alerts * Sitemap * Back to SEIC.com \u00a92026 SEI Investments Company. all rights reserved. * Privacy policy *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+       "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Acquisition of NorthStar Technology February 16, 2012 7:00 am EST Download as PDF Speeds Delivery of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+       "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "medium",
+   "reasoning": "Medium confidence - trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Valsoft Corporation Strengthens Local Government Portfolio with ...",
+     "type": "primary",
+     "url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "aggregator",
+     "source_intent": null,
+     "title": "Horizon Analytics - 2026 Company Profile - Tracxn",
+     "type": "secondary",
+     "url": "https://tracxn.com/d/companies/horizon-analytics/__HMO0mbT04XCy8ewlxUrydkZR8ovxpiI3QOoI4Idoaj4"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "About Horizon | Horizon",
+     "type": "primary",
+     "url": "https://www.horizonanalyticslabs.com/company"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Horizon Analytics",
+     "type": "secondary",
+     "url": "https://horizonanalyticsllc.com/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "Hale Capital Partners Acquires APEX Analytics (formerly Voxtur Analytics), Expanding Strategic Investment in Real Estate Technology and Analytics",
+     "type": "secondary",
+     "url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "other",
+     "source_intent": null,
+     "title": "iLOOKABOUT Closes Acquisition of Apex Software\u00a0and Expands Credit Facilities with the Bank of Montreal | ILATF Stock News",
+     "type": "secondary",
+     "url": "https://www.stocktitan.net/news/ILATF/i-lookabout-closes-acquisition-of-apex-software-and-expands-credit-nzzniat80kr1.html"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "SEI Enhances Front-Office Capabilities With Acquisition of NorthStar ...",
+     "type": "primary",
+     "url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T18:53:07.014391Z",
+  "created_at": "2026-12-21T18:41:36.803288Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_60b4c8d7d37b4446a7393a3884294b54",
+  "interaction_id": "task_run_60b4c8d7d37b4446a7393a3884294b54",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {
+     "ownership_since_year": 1,
+     "source_url": 1,
+     "ultimate_parent": 1
+    },
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 4,
+    "rows_expected": 4,
+    "rows_returned": 4
+   },
+   "duration_seconds": 690.1,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T18:41:36.947069Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 146,
+  "page_reads": 24,
+  "scripts_run": 0,
+  "searches": 11
+ }
+}

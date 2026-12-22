@@ -1,0 +1,573 @@
+{
+ "_elapsed_s": 184.1,
+ "_run_id": "task_run_8d0fbae2829745c69e80dce8c7fa9b5a",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2022,
+    "payee_id": "P46",
+    "payee_name": "Zendesk",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/",
+    "ultimate_parent": "Hellman & Friedman and Permira (investor consortium)"
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P47",
+    "payee_name": "Smartsheet",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/",
+    "ultimate_parent": "Blackstone and Vista Equity Partners"
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P48",
+    "payee_name": "SolarWinds",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds",
+    "ultimate_parent": "Turn/River Capital"
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P49",
+    "payee_name": "Medallia",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+    "ultimate_parent": "Investor group led by Blackstone, with Apollo and FS KKR Capital Corp (FSK)"
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P50",
+    "payee_name": "Cvent",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent",
+    "ultimate_parent": "Blackstone"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+    "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+   },
+   {
+    "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+    "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+   },
+   {
+    "title": "Turn/River Completes Acquisition of SolarWinds",
+    "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+   },
+   {
+    "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+    "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+   },
+   {
+    "title": "Blackstone Completes Acquisition of Cvent",
+    "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+       "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+       "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+       "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of H&F and Permira SAN FRANCISCO, November 22, 2022 \u2014 Zendesk, Inc. today announced the completion of\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+       "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+       "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+       "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and Press Releases Press Release January 22, 2025 Blackstone and Vista Equity Partners Complete Acquisition of Smartsheet BELLEVUE,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+       "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026News and Press Releases Press Release January 22, 2025 Blackstone and Vista Equity Partners Complete\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+       "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Turn/River Completes Acquisition of SolarWinds",
+       "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Turn/River Completes Acquisition of SolarWinds",
+       "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Learn more today at www.solarwinds.com. About Turn/River Capital Turn/River Capital is a private equity firm that\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Turn/River Completes Acquisition of SolarWinds",
+       "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Completes Acquisition of SolarWinds APRIL 16, 2025 SolarWinds shareholders receive $18.50 per share\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Turn/River Completes Acquisition of SolarWinds",
+       "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+       "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+       "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+       "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of Use Privacy Policy Security * * * Copyright \u00a9 2026 Medallia, Inc. All rights reserved. \u00a9 Medallia\u00ae,\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+       "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone Completes Acquisition of Cvent",
+       "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone Completes Acquisition of Cvent",
+       "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026it matters most. Learn more at Cvent.com. About Blackstone Blackstone is the world\u2019s largest alternative\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone Completes Acquisition of Cvent",
+       "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Acquisition of Cvent Tysons, VA \u2013 June 15, 2023 \u2013 Cvent Holding Corp. (\u201cCvent\u201d), an\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Blackstone Completes Acquisition of Cvent",
+       "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Consortium led by Hellman & Friedman and Permira completes ... - Zendesk",
+     "type": "primary",
+     "url": "https://www.zendesk.com/newsroom/press-releases/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Blackstone and Vista Equity Partners Complete Acquisition of ...",
+     "type": "primary",
+     "url": "https://www.vistaequitypartners.com/news/blackstone-and-vista-equity-partners-complete-acquisition-of-smartsheet/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Turn/River Completes Acquisition of SolarWinds",
+     "type": "primary",
+     "url": "https://www.solarwinds.com/company/newsroom/press-releases/turnriver-completes-acquisition-of-solarwinds"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/",
+     "type": "primary",
+     "url": "https://www.medallia.com/press-release/medallia-closes-150-million-capital-deal/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Blackstone Completes Acquisition of Cvent",
+     "type": "primary",
+     "url": "https://www.cvent.com/en/press-release/blackstone-completes-acquisition-cvent"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:41:22.728975Z",
+  "created_at": "2026-12-21T17:38:23.079224Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_8d0fbae2829745c69e80dce8c7fa9b5a",
+  "interaction_id": "task_run_8d0fbae2829745c69e80dce8c7fa9b5a",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 179.2,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:38:23.542869Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 101,
+  "page_reads": 18,
+  "scripts_run": 0,
+  "searches": 6
+ }
+}

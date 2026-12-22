@@ -1,0 +1,190 @@
+{
+ "_elapsed_s": 4.38,
+ "request_id": "062ff310-a1a9-4829-a0e6-3e7cf8c52a51",
+ "results": [
+  {
+   "content": "",
+   "description": "Pivotal Software, Inc. was an American multinational software and services company based in San Francisco that provided cloud platform hosting and consulting services.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "Pivotal Software - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pivotal_Software"
+  },
+  {
+   "content": "",
+   "description": "Pivotal Software ownership history including current and former owners. See ownership changes and transaction context.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Who Owns Pivotal Software? VMware Since 2019 | Mergr",
+   "url": "https://mergr.com/company/pivotal-software/ownership"
+  },
+  {
+   "content": "",
+   "description": "VMware Tanzu helps you modernize your applications and infrastructure with a common goal: deliver better software to production, continuously. The portfolio simplifies multi-cloud operations ...",
+   "entities": [
+    {
+     "collected_at": "2026-11-04",
+     "company_type": "public company",
+     "domain": "vmware.com",
+     "headquarters": {
+      "city": "San Francisco",
+      "country": "United States",
+      "state": "California"
+     },
+     "industry": "software development",
+     "linkedin_followers": 83928,
+     "linkedin_url": "https://www.linkedin.com/company/pivotal-software-inc.",
+     "locations": [
+      "675 Ponce de Leon Avenue NE, Suite 7500, Atlanta, GA 30308, US",
+      "111 S Jackson St, Third Floor, Seattle, Washington 98104, US",
+      "1625 I St NW, Suite 601, Washington, D.C., DC 20006, US",
+      "1644 Platte St, Denver, CO 80202, US",
+      "The Warehouse, 211 Old Street, Second Floor, London, London EC1V 9NR , GB",
+      "140 Robinson Road, Level 16, Singapore, Singapore 068907, SG",
+      "222 W Merchandise Mart Plaza, Suite 1305, Chicago, Illinois 60654, US",
+      "3001 Hackberry Rd, Dallas, Texas, US",
+      "255 Main St, Sixth Floor, Cambridge, MA 02142, US",
+      "636 Avenue of the Americas, Sixth Floor, New York, New York 10011-2020, US",
+      "1333 2nd Street, Suite 200, Santa Monica, California 90401, US",
+      "1 Toronto Street Suite 1100, Toronto, Ontario M5C 2V6, CA"
+     ],
+     "name": "Pivotal Software, Inc.",
+     "specialties": [
+      "big data",
+      "cloud computing",
+      "hadoop",
+      "analytics",
+      "software",
+      "open source software",
+      "containerization",
+      "private cloud",
+      "data science",
+      "cloud foundry",
+      "mobile software development",
+      "platform-as-a-service",
+      "hybrid cloud",
+      "microservices",
+      "pair programming",
+      "agile development"
+     ],
+     "technologies": [
+      "dell technologies",
+      "pivotal one",
+      "verizon",
+      "jira",
+      "vmware vfabric",
+      "twitter",
+      "rabbitmq",
+      "postgresql",
+      "pivotal labs",
+      "cloudfoundry",
+      "google cloud",
+      "vmware fusion",
+      "vmware",
+      "kubernetes",
+      "debian",
+      "facebook",
+      "confluence",
+      "pivotal greenplum",
+      "linux",
+      "docker",
+      "react",
+      "apache",
+      "pivotal cloud foundry",
+      "sql",
+      "mysql",
+      "dell",
+      "paypal",
+      "microsoft",
+      "d3js",
+      "php"
+     ],
+     "type": "company",
+     "website": "https://vmware.com",
+     "workforce_range": {
+      "label": "1001-5000 employees",
+      "max": 5000,
+      "min": 1001
+     }
+    }
+   ],
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "Pivotal Software, Inc. - LinkedIn",
+   "url": "https://www.linkedin.com/company/pivotal-software-inc."
+  },
+  {
+   "content": "",
+   "description": "Ultimate Software was an American multinational technology company that developed and sold UltiPro, a cloud-based human capital management (HCM) software system for businesses.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "Ultimate Software - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ultimate_Software"
+  },
+  {
+   "content": "",
+   "description": "Pivotal Software is a company based in San Francisco (United States) founded in 2013 was acquired by VMware in August 2019.. Pivotal Software has raised $1.7 billion across 3 funding rounds from investors including VMware, Microsoft and Ford.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Pivotal Software \u2014 Company Profile | The Company Check",
+   "url": "https://www.thecompanycheck.com/company/b/pivotal-software/1ay99wqywqlp0teia"
+  },
+  {
+   "content": "",
+   "description": "Pivotal Software is a San Francisco, California internet software and services company acquired by VMware in 2019.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Pivotal Software: Acquired by VMware in 2019 | Mergr",
+   "url": "https://mergr.com/company/pivotal-software"
+  },
+  {
+   "content": "",
+   "description": "VMware Inc. (NYSE:VMW) entered into a definitive agreement to acquire the remaining 83.91% stake in Pivotal Software Inc. (NYSE:PVTL) ('Pivotal') from Ford Motor Company (NYSE:F) ('Ford'), EMC Equity Assets LLC and other shareholders for $2.9 billion on August 22, 2019. Pursuant to the terms of agreement, each issued and outstanding share of Pivotal's class A common stock will be canceled ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "VMware Inc. completed the acquisition of remaining 83.91% stake in ...",
+   "url": "https://www.marketscreener.com/quote/stock/PIVOTAL-SOFTWARE-INC-43344373/news/VMware-Inc-completed-the-acquisition-of-remaining-83-91-stake-in-Pivotal-Software-Inc-145-Pivo-34033823/"
+  },
+  {
+   "content": "",
+   "description": "Pivotal - Enterprise Software Solutions - CRM, ERP, SCM Solutions - Aptean. Public Company. Raised funding from 2 investors.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Pivotal - 2026 Company Profile, Funding & Competitors - Tracxn",
+   "url": "https://tracxn.com/d/companies/pivotal/__gV3nGozTFqpVu1EPo2Uq1taSV1uEKo81UH6AK5DTeYA"
+  }
+ ],
+ "total_results": 8
+}

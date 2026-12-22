@@ -1,0 +1,449 @@
+{
+ "_elapsed_s": 229.4,
+ "_run_id": "task_run_d2acbc0610dd406e9b83f486e4abeb6d",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": null,
+    "payee_id": "P61",
+    "payee_name": "DocuSign",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf",
+    "ultimate_parent": "DocuSign, Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P62",
+    "payee_name": "Adobe",
+    "relationship": "independent",
+    "source_url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf",
+    "ultimate_parent": "Adobe Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P63",
+    "payee_name": "Plaid",
+    "relationship": "independent",
+    "source_url": "https://plaid.com/company/",
+    "ultimate_parent": "Plaid Inc."
+   },
+   {
+    "ownership_since_year": null,
+    "payee_id": "P64",
+    "payee_name": "Atlassian",
+    "relationship": "independent",
+    "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001650372",
+    "ultimate_parent": "Atlassian Corporation"
+   }
+  ],
+  "sources": [
+   {
+    "title": "PDF DOCUSIGN, INC. - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf"
+   },
+   {
+    "title": "PDF ADBE 10K FY25 - Adobe",
+    "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf"
+   },
+   {
+    "title": "About Plaid: Our company, mission & story",
+    "url": "https://plaid.com/company/"
+   },
+   {
+    "title": "Fintech Plaid raises $575M at a $6.1B valuation, says it will not go ...",
+    "url": "https://techcrunch.com/2025/04/03/fintech-plaid-raises-575m-at-6-1b-valuation-says-it-will-not-go-public-in-2025/"
+   },
+   {
+    "title": "EDGAR Entity Landing Page - SEC.gov",
+    "url": "https://www.sec.gov/edgar/browse/?CIK=0001650372"
+   },
+   {
+    "title": "team-20260930 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF DOCUSIGN, INC. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF DOCUSIGN, INC. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to Commission File Number: 001-38465 ________ DOCUSIGN, INC. (Exact name of registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF DOCUSIGN, INC. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF ADBE 10K FY25 - Adobe",
+       "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF ADBE 10K FY25 - Adobe",
+       "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026period from to Commission File Number: 000-15175 ADOBE INC. (Exact aame of registraat as specified ia its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "PDF ADBE 10K FY25 - Adobe",
+       "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Plaid: Our company, mission & story",
+       "url": "https://plaid.com/company/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Plaid: Our company, mission & story",
+       "url": "https://plaid.com/company/"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "news",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Fintech Plaid raises $575M at a $6.1B valuation, says it will not go ...",
+       "url": "https://techcrunch.com/2025/04/03/fintech-plaid-raises-575m-at-6-1b-valuation-says-it-will-not-go-public-in-2025/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to https://www.instagram.com/plaid/ \u00a9 2026 Plaid Inc. Choose... * United States * United Kingdom *\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "About Plaid: Our company, mission & story",
+       "url": "https://plaid.com/company/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EDGAR Entity Landing Page - SEC.gov",
+       "url": "https://www.sec.gov/edgar/browse/?CIK=0001650372"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EDGAR Entity Landing Page - SEC.gov",
+       "url": "https://www.sec.gov/edgar/browse/?CIK=0001650372"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "team-20260930 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026ACT OF 1934 Commission File Number 001-37651 Atlassian Corporation (Exact name of Registrant as specified in its\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "other",
+       "source_type": "primary",
+       "title": "team-20260930 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 83% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "PDF DOCUSIGN, INC. - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000044/docufy26annualreportformupa.pdf"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "PDF ADBE 10K FY25 - Adobe",
+     "type": "primary",
+     "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10k-fy25-final.pdf"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "About Plaid: Our company, mission & story",
+     "type": "primary",
+     "url": "https://plaid.com/company/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "news",
+     "source_intent": null,
+     "title": "Fintech Plaid raises $575M at a $6.1B valuation, says it will not go ...",
+     "type": "primary",
+     "url": "https://techcrunch.com/2025/04/03/fintech-plaid-raises-575m-at-6-1b-valuation-says-it-will-not-go-public-in-2025/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "EDGAR Entity Landing Page - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/edgar/browse/?CIK=0001650372"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "team-20260930 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000054/team-20260930.htm"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:45:25.412263Z",
+  "created_at": "2026-12-21T17:41:42.734559Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_d2acbc0610dd406e9b83f486e4abeb6d",
+  "interaction_id": "task_run_d2acbc0610dd406e9b83f486e4abeb6d",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {
+     "ownership_since_year": 4
+    },
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 4,
+    "rows_expected": 4,
+    "rows_returned": 4
+   },
+   "duration_seconds": 222.6,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:41:42.852723Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 120,
+  "page_reads": 6,
+  "scripts_run": 0,
+  "searches": 8
+ }
+}

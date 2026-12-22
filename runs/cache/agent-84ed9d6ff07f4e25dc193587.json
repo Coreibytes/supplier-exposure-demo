@@ -1,0 +1,573 @@
+{
+ "_elapsed_s": 306.3,
+ "_run_id": "task_run_a952f5e0d377471b835ef932860839c3",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P41",
+    "payee_name": "Wiz",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
+    "ultimate_parent": "Alphabet Inc."
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P42",
+    "payee_name": "CyberArk",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era",
+    "ultimate_parent": "Palo Alto Networks, Inc."
+   },
+   {
+    "ownership_since_year": 2026,
+    "payee_id": "P43",
+    "payee_name": "Confluent",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+    "ultimate_parent": "International Business Machines Corporation (IBM)"
+   },
+   {
+    "ownership_since_year": 2024,
+    "payee_id": "P44",
+    "payee_name": "Alteryx",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm",
+    "ultimate_parent": "Clearlake Capital Group, L.P. and Insight Partners (co-owners)"
+   },
+   {
+    "ownership_since_year": 2022,
+    "payee_id": "P45",
+    "payee_name": "Anaplan",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan",
+    "ultimate_parent": "Thoma Bravo"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Google completes acquisition of Wiz - The Keyword",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+   },
+   {
+    "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+    "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+   },
+   {
+    "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+    "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+   },
+   {
+    "title": "EX-99.1 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+   },
+   {
+    "title": "Thoma Bravo Completes Acquisition of Anaplan",
+    "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Google completes acquisition of Wiz - The Keyword",
+       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Google completes acquisition of Wiz - The Keyword",
+       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026to risks and uncertainties, which could cause Alphabet Inc.'s (the \"company\", \"we\", \"us\" or \"our\") actual\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Google completes acquisition of Wiz - The Keyword",
+       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Cloud Google completes acquisition of Wiz Mar 11, 2026 4 min read * * * Share * * * Your browser does\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Google completes acquisition of Wiz - The Keyword",
+       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+       "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+       "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and the Palo Alto Networks logo are trademarks of Palo Alto Networks, Inc. in the United States or in jurisdictions\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+       "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of CyberArk to Secure the AI Era Feb 11, 2026 Adds the leading platform that delivers unified\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+       "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+       "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+       "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+       "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u20262026\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+       "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026and approved by Alteryx stockholders on March 13, 2024. \u201cWe believe the Alteryx AI and cloud analytics\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Anaplan",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Anaplan",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026environment,\u201d said Tara Gadgil, a Partner at Thoma Bravo. \u201cAnaplan\u2019s modern platform and robust innovation\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Anaplan",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026acquisition was previously announced on March 20, 2022 and approved by Anaplan stockholders at the\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Thoma Bravo Completes Acquisition of Anaplan",
+       "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Google completes acquisition of Wiz - The Keyword",
+     "type": "primary",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Palo Alto Networks Completes Acquisition of CyberArk to Secure the AI Era",
+     "type": "primary",
+     "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+     "type": "primary",
+     "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "EX-99.1 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689923/000119312524070837/d784352dex991.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Thoma Bravo Completes Acquisition of Anaplan",
+     "type": "primary",
+     "url": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-anaplan"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:41:39.223920Z",
+  "created_at": "2026-12-21T17:36:36.509711Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_a952f5e0d377471b835ef932860839c3",
+  "interaction_id": "task_run_a952f5e0d377471b835ef932860839c3",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 302.6,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:36:36.598024Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 101,
+  "page_reads": 6,
+  "scripts_run": 0,
+  "searches": 5
+ }
+}

@@ -29,7 +29,7 @@ PAYEES = [  # id, payee name as typed in AP, category, annual spend USD
 ]
 
 
-def main(out=Path("data")):
+def main(out=Path("data/pilot")):
     rng = random.Random(2026)
     out.mkdir(exist_ok=True)
     with open(out / "ledger.csv", "w", newline="") as f:
@@ -49,5 +49,40 @@ def main(out=Path("data")):
         w.writerows(rows)
 
 
+
+
+# ---- full set: the 20 pilot vendors plus 44 harder ones (v3) ----------------------------
+EXTRA = [
+    ("P21", "Duo Security", "MFA"), ("P22", "AppDynamics", "APM"), ("P23", "ThousandEyes", "Network monitoring"),
+    ("P24", "NetSuite", "ERP"), ("P25", "Marketo", "Marketing automation"), ("P26", "Workfront", "Work management"),
+    ("P27", "Concur Technologies", "Expense management"), ("P28", "Heroku", "App hosting"),
+    ("P29", "Trello", "Project tracking"), ("P30", "Apptio", "Cost management"), ("P31", "Braintree", "Payments"),
+    ("P32", "Venmo", "Payments"), ("P33", "Mailchimp", "Email marketing"), ("P34", "Credit Karma", "Advertising"),
+    ("P35", "EMC Corporation", "Storage"), ("P36", "Harman International", "Audio equipment"),
+    ("P37", "Carbon Black", "Endpoint security"), ("P38", "Pivotal Software", "Application platform"),
+    ("P39", "SecureWorks", "Managed security"), ("P40", "Moveworks", "AI support"), ("P41", "Wiz", "Cloud security"),
+    ("P42", "CyberArk", "Privileged access"), ("P43", "Confluent", "Data streaming"), ("P44", "Alteryx", "Analytics"),
+    ("P45", "Anaplan", "Planning"), ("P46", "Zendesk", "Support software"), ("P47", "Smartsheet", "Work management"),
+    ("P48", "SolarWinds", "IT management"), ("P49", "Medallia", "Customer experience"), ("P50", "Cvent", "Events"),
+    ("P51", "Sumo Logic", "Log analytics"), ("P52", "Everbridge", "Critical events"), ("P53", "Dayforce", "HR software"),
+    ("P54", "Jamf", "Device management"), ("P55", "Paycor", "Payroll"), ("P56", "Ansys", "Simulation"),
+    ("P57", "Dun & Bradstreet", "Credit data"), ("P58", "Instructure", "Learning platform"), ("P59", "Stripe", "Payments"),
+    ("P60", "Figma", "Design"), ("P61", "DocuSign", "E-signature"), ("P62", "Adobe", "Creative software"),
+    ("P63", "Plaid", "Bank connectivity"), ("P64", "Atlassian", "Developer tools"),
+]
+
+
+def full(out=Path("data")):
+    rng = random.Random(64)
+    rows = [(pid, n, c, t) for pid, n, c, t in PAYEES]
+    rows += [(pid, n, c, int(round(rng.uniform(120_000, 900_000), -4))) for pid, n, c in EXTRA]
+    with open(out / "ledger.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["payee_id", "payee_name", "category", "annual_spend_usd"])
+        w.writerows(rows)
+    return rows
+
+
 if __name__ == "__main__":
     main()
+    full()

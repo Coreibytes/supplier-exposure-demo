@@ -15,7 +15,18 @@ PATTERNS = [
     rf"parent company(?: is|,| of)? {NAME}",
     rf"part of (?:the )?{NAME}",
 ]
-SUFFIX = {"inc", "corp", "corporation", "llc", "ltd", "co", "company", "group", "plc", "the"}
+SUFFIX = {"inc", "corp", "corporation", "llc", "ltd", "co", "company", "group", "plc", "the",
+          "investor", "investors", "investment", "funds", "fund", "consortium", "led", "by", "managed"}
+def renames(text: str, payee: str):
+    """Names the payee is now called: 'Block, Inc. (formerly Square, Inc.)', 'Square was renamed Block'.
+    A rename is the same company under a new name, not a parent."""
+    first = re.escape(payee.split()[0].rstrip(".,"))
+    pats = [rf"{NAME}\s*\((?:formerly|previously|originally)(?: known as)?\s+{first}",
+            rf"{NAME}[^.]{{0,40}}formerly(?: known as)?\s+{first}",
+            rf"{first}[^.]{{0,30}}(?:was )?(?:renamed|rebranded as|changed its name to)\s+{NAME}"]
+    return [m.group(1) for pat in pats for m in re.finditer(pat, text)]
+
+
 STOP = {"The", "A", "An", "It", "In", "On", "As", "This", "That", "Its", "Their", "Who", "What"}
 
 
@@ -54,15 +65,22 @@ def candidates(text: str, payee: str):
 def findings(payee: str, results: list[dict]) -> dict:
     """Vote across results. Returns top parent key, supporting domains and rivals."""
     votes: dict[str, dict] = defaultdict(lambda: {"domains": set(), "raw": defaultdict(int), "urls": []})
+    renamed = set()
     for r in results:
         text = f"{r.get('title', '')}. {r.get('description', '')}"
-        for raw in set(candidates(text, payee)):
+        renamed |= {key(x) for x in renames(text, payee) if key(x) and key(x) != key(payee)}
+    for r in results:
+        text = f"{r.get('title', '')}. {r.get('description', '')}"
+        for raw in sorted(set(candidates(text, payee))):
+            if key(raw) in renamed:
+                continue
             v = votes[key(raw)]
             v["domains"].add(domain(r["url"]))
             v["raw"][raw] += 1
-            v["urls"].append(r["url"])
+            if r["url"] not in v["urls"]:
+                v["urls"].append(r["url"])
     ranked = sorted(votes.items(), key=lambda kv: (-len(kv[1]["domains"]), -sum(kv[1]["raw"].values())))
-    out = {"top": None, "top_domains": 0, "rivals": {}, "urls": []}
+    out = {"top": None, "top_domains": 0, "rivals": {}, "urls": [], "renamed_to": sorted(renamed)}
     if ranked:
         k, v = ranked[0]
         out.update(top=k, top_name=max(v["raw"], key=v["raw"].get), top_domains=len(v["domains"]),
@@ -72,7 +90,8 @@ def findings(payee: str, results: list[dict]) -> dict:
 
 
 def sufficient(f: dict, min_domains: int = 2) -> bool:
-    """Is the evidence good enough to stop? Two independent domains agree, no strong rival."""
+    """Is the evidence good enough to stop? Two independent domains agree and nothing contradicts them.
+    Any rival parent, even from one page, means a newer or different owner may exist: escalate."""
     if not f["top"] or f["top_domains"] < min_domains:
         return False
-    return all(n < min_domains for n in f["rivals"].values())
+    return not f["rivals"]

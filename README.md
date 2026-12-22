@@ -1,48 +1,45 @@
-# Who are we actually paying? (portfolio demo)
+# Which supplier groups cross the renewal threshold?
 
-A supplier-concentration review built on Nimble's Search and Web Search Agent APIs. A fictional company, Harbor & Pine Ltd., pays 20 real vendors (invented invoices, $11.1M a year). Several of them belong to the same parent. The AP ledger shows the largest single payee at 11.7% of spend; once vendors are grouped by ultimate parent, Amazon is 16.4%.
+A fictional buyer spends **$11.13 million** across 20 real vendor names and 240 synthetic invoices. Amazon Web Services alone accounts for 11.7%. Add Whole Foods Market and Twitch Interactive and the Amazon group reaches **$1.82 million, or 16.4%**. At a 15% review threshold, plain search misses the group. The other three approaches flag it.
 
-Live dashboard: https://coreibytes.github.io/supplier-exposure-demo/
+Open the [interactive demo](https://coreibytes.github.io/supplier-exposure-demo/) and change the threshold. The demo uses recorded Nimble and GLEIF responses. All six current benchmark files were rescored offline. Treat them as a portfolio exercise with historical evidence.
 
-This is a portfolio demo I built to learn Nimble's APIs. It is not affiliated with Nimble, and no customer data is involved.
+## What the extra checks cost
 
-## What I tested
+The separate 60-vendor benchmark contains 53 answerable records and seven that lack enough information. Research on every vendor matched all 53 expected answers and made six unsupported claims. Under its standard rule the pipeline matched 33, held the other 20 answerable records and abstained on all seven ambiguous ones. That leaves **27 of 60 for a person**. The rules changed after the holdout was inspected, so these results need a new blind test.
 
-Three ways to find each vendor's ultimate parent, scored against one answer key:
+| Pipeline run | Vendors | Sent to agent | Matched key | Held for review | Exposure error |
+|---|---:|---:|---:|---:|---:|
+| Pilot, standard | 20 | 12 | 19 | 1 | $390,000 |
+| Pilot, strict | 20 | 13 | 16 | 4 | $2,940,000 |
+| Development, standard | 36 | 27 | 25 | 11 | $5,870,000 |
+| Development, strict | 36 | 31 | 19 | 17 | $8,210,000 |
+| Holdout, standard | 24 | 20 | 8 | 16 | $5,300,000 |
+| Holdout, strict | 24 | 24 | 2 | 22 | $7,980,000 |
 
-| Approach | Correct | Wrong | Missed | Cost | Time |
-|---|---|---|---|---|---|
-| Basic search (20 lite searches) | 18/20 | 0 | 2 | $0.022 | 72 s |
-| Research agent for every vendor (4 runs) | 20/20 | 0 | 0 | $2.00 | 412 s |
-| Search first, agent only where evidence is thin (20 searches + 2 runs) | 20/20 | 0 | 0 | $1.02 | 347 s |
+Strict mode (`primary_required`) limits pipeline acceptance to a registry parent or a matching relationship quote, subject to review rules. A quote can be stale or come from a secondary source. Exposure error measures the difference between group totals, including unassigned spend. The dollar values represent allocation differences. See [scoring and caveats](docs/adjudication.md).
 
-What I found, in plain terms:
+Read the [pre-merge review](docs/release_review.md) for first-pass outcomes on unseen examples, separate from regression tests.
 
-- Search was right for 18 of 20 and never gave a wrong parent. Its two failures (Segment, Qualtrics) were silent: no parent found, so the vendor was filed as independent. That understated Twilio's group by $450K.
-- The evidence rule (two independent domains agree, no rival) escalated 10 vendors and caught both misses. Eight of the ten escalations were vendors search already had right; the rule is conservative, and `min_domains` is the dial.
-- Selective verification halved the agent bill on this sample. At 10,000 vendors with 10% escalated the projection is about $111 against about $1,000 for agent-for-all (cost only; accuracy at scale is not claimed).
+## Reproduce the results
 
-## Limits
+From the repository root, use Python 3.10+ and a POSIX shell. Installing the development dependencies may need network access. The checks run offline without credentials.
 
-One run each, 20 well-known vendors, a key written by me and corroborated (not independently built) by the agent's own primary-source citations. See `docs/adjudication.md`, including the first ledger that was too easy.
-
-## Run it
-
-```bash
-pip install -e ".[dev]"
-python -m pytest                                # 16 offline tests
-python -m supplier_exposure run --replay        # re-score from cached Nimble responses, no key
-echo NIMBLE_API_KEY=... > .env                  # free plan: 5,000 calls, 30 agent runs a month
-python -m supplier_exposure run                 # live (A and C reuse any cached calls)
-python -m supplier_exposure report              # rebuilds site/data.js
+```sh
+python -m pip install -e ".[dev]"
+python -m pytest -q
+python -m supplier_exposure.scenarios
+for split in pilot dev holdout; do
+  python scripts/run_bench.py "$split" --replay
+  python scripts/run_bench.py "$split" primary_required --replay
+done
+python scripts/build_site_data.py
 ```
 
-## Layout
+Replay checks saved outputs without writing them. The scenario and site commands regenerate `runs/scenarios.json` and `site/data.js`. Running the benchmark without an offline flag can incur charges. See the [runbook](docs/runbook.md) before doing that.
 
-- `src/supplier_exposure/client.py` auth, limiter, retries, 402/429 handling, cache, usage meter
-- `src/supplier_exposure/extract.py` ownership extraction and the evidence rule
-- `src/supplier_exposure/strategies.py` the three approaches, agent skill, goals and output schema
-- `src/supplier_exposure/evaluate.py` scoring, exposure grouping, cost from published prices
-- `sql/exposure.sql`, `warehouse.py` ownership as a reporting layer for BI
-- `docs/` discovery worksheet, solution design, answer-key adjudication
-- `runs/` cached Nimble responses and results, including the first ledger
+## Explore the project
+
+- [Routing and evidence checks](docs/solution_architecture.md) and [data controls](docs/governance.md)
+- [Discovery guide](docs/discovery_guide.md), [first-call worksheet](docs/discovery_worksheet.md) and [proposed 12-week pilot](docs/engagement_plan.md)
+- [Pilot decisions and citations](runs/bench_pilot.json), [development results](runs/bench_dev.json), [holdout results](runs/bench_holdout.json) and [original holdout](runs/bench_holdout_blind_v1.json)

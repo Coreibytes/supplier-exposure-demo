@@ -1,0 +1,61 @@
+vendor_id,vendor_name,category,annual_spend_usd,segment,split
+P21,Duo Security,MFA,490000,straightforward,dev
+P22,AppDynamics,APM,610000,straightforward,dev
+P23,ThousandEyes,Network monitoring,440000,straightforward,dev
+P24,NetSuite,ERP,840000,straightforward,dev
+P25,Marketo,Marketing automation,130000,straightforward,dev
+P26,Workfront,Work management,890000,straightforward,dev
+P27,Concur Technologies,Expense management,670000,straightforward,dev
+P28,Heroku,App hosting,750000,straightforward,dev
+P29,Trello,Project tracking,750000,straightforward,dev
+P32,Venmo,Payments,630000,straightforward,dev
+P37,Carbon Black,Endpoint security,190000,recent_acquisition,dev
+P38,Pivotal Software,Application platform,650000,recent_acquisition,dev
+P39,SecureWorks,Managed security,120000,recent_acquisition,dev
+P40,Moveworks,AI support,170000,recent_acquisition,dev
+P41,Wiz,Cloud security,200000,recent_acquisition,dev
+P42,CyberArk,Privileged access,160000,recent_acquisition,dev
+P43,Confluent,Data streaming,580000,recent_acquisition,dev
+P55,Paycor,Payroll,500000,recent_acquisition,dev
+P56,Ansys,Simulation,260000,recent_acquisition,dev
+P30,Apptio,Cost management,280000,recent_acquisition,dev
+P44,Alteryx,Analytics,290000,pe_consortium,dev
+P45,Anaplan,Planning,270000,pe_consortium,dev
+P46,Zendesk,Support software,760000,pe_consortium,dev
+P47,Smartsheet,Work management,720000,pe_consortium,dev
+P48,SolarWinds,IT management,430000,pe_consortium,dev
+P49,Medallia,Customer experience,290000,pe_consortium,dev
+P50,Cvent,Events,700000,pe_consortium,dev
+P51,Sumo Logic,Log analytics,550000,pe_consortium,dev
+P52,Everbridge,Critical events,400000,pe_consortium,dev
+P53,Dayforce,HR software,360000,pe_consortium,dev
+P59,Stripe,Payments,290000,independent,dev
+P60,Figma,Design,160000,independent,dev
+P61,DocuSign,E-signature,340000,independent,dev
+P62,Adobe,Creative software,640000,independent,dev
+P63,Plaid,Bank connectivity,770000,independent,dev
+P64,Atlassian,Developer tools,140000,independent,dev
+H01,ZoomInfo Technologies,Sales data,360000,similar_name,holdout
+H02,Zoom Video Communications,Video meetings,570000,similar_name,holdout
+H03,"Square, Inc.",Payments hardware,330000,similar_name,holdout
+H04,"Facebook, Inc.",Advertising,750000,similar_name,holdout
+H05,"FireEye, Inc.",Security,480000,similar_name,holdout
+H06,Apollo.io,Sales intelligence,380000,similar_name,holdout
+H07,Apollo Global Management,Asset management,820000,similar_name,holdout
+H08,Delta Faucet Company,Plumbing supplies,740000,similar_name,holdout
+H09,Delta Air Lines,Business travel,790000,similar_name,holdout
+H10,"Box, Inc.",Cloud storage,640000,similar_name,holdout
+H11,Looker,BI,260000,multilevel,holdout
+H12,Fitbit,Wellness devices,420000,multilevel,holdout
+H13,YouTube,Advertising,310000,multilevel,holdout
+H14,Waze,Mapping data,740000,multilevel,holdout
+H15,Instagram,Advertising,130000,multilevel,holdout
+H16,WhatsApp,Messaging,740000,multilevel,holdout
+H17,Ring,Security cameras,250000,multilevel,holdout
+H18,Zappos.com,Employee gifts,360000,multilevel,holdout
+H19,Pinnacle Solutions LLC,Consulting,610000,unresolved,holdout
+H20,Summit Technology Group,IT services,650000,unresolved,holdout
+H21,Keystone Data Services,Data services,520000,unresolved,holdout
+H22,Horizon Analytics Inc,Analytics,550000,unresolved,holdout
+H23,Apex Software Partners,Software,580000,unresolved,holdout
+H24,Northstar Systems LLC,Systems integration,590000,unresolved,holdout

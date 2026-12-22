@@ -1,0 +1,17 @@
+{
+ "data": {
+  "markdown": "`NoSuchKey`The specified key does not exist.edgar/data/1512673/000119312521354007/d270905d8k-ht.htmFRAJTYV9DS2H6JVKjOqtYB88RQpnLYNJsZ+ABBhEwOX+hjqG5Ey3upyfOpnrwjN6MxRkZfRNk0N5cGpgtbzBh1ftSSI="
+ },
+ "metadata": {
+  "driver": "vx6",
+  "query_duration": 3313,
+  "query_time": "2026-12-21T21:53:07.003Z",
+  "response_parameters": {
+   "input_url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312521354007/d270905d8k-ht.htm"
+  }
+ },
+ "status": "success",
+ "status_code": 404,
+ "task_id": "495bb5a7-06fd-4004-b5ea-0c71e3271364",
+ "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312521354007/d270905d8k-ht.htm"
+}

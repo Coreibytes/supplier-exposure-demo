@@ -1,0 +1,194 @@
+{
+ "H01": {
+  "ownership_since_year": null,
+  "payee_id": "H01",
+  "payee_name": "ZoomInfo Technologies",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/zi-20251231.htm",
+  "ultimate_parent": "ZoomInfo Technologies Inc."
+ },
+ "H02": {
+  "ownership_since_year": null,
+  "payee_id": "H02",
+  "payee_name": "Zoom Video Communications",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/zm-20260131.htm",
+  "ultimate_parent": "Zoom Communications, Inc."
+ },
+ "H03": {
+  "ownership_since_year": null,
+  "payee_id": "H03",
+  "payee_name": "Square, Inc.",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312521354007/d270905d8k-ht.htm",
+  "ultimate_parent": "Block, Inc."
+ },
+ "H04": {
+  "ownership_since_year": null,
+  "payee_id": "H04",
+  "payee_name": "Facebook, Inc.",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000071/fb-20211028.htm",
+  "ultimate_parent": "Meta Platforms, Inc."
+ },
+ "H05": {
+  "ownership_since_year": 2022,
+  "payee_id": "H05",
+  "payee_name": "FireEye, Inc.",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://abc.xyz/investor/news/news-details/2022/Google-Completes-Acquisition-of-Mandiant-09-12-2022/default.aspx",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "H06": {
+  "ownership_since_year": null,
+  "payee_id": "H06",
+  "payee_name": "Apollo.io",
+  "relationship": "independent",
+  "source_url": "https://www.apollo.io/about",
+  "ultimate_parent": "Apollo.io"
+ },
+ "H07": {
+  "ownership_since_year": null,
+  "payee_id": "H07",
+  "payee_name": "Apollo Global Management",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/edgar/browse/index.html?cik=1858681",
+  "ultimate_parent": "Apollo Global Management, Inc."
+ },
+ "H08": {
+  "ownership_since_year": 1954,
+  "payee_id": "H08",
+  "payee_name": "Delta Faucet Company",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://jobs.masco.com/deltafaucet/us/en/our-brands",
+  "ultimate_parent": "Masco Corporation"
+ },
+ "H09": {
+  "ownership_since_year": null,
+  "payee_id": "H09",
+  "payee_name": "Delta Air Lines",
+  "relationship": "independent",
+  "source_url": "https://data.sec.gov/submissions/CIK0000027904.json",
+  "ultimate_parent": "Delta Air Lines, Inc."
+ },
+ "H10": {
+  "ownership_since_year": null,
+  "payee_id": "H10",
+  "payee_name": "Box, Inc.",
+  "relationship": "independent",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm",
+  "ultimate_parent": "Box, Inc."
+ },
+ "H11": {
+  "ownership_since_year": 2020,
+  "payee_id": "H11",
+  "payee_name": "Looker",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://cloud.google.com/blog/topics/inside-google-cloud/google-completes-looker-acquisition",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "H12": {
+  "ownership_since_year": 2021,
+  "payee_id": "H12",
+  "payee_name": "Fitbit",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "H13": {
+  "ownership_since_year": 2006,
+  "payee_id": "H13",
+  "payee_name": "YouTube",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "H14": {
+  "ownership_since_year": 2013,
+  "payee_id": "H14",
+  "payee_name": "Waze",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.cnbc.com/2013/06/11/google-makes-it-official-and-seals-deal-with-waze.html",
+  "ultimate_parent": "Alphabet Inc."
+ },
+ "H15": {
+  "ownership_since_year": 2012,
+  "payee_id": "H15",
+  "payee_name": "Instagram",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2012/Facebook-to-acquire-Instagram/default.aspx",
+  "ultimate_parent": "Meta Platforms, Inc."
+ },
+ "H16": {
+  "ownership_since_year": 2014,
+  "payee_id": "H16",
+  "payee_name": "WhatsApp",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000037/fb_8-kxclosingxofxwhatsapp.htm",
+  "ultimate_parent": "Meta Platforms, Inc."
+ },
+ "H17": {
+  "ownership_since_year": 2018,
+  "payee_id": "H17",
+  "payee_name": "Ring",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://press.aboutamazon.com/2018/4/amazon-and-ring-close-acquisition-now-working-together-to-empower-neighbors-with-affordable-ways-to-monitor-their-homes-and-reduce-crime-in-neighborhoods",
+  "ultimate_parent": "Amazon.com, Inc."
+ },
+ "H18": {
+  "ownership_since_year": 2009,
+  "payee_id": "H18",
+  "payee_name": "Zappos.com",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com",
+  "ultimate_parent": "Amazon.com, Inc."
+ },
+ "H19": {
+  "ownership_since_year": 2023,
+  "payee_id": "H19",
+  "payee_name": "Pinnacle Solutions LLC",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.akima.com/akima-completes-acuisition-of-pinnacle-solutions/",
+  "ultimate_parent": "NANA Regional Corporation"
+ },
+ "H20": {
+  "ownership_since_year": 2024,
+  "payee_id": "H20",
+  "payee_name": "Summit Technology Group",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://allocore.com/press-release-summit-technology-group-stg-is-now-allocore/",
+  "ultimate_parent": "Enlightenment Capital"
+ },
+ "H21": {
+  "ownership_since_year": 2024,
+  "payee_id": "H21",
+  "payee_name": "Keystone Data Services",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.valsoftcorp.com/news/valsoft-corporation-strengthens-local-government-portfolio-with-keystone-information-systems-and-cott-systems-acquisitions",
+  "ultimate_parent": "Valsoft Corporation Inc."
+ },
+ "H22": {
+  "ownership_since_year": null,
+  "payee_id": "H22",
+  "payee_name": "Horizon Analytics Inc",
+  "relationship": "cannot_verify",
+  "source_url": null,
+  "ultimate_parent": null
+ },
+ "H23": {
+  "ownership_since_year": 2026,
+  "payee_id": "H23",
+  "payee_name": "Apex Software Partners",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://www.prnewswire.com/news-releases/hale-capital-partners-acquires-apex-analytics-formerly-voxtur-analytics-expanding-strategic-investment-in-real-estate-technology-and-analytics-302713635.html",
+  "ultimate_parent": "Hale Capital Partners (Hale Capital Management)"
+ },
+ "H24": {
+  "ownership_since_year": 2012,
+  "payee_id": "H24",
+  "payee_name": "Northstar Systems LLC",
+  "relationship": "subsidiary_or_division",
+  "source_url": "https://ir.seic.com/press-releases/detail/384/sei-enhances-front-office-capabilities-with-acquisition-of-northstar-technology",
+  "ultimate_parent": "SEI Investments Company"
+ }
+}

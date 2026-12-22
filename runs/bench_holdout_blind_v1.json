@@ -1,0 +1,933 @@
+{
+ "schema_version": 2,
+ "split": "holdout",
+ "n": 24,
+ "key_sha256": "bf7abe77485aa3e11a247694636d7bb7ed9d743b5352a825d23ac338654aec26",
+ "code_sha": "25c3dc7",
+ "date": "2026-12-21",
+ "billed": {
+  "agent_runs": 1,
+  "api_calls": 15
+ },
+ "usage": {
+  "search_calls": {
+   "lite": 48,
+   "standard": 0
+  },
+  "extract_calls": 15,
+  "agent_runs": {
+   "high": 5
+  },
+  "cache_hits": 52
+ },
+ "policies": {
+  "A": {
+   "missed": 6,
+   "false_assignment": 2,
+   "unsupported_claim": 5,
+   "correct": 9,
+   "correct_abstention": 2,
+   "n": 24,
+   "per": {
+    "H01": {
+     "vendor": "ZoomInfo Technologies",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H02": {
+     "vendor": "Zoom Video Communications",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H03": {
+     "vendor": "Square, Inc.",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "block"
+     },
+     "grade": null
+    },
+    "H04": {
+     "vendor": "Facebook, Inc.",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H05": {
+     "vendor": "FireEye, Inc.",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H06": {
+     "vendor": "Apollo.io",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H07": {
+     "vendor": "Apollo Global Management",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H08": {
+     "vendor": "Delta Faucet Company",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "masco"
+     },
+     "grade": null
+    },
+    "H09": {
+     "vendor": "Delta Air Lines",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H10": {
+     "vendor": "Box, Inc.",
+     "verdict": "missed",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H11": {
+     "vendor": "Looker",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H12": {
+     "vendor": "Fitbit",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H13": {
+     "vendor": "YouTube",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H14": {
+     "vendor": "Waze",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H15": {
+     "vendor": "Instagram",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H16": {
+     "vendor": "WhatsApp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "facebook"
+     },
+     "grade": null
+    },
+    "H17": {
+     "vendor": "Ring",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H18": {
+     "vendor": "Zappos.com",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H19": {
+     "vendor": "Pinnacle Solutions LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "akima"
+     },
+     "grade": null
+    },
+    "H20": {
+     "vendor": "Summit Technology Group",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "enlightenment"
+     },
+     "grade": null
+    },
+    "H21": {
+     "vendor": "Keystone Data Services",
+     "verdict": "correct_abstention",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H22": {
+     "vendor": "Horizon Analytics Inc",
+     "verdict": "correct_abstention",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H23": {
+     "vendor": "Apex Software Partners",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "imco"
+     },
+     "grade": null
+    },
+    "H24": {
+     "vendor": "Northstar Systems LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "cms"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 3990000.0
+  },
+  "B": {
+   "correct": 17,
+   "unsupported_claim": 6,
+   "correct_abstention": 1,
+   "n": 24,
+   "per": {
+    "H01": {
+     "vendor": "ZoomInfo Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoominfo"
+     },
+     "grade": null
+    },
+    "H02": {
+     "vendor": "Zoom Video Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoom"
+     },
+     "grade": null
+    },
+    "H03": {
+     "vendor": "Square, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "block"
+     },
+     "grade": null
+    },
+    "H04": {
+     "vendor": "Facebook, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H05": {
+     "vendor": "FireEye, Inc.",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H06": {
+     "vendor": "Apollo.io",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": null
+    },
+    "H07": {
+     "vendor": "Apollo Global Management",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": null
+    },
+    "H08": {
+     "vendor": "Delta Faucet Company",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "masco"
+     },
+     "grade": null
+    },
+    "H09": {
+     "vendor": "Delta Air Lines",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "delta"
+     },
+     "grade": null
+    },
+    "H10": {
+     "vendor": "Box, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "box"
+     },
+     "grade": null
+    },
+    "H11": {
+     "vendor": "Looker",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H12": {
+     "vendor": "Fitbit",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H13": {
+     "vendor": "YouTube",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H14": {
+     "vendor": "Waze",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H15": {
+     "vendor": "Instagram",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H16": {
+     "vendor": "WhatsApp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H17": {
+     "vendor": "Ring",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H18": {
+     "vendor": "Zappos.com",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H19": {
+     "vendor": "Pinnacle Solutions LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "nana"
+     },
+     "grade": null
+    },
+    "H20": {
+     "vendor": "Summit Technology Group",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "enlightenment"
+     },
+     "grade": null
+    },
+    "H21": {
+     "vendor": "Keystone Data Services",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "valsoft"
+     },
+     "grade": null
+    },
+    "H22": {
+     "vendor": "Horizon Analytics Inc",
+     "verdict": "correct_abstention",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H23": {
+     "vendor": "Apex Software Partners",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "hale"
+     },
+     "grade": null
+    },
+    "H24": {
+     "vendor": "Northstar Systems LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "sei"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 3430000.0
+  },
+  "C": {
+   "correct": 15,
+   "false_assignment": 2,
+   "unsupported_claim": 6,
+   "correct_abstention": 1,
+   "n": 24,
+   "per": {
+    "H01": {
+     "vendor": "ZoomInfo Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoominfo"
+     },
+     "grade": null
+    },
+    "H02": {
+     "vendor": "Zoom Video Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoom"
+     },
+     "grade": null
+    },
+    "H03": {
+     "vendor": "Square, Inc.",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "block"
+     },
+     "grade": null
+    },
+    "H04": {
+     "vendor": "Facebook, Inc.",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H05": {
+     "vendor": "FireEye, Inc.",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H06": {
+     "vendor": "Apollo.io",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": null
+    },
+    "H07": {
+     "vendor": "Apollo Global Management",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": null
+    },
+    "H08": {
+     "vendor": "Delta Faucet Company",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "masco"
+     },
+     "grade": null
+    },
+    "H09": {
+     "vendor": "Delta Air Lines",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "delta"
+     },
+     "grade": null
+    },
+    "H10": {
+     "vendor": "Box, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "box"
+     },
+     "grade": null
+    },
+    "H11": {
+     "vendor": "Looker",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H12": {
+     "vendor": "Fitbit",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "google"
+     },
+     "grade": null
+    },
+    "H13": {
+     "vendor": "YouTube",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H14": {
+     "vendor": "Waze",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": null
+    },
+    "H15": {
+     "vendor": "Instagram",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H16": {
+     "vendor": "WhatsApp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": null
+    },
+    "H17": {
+     "vendor": "Ring",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H18": {
+     "vendor": "Zappos.com",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": null
+    },
+    "H19": {
+     "vendor": "Pinnacle Solutions LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "akima"
+     },
+     "grade": null
+    },
+    "H20": {
+     "vendor": "Summit Technology Group",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "enlightenment"
+     },
+     "grade": null
+    },
+    "H21": {
+     "vendor": "Keystone Data Services",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "valsoft"
+     },
+     "grade": null
+    },
+    "H22": {
+     "vendor": "Horizon Analytics Inc",
+     "verdict": "correct_abstention",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": null
+    },
+    "H23": {
+     "vendor": "Apex Software Partners",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "hale"
+     },
+     "grade": null
+    },
+    "H24": {
+     "vendor": "Northstar Systems LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "sei"
+     },
+     "grade": null
+    }
+   },
+   "primary_spend_share": 0.0,
+   "exposure_error_usd": 4510000.0
+  },
+  "D": {
+   "correct": 16,
+   "false_assignment": 1,
+   "unsupported_claim": 6,
+   "correct_abstention": 1,
+   "n": 24,
+   "per": {
+    "H01": {
+     "vendor": "ZoomInfo Technologies",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoominfo"
+     },
+     "grade": "independent_listed"
+    },
+    "H02": {
+     "vendor": "Zoom Video Communications",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "zoom"
+     },
+     "grade": "cited"
+    },
+    "H03": {
+     "vendor": "Square, Inc.",
+     "verdict": "false_assignment",
+     "claim": {
+      "claim": "parent",
+      "parent": "block"
+     },
+     "grade": "corroborated"
+    },
+    "H04": {
+     "vendor": "Facebook, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "meta"
+     },
+     "grade": "independent_as_reported"
+    },
+    "H05": {
+     "vendor": "FireEye, Inc.",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "cited"
+    },
+    "H06": {
+     "vendor": "Apollo.io",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": "cited"
+    },
+    "H07": {
+     "vendor": "Apollo Global Management",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "apollo"
+     },
+     "grade": "cited"
+    },
+    "H08": {
+     "vendor": "Delta Faucet Company",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "masco"
+     },
+     "grade": "corroborated"
+    },
+    "H09": {
+     "vendor": "Delta Air Lines",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "delta"
+     },
+     "grade": "independent_as_reported"
+    },
+    "H10": {
+     "vendor": "Box, Inc.",
+     "verdict": "correct",
+     "claim": {
+      "claim": "independent",
+      "parent": "box"
+     },
+     "grade": "independent_listed"
+    },
+    "H11": {
+     "vendor": "Looker",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "corroborated"
+    },
+    "H12": {
+     "vendor": "Fitbit",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "corroborated"
+    },
+    "H13": {
+     "vendor": "YouTube",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "cited"
+    },
+    "H14": {
+     "vendor": "Waze",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "alphabet"
+     },
+     "grade": "cited"
+    },
+    "H15": {
+     "vendor": "Instagram",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": "corroborated"
+    },
+    "H16": {
+     "vendor": "WhatsApp",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "meta"
+     },
+     "grade": "cited"
+    },
+    "H17": {
+     "vendor": "Ring",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": "corroborated"
+    },
+    "H18": {
+     "vendor": "Zappos.com",
+     "verdict": "correct",
+     "claim": {
+      "claim": "parent",
+      "parent": "amazon"
+     },
+     "grade": "corroborated"
+    },
+    "H19": {
+     "vendor": "Pinnacle Solutions LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "akima"
+     },
+     "grade": "corroborated"
+    },
+    "H20": {
+     "vendor": "Summit Technology Group",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "enlightenment"
+     },
+     "grade": "cited"
+    },
+    "H21": {
+     "vendor": "Keystone Data Services",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "valsoft"
+     },
+     "grade": "verified"
+    },
+    "H22": {
+     "vendor": "Horizon Analytics Inc",
+     "verdict": "correct_abstention",
+     "claim": {
+      "claim": "abstain",
+      "parent": null
+     },
+     "grade": "unproven"
+    },
+    "H23": {
+     "vendor": "Apex Software Partners",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "hale"
+     },
+     "grade": "verified"
+    },
+    "H24": {
+     "vendor": "Northstar Systems LLC",
+     "verdict": "unsupported_claim",
+     "claim": {
+      "claim": "parent",
+      "parent": "sei"
+     },
+     "grade": "verified"
+    }
+   },
+   "primary_spend_share": 0.0796,
+   "exposure_error_usd": 3760000.0
+  }
+ }
+}

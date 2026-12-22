@@ -1,0 +1,103 @@
+{
+ "_elapsed_s": 7.58,
+ "request_id": "667d3da4-6be1-4cb3-9700-f1d688eb8b92",
+ "results": [
+  {
+   "content": "",
+   "description": "IBM completed its acquisition of Confluent, Inc., the data streaming platform that more than 6,500 enterprises, including 40% of the Fortune 500, rely on to power real-time operations. Together, IBM and Confluent deliver a smart data platform that gives every AI model, agent, and automated workflow the real-time, trusted data needed to operate across on-premises and hybrid cloud environments ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 1
+   },
+   "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+   "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+  },
+  {
+   "content": "",
+   "description": "Confluent, Inc. is an American technology company headquartered in Mountain View, California. It was founded by Jay Kreps, Jun Rao and Neha Narkhede on September 23, 2014, in order to commercialize an open-source streaming platform Apache Kafka, created by the same founders while working at LinkedIn in 2008 as a B2B infrastructure company. [1][2] Confluent's products are the Confluent Cloud ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 2
+   },
+   "title": "Confluent - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Confluent"
+  },
+  {
+   "content": "",
+   "description": "The addition of Confluent will complement IBM's existing capabilities in its Data and Automation portfolio. Additionally, the acquisition of Confluent represents further commitment to IBM's 25-year history of open-source innovation and investment, building on the acquisitions of open-source leaders like Red Hat and HashiCorp.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 3
+   },
+   "title": "IBM to Acquire Confluent",
+   "url": "https://www.confluent.io/press-release/ibm-to-acquire-confluent-to-create-smart-data-platform-for-enterprise/"
+  },
+  {
+   "content": "",
+   "description": "Confluent extends this platform with high-scale event streaming, enabling applications, APIs, and AI agents to sense and act on business events in real time. With Confluent, IBM Consulting and IBM partners, will help clients build the data foundation their AI needs \u2014 live, governed, and continuously flowing across every system and environment.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 4
+   },
+   "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the ...",
+   "url": "https://www.confluent.io/press-release/ibm-completes-acquisition-of-confluent/"
+  },
+  {
+   "content": "",
+   "description": "\u2304 The parent company of Confluent is IBM, a publicly listed company headquartered in the United States. Is Confluent American? \u2304 Yes. Confluent originated in the United States in 2014 and its owner, IBM, is also headquartered in the United States. Since when has IBM owned Confluent? \u2304 IBM has owned Confluent since 17 March 2026.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 5
+   },
+   "title": "Who owns Confluent? IBM (since 2026) \u00b7 Brandtree",
+   "url": "https://brandtree.org/brand/confluent"
+  },
+  {
+   "content": "",
+   "description": "Confluent Timeline 1911 International Business Machines Corporation Parent company established in Armonk, New York, USA Company Founded 2014 Confluent Founded by Jay Kreps, Neha Narkhede, Jun Rao Founded 2026 Acquired by International Business Machines Corporation International Business Machines Corporation acquired Confluent Acquired Global ...",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 6
+   },
+   "title": "Who Owns Confluent? | International Business Machines Corporation ...",
+   "url": "https://www.whobrands.com/brands/confluent"
+  },
+  {
+   "content": "",
+   "description": "Information on acquisition, funding, cap tables, investors, and executives for Confluent. Use the PitchBook Platform to explore the full profile.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 7
+   },
+   "title": "Confluent 2026 Company Profile: Valuation, Investors, Acquisition ...",
+   "url": "https://pitchbook.com/profiles/company/99264-61"
+  },
+  {
+   "content": "",
+   "description": "Explore Confluent's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions.",
+   "metadata": {
+    "country": "US",
+    "entity_type": "OrganicResult",
+    "locale": "en",
+    "position": 8
+   },
+   "title": "Confluent - 2026 Company Profile, Team, Funding, Competitors ... - Tracxn",
+   "url": "https://tracxn.com/d/companies/confluent/__-MscAmnKAk9Sgax_b_fDjJcgW3xPc0DkslokE_ec5bs"
+  }
+ ],
+ "total_results": 8
+}

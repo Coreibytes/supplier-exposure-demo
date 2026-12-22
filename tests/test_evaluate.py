@@ -4,7 +4,7 @@ from pathlib import Path
 
 from supplier_exposure import evaluate
 
-D = Path(__file__).parent.parent / "data"
+D = Path(__file__).parent.parent / "data" / "pilot"
 
 
 def test_ledger_and_key_line_up():

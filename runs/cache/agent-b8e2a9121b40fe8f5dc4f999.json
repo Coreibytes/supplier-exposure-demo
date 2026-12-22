@@ -1,0 +1,653 @@
+{
+ "_elapsed_s": 443.7,
+ "_run_id": "task_run_a679f2ec01974c968075c5c08e3fdd68",
+ "output": {
+  "content": [
+   {
+    "ownership_since_year": 2017,
+    "payee_id": "P36",
+    "payee_name": "Harman International",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman",
+    "ultimate_parent": "Samsung Electronics"
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P37",
+    "payee_name": "Carbon Black",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm",
+    "ultimate_parent": "Broadcom Inc."
+   },
+   {
+    "ownership_since_year": 2023,
+    "payee_id": "P38",
+    "payee_name": "Pivotal Software",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm",
+    "ultimate_parent": "Broadcom Inc."
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P39",
+    "payee_name": "SecureWorks",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition",
+    "ultimate_parent": "Thoma Bravo"
+   },
+   {
+    "ownership_since_year": 2025,
+    "payee_id": "P40",
+    "payee_name": "Moveworks",
+    "relationship": "subsidiary_or_division",
+    "source_url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx",
+    "ultimate_parent": "ServiceNow"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Samsung Electronics Completes Acquisition of HARMAN",
+    "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+   },
+   {
+    "title": "Sec",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+   },
+   {
+    "title": "vmware, inc. - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461019000054/vmw-111201910xq.htm"
+   },
+   {
+    "title": "EX-99.1 - SEC.gov",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm"
+   },
+   {
+    "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+    "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+   },
+   {
+    "title": "Sophos | Thoma Bravo",
+    "url": "https://www.thomabravo.com/portfolio/sophos"
+   },
+   {
+    "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+    "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+   }
+  ],
+  "trust": {
+   "claims": [
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[0].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Samsung Electronics Completes Acquisition of HARMAN",
+       "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Samsung Electronics Completes Acquisition of HARMAN",
+       "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026open * Print Add as preferred source on Google Samsung Electronics today announced it has completed the previously\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Samsung Electronics Completes Acquisition of HARMAN",
+       "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Acquisition of HARMAN Korea on March 11, 2017 * AUDIO Play * Download * Share open * Print Add\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Samsung Electronics Completes Acquisition of HARMAN",
+       "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[0].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[1].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "vmware, inc. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461019000054/vmw-111201910xq.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "vmware, inc. - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461019000054/vmw-111201910xq.htm"
+      },
+      {
+       "excerpts": [
+        "\u2026of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc. (NASDAQ: AVGO), a global technology leader that\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[1].ownership_since_year",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[2].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "official",
+       "source_type": "primary",
+       "title": "EX-99.1 - SEC.gov",
+       "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm"
+      },
+      {
+       "excerpts": [
+        "\u2026of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc. (NASDAQ: AVGO), a global technology leader that\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026of VMware SAN JOSE, Calif., November 22, 2023 \u2013 Broadcom Inc. (NASDAQ: AVGO), a global\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sec",
+       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[2].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[3].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+       "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+       "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos | Thoma Bravo",
+       "url": "https://www.thomabravo.com/portfolio/sophos"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026has ceased trading on Nasdaq. Sophos is backed by Thoma Bravo, a leading software investment firm. With this\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+       "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+      },
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos | Thoma Bravo",
+       "url": "https://www.thomabravo.com/portfolio/sophos"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026Contact * Login Open menu Portfolio \u00b7 February 3, 2025 Sophos Completes Secureworks Acquisition Sophos\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+       "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[3].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_id",
+     "reasoning": ""
+    },
+    {
+     "citations": [],
+     "confidence": "pre_existing",
+     "path": "$[4].payee_name",
+     "reasoning": ""
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+       "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].source_url",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": null,
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+       "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].relationship",
+     "reasoning": "Backed by a primary source (official)"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026transparency. With its seamless integration into ServiceNow, Moveworks brings a powerful complement: an\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+       "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ultimate_parent",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    },
+    {
+     "citations": [
+      {
+       "excerpts": [
+        "\u2026completes acquisition of Moveworks December 15, 2025 * Download (opens in new window) Combined\u2026"
+       ],
+       "extract_template_name": null,
+       "source_category": "official",
+       "source_intent": "news",
+       "source_type": "primary",
+       "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+       "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+      }
+     ],
+     "confidence": "high",
+     "path": "$[4].ownership_since_year",
+     "reasoning": "Backed by a primary source (official). The exact words appear on the cited page"
+    }
+   ],
+   "confidence": "high",
+   "reasoning": "High confidence - cells fill rate is 100% and trust per claim ratio is 100%",
+   "sources": [
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Samsung Electronics Completes Acquisition of HARMAN",
+     "type": "primary",
+     "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-harman"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Sec",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036123054354/ef20015100_ex99-1.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "vmware, inc. - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1124610/000112461019000054/vmw-111201910xq.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "EX-99.1 - SEC.gov",
+     "type": "primary",
+     "url": "https://www.sec.gov/Archives/edgar/data/1124610/000119312519325438/d824466dex991.htm"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Sophos Completes Secureworks Acquisition | Thoma Bravo",
+     "type": "primary",
+     "url": "https://www.thomabravo.com/press-releases/sophos-completes-secureworks-acquisition"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "Sophos | Thoma Bravo",
+     "type": "primary",
+     "url": "https://www.thomabravo.com/portfolio/sophos"
+    },
+    {
+     "extract_template_name": null,
+     "source_category": "official",
+     "source_intent": null,
+     "title": "ServiceNow Investor Relations \u2014 ServiceNow completes acquisition ...",
+     "type": "primary",
+     "url": "https://investor.servicenow.com/news/news-details/2025/ServiceNow-completes-acquisition-of-Moveworks/default.aspx"
+    }
+   ]
+  },
+  "type": "json"
+ },
+ "run": {
+  "completed_at": "2026-12-21T17:39:51.882547Z",
+  "created_at": "2026-12-21T17:32:31.899660Z",
+  "effort": "high",
+  "error": null,
+  "id": "task_run_a679f2ec01974c968075c5c08e3fdd68",
+  "interaction_id": "task_run_a679f2ec01974c968075c5c08e3fdd68",
+  "is_active": false,
+  "outcome": {
+   "can_resume": true,
+   "complete": true,
+   "coverage": {
+    "empty_fields": {},
+    "gaps": [],
+    "gaps_total": 0,
+    "rows_complete": 5,
+    "rows_expected": 5,
+    "rows_returned": 5
+   },
+   "duration_seconds": 439.9,
+   "stop_reason": "done"
+  },
+  "progress": {
+   "elapsed_seconds": 0,
+   "headline": "",
+   "output": null,
+   "phase": "starting",
+   "recent_extract_templates": [],
+   "recent_steps": [],
+   "recent_tool_calls": [],
+   "sub_questions": [],
+   "totals": {
+    "browser_renders": 0,
+    "extract_templates_run": 0,
+    "extracts": 0,
+    "searches": 0,
+    "sources_read": 0,
+    "steps": 0,
+    "sub_questions": 0,
+    "sub_questions_done": 0,
+    "tool_calls": 0
+   },
+   "updated_at": null
+  },
+  "prompt": "Establish the current ultimate parent of each vendor in input_data.",
+  "resumed_from_run_id": null,
+  "started_at": "2026-12-21T17:32:31.982065Z",
+  "status": "completed",
+  "trust_mode": "full_trust",
+  "web_search_agent_id": "wsa_1e51cb59f5e7477b8a28702406a0dfa2"
+ },
+ "stats": {
+  "extract_templates": 0,
+  "extracts": 128,
+  "page_reads": 17,
+  "scripts_run": 0,
+  "searches": 8
+ }
+}
